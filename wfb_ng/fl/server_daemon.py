@@ -71,6 +71,7 @@ from .control import (
     NodeReadiness,
     NodeRecord,
 )
+from .cifar10_deployment import get_cifar10_deployment, is_known_cifar10_entry
 from .console import ConsoleApplicationService
 from .console_http import ManagementWebListener, validate_management_address
 from .errors import FLRuntimeError
@@ -96,9 +97,9 @@ from .radio import (
 logger = logging.getLogger("wfb_fl_server_daemon")
 
 
-def _mnist_module_for_entries(client_entry: str, aggregate_entry: str,
-                              evaluate_entry: str):
-    deployment = get_mnist_deployment(client_entry, aggregate_entry, evaluate_entry)
+def _reference_module_for_entries(client_entry: str, aggregate_entry: str, evaluate_entry: str):
+    entries = (client_entry, aggregate_entry, evaluate_entry)
+    deployment = get_mnist_deployment(*entries) or get_cifar10_deployment(*entries)
     return importlib.import_module(deployment.module_name) if deployment is not None else None
 
 
@@ -197,6 +198,7 @@ class ServerDaemonConfig:
     round_timeout_seconds: float = 900.0
     io_timeout_seconds: float = 120.0
     mnist_data_dir: Optional[str] = None
+    cifar10_data_dir: Optional[str] = None
     client_entry: str = 'wfb_ng.fl.mnist:client_entry'
     aggregate_entry: str = 'wfb_ng.fl.mnist:aggregate_entry'
     evaluate_entry: str = 'wfb_ng.fl.mnist:evaluate_entry'
@@ -212,12 +214,14 @@ class ServerDaemonConfig:
         for entry in entries:
             if not isinstance(entry, str) or entry.count(':') != 1 or not all(entry.split(':')):
                 raise FLRuntimeError('invalid_configuration', '部署算法入口格式须为 module:callable')
-        if any(is_known_mnist_entry(entry) for entry in entries[:3]) and \
-                get_mnist_deployment(*entries[:3]) is None:
-            raise FLRuntimeError('invalid_configuration', '已知 MNIST 算法入口必须使用完整匹配的三入口 bundle')
-        if self.mnist_data_dir is not None and (not isinstance(self.mnist_data_dir, str)
-                                                or not os.path.isabs(self.mnist_data_dir)):
-            raise FLRuntimeError('invalid_configuration', 'mnist_data_dir须为本机绝对目录')
+        for is_known, get_deployment in ((is_known_mnist_entry, get_mnist_deployment),
+                                         (is_known_cifar10_entry, get_cifar10_deployment)):
+            if any(is_known(entry) for entry in entries[:3]) and get_deployment(*entries[:3]) is None:
+                raise FLRuntimeError('invalid_configuration', '参考算法必须使用完整匹配的三入口 bundle')
+        for key in ('mnist_data_dir', 'cifar10_data_dir'):
+            value = getattr(self, key)
+            if value is not None and (not isinstance(value, str) or not os.path.isabs(value)):
+                raise FLRuntimeError('invalid_configuration', f'{key} 须为本机绝对目录')
         # Validate radio parameters fail-closed per ADR-0014
         try:
             radio = validate_radio_config({
@@ -339,6 +343,7 @@ def load_server_config(path: str = DEFAULT_SERVER_CONFIG_PATH) -> ServerDaemonCo
         round_timeout_seconds=data.get("round_timeout_seconds", 900.0),
         io_timeout_seconds=data.get("io_timeout_seconds", 120.0),
         mnist_data_dir=data.get('mnist_data_dir'),
+        cifar10_data_dir=data.get('cifar10_data_dir'),
         client_entry=data.get('client_entry', 'wfb_ng.fl.mnist:client_entry'),
         aggregate_entry=data.get('aggregate_entry', 'wfb_ng.fl.mnist:aggregate_entry'),
         evaluate_entry=data.get('evaluate_entry', 'wfb_ng.fl.mnist:evaluate_entry'),
@@ -1461,7 +1466,8 @@ class ServerDaemon:
                     job_id=job.job_id, node_id=255, target_nodes=tuple(job.target_nodes),
                     rounds=job.rounds,
                     artifact_dir=os.path.join(self.config.work_dir, f'job_{job.job_id}', 'artifacts'),
-                    local_config={'mnist_data_dir': self.config.mnist_data_dir},
+                    local_config={'mnist_data_dir': self.config.mnist_data_dir,
+                                  'cifar10_data_dir': self.config.cifar10_data_dir},
                     stop_event=model_preparation.cancellation_event,
                     phase='preparing', round_index=0)
                 initial_result = validate_evaluation_result(
@@ -1469,10 +1475,10 @@ class ServerDaemon:
                 if (not initial_result['preparation'] or initial_result['verdict'] is not None
                         or initial_result['reason'] is not None):
                     raise FLRuntimeError('invalid_initial_metrics', '初始评估须返回非空准备事实且不判定最终效果')
-                mnist_module = _mnist_module_for_entries(
+                reference_module = _reference_module_for_entries(
                     self.config.client_entry, self.config.aggregate_entry, self.config.evaluate_entry)
-                if mnist_module is not None:
-                    mnist_module.validate_preparation_report(
+                if reference_module is not None:
+                    reference_module.validate_preparation_report(
                         initial_result['preparation'], expected_samples=10000,
                         require_gpu=False, expected_seed=algorithm_config.get('data_seed'))
                 algorithm_context.check_stop()
@@ -1718,12 +1724,14 @@ class ServerDaemon:
                 preparation_reference: Dict[str, Any] = {}
 
                 def validate_task_report(message: Dict[str, Any], source: Tuple[str, int]) -> None:
-                    mnist_module = _mnist_module_for_entries(
+                    reference_module = _reference_module_for_entries(
                         self.config.client_entry, self.config.aggregate_entry, self.config.evaluate_entry)
-                    if mnist_module is not None:
+                    if reference_module is not None:
                         report = message['report']
-                        mnist_module.validate_preparation_report(
-                            report, expected_samples=60000, require_gpu=True,
+                        cifar10 = get_cifar10_deployment(self.config.client_entry, self.config.aggregate_entry,
+                                                        self.config.evaluate_entry) is not None
+                        reference_module.validate_preparation_report(
+                            report, expected_samples=10_000 if cifar10 else 60_000, require_gpu=True,
                             expected_seed=algorithm_config.get('data_seed'))
                         comparable = {key: report[key] for key in
                                       ('model_format', 'sample_count', 'data_sha256', 'data_seed')}
@@ -1750,7 +1758,7 @@ class ServerDaemon:
                 reports = {node: entry['report'] for node, entry in
                            self.control_plane.get_task_preparation_reports(job.job_id).items()}
                 self.active_job['client_preparation_reports'] = deepcopy(reports)
-                aggregate_fn = self._wrap_mnist_aggregate(
+                aggregate_fn = self._wrap_reference_aggregate(
                     aggregate_fn, job, reports)
                 algorithm_context = replace(
                     algorithm_context,
@@ -1857,16 +1865,16 @@ class ServerDaemon:
             copied['summary']['training'] = deepcopy(facts)
         return copied
 
-    def _wrap_mnist_aggregate(
+    def _wrap_reference_aggregate(
         self,
         aggregate_fn: Callable[..., Any],
         job: JobConfig,
         preparation_reports: Dict[int, Any],
     ) -> Callable[..., Any]:
-        """部署 MNIST 聚合成功后读取固定 update 的有限 metadata；generic 不解析。"""
-        mnist_module = _mnist_module_for_entries(
+        """在参考算法聚合完成后提取已验证的有限训练元数据。"""
+        reference_module = _reference_module_for_entries(
             self.config.client_entry, self.config.aggregate_entry, self.config.evaluate_entry)
-        if mnist_module is None:
+        if reference_module is None:
             return aggregate_fn
 
         def aggregate_with_training_facts(current: str, updates: Any, output: str,
@@ -1883,7 +1891,7 @@ class ServerDaemon:
                 expected_samples = expected.get(node)
                 if type(expected_samples) is not int:
                     raise FLRuntimeError('invalid_mnist_preparation', '聚合缺少节点样本准备事实')
-                facts.append(mnist_module.read_update_metadata(
+                facts.append(reference_module.read_update_metadata(
                     updates[node], node_id=node, round_index=context.round_index,
                     base_model_sha256=base_sha, expected_sample_count=expected_samples))
             self._job_training_by_round[context.round_index] = deepcopy(facts)

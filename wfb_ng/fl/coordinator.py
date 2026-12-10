@@ -600,6 +600,7 @@ class FLCoordinator:
         self.state = CoordinatorState.IDLE
         self.events: List[Dict[str, Any]] = []
         self.rounds_summary: List[Dict[str, Any]] = []
+        self._active_round: Optional[Dict[str, Any]] = None
         self._summary: Optional[Dict[str, Any]] = None
 
         self._lock = threading.RLock()
@@ -697,6 +698,92 @@ class FLCoordinator:
             except Exception as exc:
                 logger.warning("Event callback raised: %s", exc)
 
+    def _read_round_measurements(
+        self, target_nodes: Tuple[int, ...], require_complete: bool = True
+    ) -> Tuple[Dict[str, float], Optional[float]]:
+        """读取服务端接受边界；正式成功路径缺少任一节点即失败关闭。"""
+        getter = getattr(self.runtime, "get_round_measurements", None)
+        if not callable(getter):
+            if require_complete:
+                raise FLRuntimeError(
+                    "timeline_measurement_unavailable",
+                    "Runtime 未提供服务端轮次测量接口",
+                )
+            return {}, None
+        try:
+            measurements = getter(getattr(self.runtime, "round_id", None))
+        except Exception as exc:
+            if require_complete:
+                raise FLRuntimeError(
+                    "timeline_measurement_unavailable",
+                    "无法读取服务端轮次测量",
+                ) from exc
+            return {}, None
+        accepted_update_monotonic: Dict[str, float] = {}
+        if isinstance(measurements, Mapping):
+            accepted = measurements.get("accepted_update_monotonic", {})
+            if isinstance(accepted, Mapping):
+                for node_id, accepted_at in accepted.items():
+                    try:
+                        normalized_node_id = int(node_id)
+                    except (TypeError, ValueError):
+                        continue
+                    if (normalized_node_id in target_nodes and
+                            isinstance(accepted_at, (int, float)) and
+                            not isinstance(accepted_at, bool)):
+                        accepted_update_monotonic[str(normalized_node_id)] = accepted_at
+        expected_nodes = {str(node_id) for node_id in target_nodes}
+        if require_complete and set(accepted_update_monotonic) != expected_nodes:
+            missing = sorted(expected_nodes - set(accepted_update_monotonic), key=int)
+            raise FLRuntimeError(
+                "timeline_measurement_incomplete",
+                "服务端未取得全部节点的原子接受时间: 缺少 %s" % missing,
+            )
+        all_max = (
+            max(accepted_update_monotonic.values())
+            if set(accepted_update_monotonic) == expected_nodes
+            else None
+        )
+        return accepted_update_monotonic, all_max
+
+    def _record_failed_round_timeline(self, error: FLRuntimeError) -> None:
+        """把未完成轮次的已取得边界和缺失节点写入现有摘要。"""
+        active = self._active_round
+        if active is None:
+            return
+        target_nodes = tuple(sorted(self.job.target_nodes))
+        accepted, all_max = self._read_round_measurements(
+            target_nodes, require_complete=False)
+        timeline = deepcopy(active["timeline"])
+        timeline["t_accept"].update(accepted)
+        timeline["all_max"] = all_max
+        missing_nodes = [
+            node_id for node_id in target_nodes
+            if str(node_id) not in timeline["t_accept"]
+        ]
+        row = {
+            "round_index": active["round_index"],
+            "completed": False,
+            "status": "failed",
+            "committed_nodes": sorted(
+                int(node_id) for node_id in timeline["t_accept"]),
+            "missing_nodes": missing_nodes,
+            "updates": {},
+            "client_submission_returns_received": False,
+            "metrics": None,
+            "verdict": None,
+            "reason": None,
+            "timeline": timeline,
+            "round_started_monotonic": active["round_started_monotonic"],
+            "round_deadline_monotonic": active["round_deadline_monotonic"],
+            "failure_code": error.error_code,
+            "failure_message": error.error_message,
+            "duration_seconds": round(
+                time.monotonic() - active["round_started_monotonic"], 3),
+        }
+        self.rounds_summary.append(row)
+        self._active_round = None
+
     def _finalize_summary(
         self,
         status: str,
@@ -711,6 +798,10 @@ class FLCoordinator:
                 final_sha256 = file_sha256(final_model_path)
                 final_size = os.path.getsize(final_model_path)
 
+            completed_rounds = [
+                item for item in self.rounds_summary
+                if item.get("completed", True)
+            ]
             summary = {
                 "schema_version": 1,
                 "job_id": self.job.job_id,
@@ -719,12 +810,16 @@ class FLCoordinator:
                 "status": status,
                 # 计算和提交确认完整执行后，效果未改善仍单独保留执行成功事实。
                 "execution_result": (
-                    "succeeded" if len(self.rounds_summary) == self.job.rounds
-                    and all(item['client_submission_returns_received'] for item in self.rounds_summary)
+                    "succeeded" if len(completed_rounds) == self.job.rounds
+                    and all(
+                        item.get('completed', True)
+                        and item['client_submission_returns_received']
+                        for item in self.rounds_summary
+                    )
                     else status
                 ),
                 "rounds_total": self.job.rounds,
-                "rounds_completed": len(self.rounds_summary),
+                "rounds_completed": len(completed_rounds),
                 "target_nodes": list(self.job.target_nodes),
                 "initial_metrics": deepcopy(self.initial_metrics),
                 "effect_result": deepcopy(self.effect_result),
@@ -901,6 +996,7 @@ class FLCoordinator:
             return summary
         except FLRuntimeError as exc:
             failure_exc = self._supervisor.cancellation_error() or exc
+            self._record_failed_round_timeline(failure_exc)
             aborted = failure_exc.error_code == "aborted"
             with self._lock:
                 self.state = CoordinatorState.ABORTED if aborted else CoordinatorState.FAILED
@@ -926,6 +1022,7 @@ class FLCoordinator:
                 terminal_exc = FLRuntimeError(
                     "coordinator_internal_error", f"协同器运行异常: {exc}"
                 )
+            self._record_failed_round_timeline(terminal_exc)
             aborted = terminal_exc.error_code == "aborted"
             with self._lock:
                 self.state = CoordinatorState.ABORTED if aborted else CoordinatorState.FAILED
@@ -985,6 +1082,20 @@ class FLCoordinator:
             round_budget = self._supervisor.begin_round(round_index)
             round_start = round_budget["started_monotonic"]
             round_deadline = round_budget["deadline_monotonic"]
+            self._active_round = {
+                "round_index": round_index,
+                "round_started_monotonic": round_start,
+                "round_deadline_monotonic": round_deadline,
+                "timeline": {
+                    "t_pub": None,
+                    "t_dl_done": None,
+                    "t_accept": {},
+                    "all_max": None,
+                    "t_eval_done": None,
+                    "accuracy": None,
+                    "M0": deepcopy(self.initial_metrics.get("accuracy")),
+                },
+            }
             self._check_stop()
             input_sha256 = file_sha256(current_model_path)
             self._emit_event(
@@ -1010,11 +1121,17 @@ class FLCoordinator:
                 round_deadline_monotonic=round_deadline,
             )
             publish_error: Optional[BaseException] = None
+            t_pub = time.monotonic()
+            self._active_round["timeline"]["t_pub"] = t_pub
             try:
                 self.runtime.publish_model(current_model_path)
             except BaseException as exc:
                 publish_error = exc
             finally:
+                # 这是服务端 Runtime 返回下行结果后的原生 monotonic 边界；
+                # 截止预算裁决和事件投递不能污染该时间点。
+                t_dl_done = time.monotonic()
+                self._active_round["timeline"]["t_dl_done"] = t_dl_done
                 try:
                     self._supervisor.end_io()
                 except FLRuntimeError as deadline_error:
@@ -1027,7 +1144,7 @@ class FLCoordinator:
                     raise publish_error
                 raise FLRuntimeError("runtime_failed", "模型发布失败") from publish_error
 
-            io_completed = time.monotonic()
+            io_completed = t_dl_done
             self._emit_event(
                 "MODEL_PUBLISHED",
                 round_index=round_index,
@@ -1067,6 +1184,11 @@ class FLCoordinator:
                     'size_bytes': source_stat.st_size,
                     'sha256': file_sha256(path),
                 }
+            accepted_update_monotonic, all_max = self._read_round_measurements(
+                target_nodes)
+            self._active_round["timeline"]["t_accept"] = deepcopy(
+                accepted_update_monotonic)
+            self._active_round["timeline"]["all_max"] = all_max
             self._emit_event(
                 "UPDATES_COLLECTED",
                 round_index=round_index,
@@ -1100,8 +1222,12 @@ class FLCoordinator:
 
             self._check_stop()
             evaluation = self._call_evaluate(output_model_path, round_index)
+            t_eval_done = time.monotonic()
+            self._active_round["timeline"]["t_eval_done"] = t_eval_done
             self._check_stop()
             metrics = deepcopy(evaluation["metrics"])
+            self._active_round["timeline"]["accuracy"] = deepcopy(
+                metrics.get("accuracy"))
             verdict = evaluation["verdict"]
             reason = evaluation["reason"]
             self._emit_event(
@@ -1132,6 +1258,16 @@ class FLCoordinator:
                 "metrics": metrics,
                 "verdict": verdict,
                 "reason": reason,
+                "timeline": {
+                    "t_pub": t_pub,
+                    "t_dl_done": t_dl_done,
+                    "t_accept": accepted_update_monotonic,
+                    "all_max": all_max,
+                    "t_eval_done": t_eval_done,
+                    "accuracy": deepcopy(metrics.get("accuracy")),
+                    "M0": deepcopy(self.initial_metrics.get("accuracy")),
+                },
+                "completed": True,
                 "round_started_monotonic": round_start,
                 "round_deadline_monotonic": round_deadline,
                 "publish_io_started_monotonic": io_budget["started_monotonic"],
@@ -1140,6 +1276,7 @@ class FLCoordinator:
                 "duration_seconds": round(time.monotonic() - round_start, 3),
             }
             self.rounds_summary.append(round_summary)
+            self._active_round = None
 
             with self._lock:
                 self.state = CoordinatorState.WAITING_ROUND_REPORT

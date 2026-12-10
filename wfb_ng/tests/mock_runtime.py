@@ -31,6 +31,7 @@ class MockServerRuntime:
         self.wait_calls = 0
         self.aborted = False
         self.abort_reason: Optional[str] = None
+        self._accepted_update_monotonic: Dict[str, float] = {}
 
         # Synchronization events for zero-sleep deterministic race-free testing
         self.waiting_updates_event = threading.Event()
@@ -42,6 +43,7 @@ class MockServerRuntime:
         self.published_models.append(model_path)
         self.active_round_model = model_path
         self.round_id = f"round_{len(self.published_models)}"
+        self._accepted_update_monotonic = {}
 
     def wait_for_updates(
         self, min_updates: Optional[int] = None, timeout: Optional[float] = None
@@ -67,7 +69,17 @@ class MockServerRuntime:
                 "round_timeout",
                 f"轮次等待 update 超时，未达到最小配额: 期望 {min_req}, 实际 {len(available)}",
             )
+        accepted_at = time.monotonic()
+        self._accepted_update_monotonic = {
+            str(node_id): accepted_at + index * 0.000001
+            for index, node_id in enumerate(sorted(available))
+        }
         return dict(available)
+
+    def get_round_measurements(self, round_id=None):
+        return {
+            "accepted_update_monotonic": dict(self._accepted_update_monotonic),
+        }
 
     def abort(self, reason: str = "aborted") -> None:
         self.aborted = True

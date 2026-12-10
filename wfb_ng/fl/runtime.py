@@ -256,6 +256,7 @@ class ServerRuntime(object):
         self._round_id = None
         self._round_dir = None
         self._downlink_completed = False
+        self._accepted_update_monotonic = {}
         self._failure = None
         self._state = None
         self._recovered_participant_node_ids = None
@@ -313,6 +314,28 @@ class ServerRuntime(object):
         self._round_dir = os.path.join(self.work_dir, 'rounds', round_id)
         self._state = state['state']
 
+    def _record_update_acceptance(self, round_id, node_id, accepted_at):
+        """记录 Transport 完成原子提交后的服务端接受边界。"""
+        with self._condition:
+            if (round_id != self._round_id or
+                    node_id not in self.participant_node_ids or
+                    node_id in self._accepted_update_monotonic):
+                return
+            self._accepted_update_monotonic[node_id] = accepted_at
+
+    def get_round_measurements(self, round_id=None):
+        """返回本轮已观察到的服务端 monotonic 测量。"""
+        with self._condition:
+            if round_id is not None and round_id != self._round_id:
+                return {'accepted_update_monotonic': {}}
+            return {
+                'accepted_update_monotonic': {
+                    str(node_id): accepted_at
+                    for node_id, accepted_at in sorted(
+                        self._accepted_update_monotonic.items())
+                },
+            }
+
     def publish_model(self, model_path):
         self._require_ready()
         with self._condition:
@@ -350,6 +373,7 @@ class ServerRuntime(object):
                 self._round_id = round_id
                 self._round_dir = round_dir
                 self._downlink_completed = False
+                self._accepted_update_monotonic = {}
                 self._failure = None
                 self._downlink_diagnostics = {}
                 self._downlink_cancel_active = False
@@ -381,6 +405,7 @@ class ServerRuntime(object):
                     round_dir=round_dir,
                     max_update_size_bytes=self.max_update_size_bytes,
                     failure_callback=self.report_update_failure,
+                    acceptance_callback=self._record_update_acceptance,
                 )
                 operation = self.transport.start_downlink(
                     round_id, model_target, manifest_path)
@@ -541,12 +566,17 @@ class ServerRuntime(object):
             if not self._downlink_completed:
                 return None
         min_required = min_updates if min_updates is not None else len(self.participant_node_ids)
+        with self._condition:
+            accepted_node_ids = set(self._accepted_update_monotonic)
         available_updates = {}
         for node_id in self.participant_node_ids:
             update_dir = os.path.join(round_dir, 'updates', str(node_id))
             manifest_path = os.path.join(update_dir, 'update.manifest.json')
             bin_path = os.path.join(update_dir, 'update.bin')
-            if os.path.isfile(manifest_path) and os.path.isfile(bin_path):
+            # manifest 出现本身不是接受事实；必须先收到原子提交回调，
+            # 防止轮次完成检查越过测量事务。
+            if (node_id in accepted_node_ids and
+                    os.path.isfile(manifest_path) and os.path.isfile(bin_path)):
                 available_updates[node_id] = os.path.abspath(bin_path)
 
         if len(available_updates) < min_required:

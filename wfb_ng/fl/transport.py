@@ -90,6 +90,7 @@ class RoundContext:
     round_dir: str
     max_update_size_bytes: int
     failure_callback: object
+    acceptance_callback: object = None
 
 
 @dataclass(frozen=True)
@@ -300,11 +301,12 @@ class ServerTransport(object):
         return None
 
     def install_round(self, round_id, participant_node_ids, round_dir,
-                      max_update_size_bytes, failure_callback):
+                      max_update_size_bytes, failure_callback,
+                      acceptance_callback=None):
         with self._context_lock:
             self._context = RoundContext(
                 round_id, tuple(sorted(participant_node_ids)), round_dir,
-                max_update_size_bytes, failure_callback)
+                max_update_size_bytes, failure_callback, acceptance_callback)
             self._update_event.clear()
 
     def publish_model(self, round_id, model_path, manifest_path):
@@ -654,6 +656,15 @@ class ServerTransport(object):
                     'manifest_commit_failed', 'update manifest 提交失败')
                 return
             committed = True
+            accepted_at = time.monotonic()
+            acceptance_callback = context.acceptance_callback
+            if acceptance_callback is not None:
+                try:
+                    acceptance_callback(context.round_id, node_id, accepted_at)
+                except Exception:
+                    # manifest 已原子提交，接受事实不可逆；测量回调不能
+                    # 把已经成功提交的 HTTP 请求改写为失败。
+                    pass
             self._update_event.set()
             self._emit_upload_event(
                 'upload_committed', upload_context, 'committed')

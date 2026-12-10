@@ -3,7 +3,7 @@
 from wfb_ng.fl.console import _project_algorithm
 from wfb_ng.fl.mnist_deployment import get_mnist_deployment
 from wfb_ng.fl.errors import FLRuntimeError
-from wfb_ng.fl.server_daemon import ServerDaemonConfig, _mnist_module_for_entries
+from wfb_ng.fl.server_daemon import ServerDaemonConfig, _reference_module_for_entries
 
 
 OLD = (
@@ -35,7 +35,7 @@ def test_server_rejects_partial_known_bundle():
 
 
 def test_server_and_console_select_compact_bundle():
-    module = _mnist_module_for_entries(*COMPACT)
+    module = _reference_module_for_entries(*COMPACT)
     assert module.MODEL_FORMAT == 'mnist-cnn-32-64-fp32-v1'
     projected = _project_algorithm({
         'client_entry': COMPACT[0], 'aggregate_entry': COMPACT[1],

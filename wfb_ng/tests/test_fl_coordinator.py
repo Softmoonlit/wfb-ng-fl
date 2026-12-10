@@ -7,6 +7,7 @@ from pathlib import Path
 import shutil
 import tempfile
 import threading
+import time
 import unittest
 from unittest.mock import patch
 from typing import Any, Callable, Dict, List, Mapping, Optional
@@ -589,7 +590,9 @@ class TestFLCoordinator(unittest.TestCase):
     def test_strict_quorum_rejects_partial_updates(self):
         class PartialRuntime(MockServerRuntime):
             def wait_for_updates(self):
-                return {1: self.update_fixtures_by_node[1]}
+                accepted = {1: self.update_fixtures_by_node[1]}
+                self._accepted_update_monotonic = {'1': time.monotonic()}
+                return accepted
 
         self.runtime = PartialRuntime(
             participant_node_ids=(1, 2),
@@ -600,6 +603,13 @@ class TestFLCoordinator(unittest.TestCase):
             coordinator.run()
         self.assertEqual(raised.exception.error_code, "sync_quorum_failed")
         self.assertEqual(coordinator.state, CoordinatorState.FAILED)
+        summary = coordinator.get_summary()
+        self.assertEqual(summary["rounds_completed"], 0)
+        self.assertEqual(len(summary["rounds"]), 1)
+        self.assertFalse(summary["rounds"][0]["completed"])
+        self.assertEqual(summary["rounds"][0]["committed_nodes"], [1])
+        self.assertEqual(summary["rounds"][0]["missing_nodes"], [2])
+        self.assertEqual(summary["rounds"][0]["timeline"]["all_max"], None)
 
     def test_publish_return_after_io_deadline_keeps_io_first_cause(self):
         class Clock:
@@ -1048,6 +1058,43 @@ class TestFLCoordinator(unittest.TestCase):
         self.assertEqual(coordinator.start().wait(timeout=2.0), 0)
         self.assertTrue(observed["same_thread"])
         self.assertEqual(observed["exit_code"], 0)
+
+    def test_round_summary_persists_server_timeline_evidence(self):
+        accepted = {}
+        original_wait_for_updates = self.runtime.wait_for_updates
+
+        def wait_for_updates(*args, **kwargs):
+            result = original_wait_for_updates(*args, **kwargs)
+            accepted_at = time.monotonic()
+            accepted.update({
+                '1': accepted_at,
+                '2': accepted_at + 0.000001,
+            })
+            return result
+
+        def get_measurements(round_id=None):
+            return {'accepted_update_monotonic': dict(accepted)}
+
+        self.runtime.wait_for_updates = wait_for_updates
+        self.runtime.get_round_measurements = get_measurements
+        coordinator = self._coordinator(rounds=1)
+        summary = coordinator.run()
+        timeline = summary['rounds'][0]['timeline']
+        assert set(timeline) == {
+            't_pub', 't_dl_done', 't_accept', 'all_max', 't_eval_done',
+            'accuracy', 'M0',
+        }
+        assert timeline['t_pub'] <= timeline['t_dl_done']
+        assert timeline['t_dl_done'] <= timeline['t_accept']['1']
+        assert timeline['t_accept']['1'] <= timeline['t_accept']['2']
+        assert timeline['t_accept']['2'] == timeline['all_max']
+        assert timeline['all_max'] <= timeline['t_eval_done']
+        assert timeline['accuracy'] == summary['rounds'][0]['metrics']['accuracy']
+        assert timeline['M0'] == summary['initial_metrics']['accuracy']
+        disk_summary = json.loads(
+            (Path(coordinator.work_dir) / 'coordinator_summary.json').read_text(
+                encoding='utf-8'))
+        assert disk_summary['rounds'][0]['timeline'] == timeline
 
     def test_summary_and_manifest_persist_initial_and_round_metrics(self):
         coordinator = self._coordinator(rounds=1)

@@ -340,6 +340,32 @@ def test_full_http_upload_succeeds_within_budget(server, tmp_path):
     assert failures == []
 
 
+def test_server_acceptance_callback_is_post_atomic_manifest_commit(server, tmp_path):
+    accepted = []
+
+    def acceptance(round_id, node_id, accepted_at):
+        accepted.append((round_id, node_id, accepted_at))
+        assert (tmp_path / 'updates/1/update.bin').is_file()
+        assert (tmp_path / 'updates/1/update.manifest.json').is_file()
+
+    server.install_round(
+        'round', (1,), str(tmp_path), 100, lambda *args: None,
+        acceptance_callback=acceptance)
+    update = tmp_path / 'client-update.bin'
+    update.write_bytes(b'abcd')
+    client = ClientTransport(
+        str(tmp_path / 'client'), 1, 1044, server.http_address, io_timeout=2)
+    try:
+        client.submit_update(
+            'round', 1, str(update), 4, hashlib.sha256(b'abcd').hexdigest())
+    finally:
+        client.close()
+
+    assert len(accepted) == 1
+    assert accepted[0][0:2] == ('round', 1)
+    assert isinstance(accepted[0][2], float)
+
+
 def test_wait_for_model_is_not_limited_by_http_budget(tmp_path):
     from types import SimpleNamespace
     clock = Clock()

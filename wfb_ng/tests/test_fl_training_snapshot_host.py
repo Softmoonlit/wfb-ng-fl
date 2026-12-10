@@ -37,7 +37,7 @@ def test_mnist_aggregate_wrapper_records_only_finite_metadata_after_success(monk
 
     monkeypatch.setattr('wfb_ng.fl.mnist.read_update_metadata', read)
     monkeypatch.setattr('wfb_ng.fl.server_daemon.calculate_file_sha256', lambda path: 'a' * 64)
-    wrapped = metadata_host._wrap_mnist_aggregate(
+    wrapped = metadata_host._wrap_reference_aggregate(
         aggregate, SimpleNamespace(target_nodes=(2, 1)),
         {1: {'sample_count': 60000}, 2: {'sample_count': 60000}},
     )
@@ -59,7 +59,7 @@ def test_metadata_failure_keeps_aggregate_facts_missing_without_success(monkeypa
                 'sample_count': 60000}
 
     monkeypatch.setattr('wfb_ng.fl.mnist.read_update_metadata', read)
-    wrapped = metadata_host._wrap_mnist_aggregate(
+    wrapped = metadata_host._wrap_reference_aggregate(
         aggregate, SimpleNamespace(target_nodes=(1, 2)),
         {1: {'sample_count': 60000}, 2: {'sample_count': 60000}},
     )
@@ -77,10 +77,10 @@ def test_generic_aggregate_is_opaque_and_round_event_summary_is_copied(metadata_
     metadata_host.config = ServerDaemonConfig(
         enable_control_plane=False, enable_link_process=False,
         work_dir='/tmp/07-generic-host', model_library_dir='/tmp/07-models',
-        aggregate_entry='fixture:aggregate',
+        client_entry='fixture:client', aggregate_entry='fixture:aggregate', evaluate_entry='fixture:evaluate',
     )
     aggregate = Mock(return_value='opaque')
-    wrapped = metadata_host._wrap_mnist_aggregate(
+    wrapped = metadata_host._wrap_reference_aggregate(
         aggregate, SimpleNamespace(target_nodes=(1,)), {1: {'sample_count': 60000}},
     )
     assert wrapped is aggregate

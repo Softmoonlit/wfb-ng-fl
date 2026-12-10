@@ -426,8 +426,11 @@ class ClientDaemonConfig:
     enable_link_process: bool = True
     radio_control_port: int = DEFAULT_RADIO_CONTROL_PORT
     mnist_data_dir: Optional[str] = None
+    cifar10_data_dir: Optional[str] = None
 
     def __post_init__(self):
+        if self.cifar10_data_dir is not None and not os.path.isabs(self.cifar10_data_dir):
+            raise ValueError('cifar10_data_dir 须为本机绝对目录')
         RadioConfig(fec_n=self.fec_n)
         if not self.tun_cidr:
             object.__setattr__(self, "tun_cidr", f"{self.tun_ip}/24")
@@ -1034,7 +1037,7 @@ class ClientDaemon:
         self.sandbox = JobSandbox(
             work_dir=config.work_dir,
             network_adapter=self.network_adapter,
-            local_config={"mnist_data_dir": config.mnist_data_dir},
+            local_config={"mnist_data_dir": config.mnist_data_dir, "cifar10_data_dir": config.cifar10_data_dir},
         )
         self.current_interface: Optional[str] = None
         self._last_locked_channel: int = self._load_cached_channel()
@@ -1574,7 +1577,7 @@ class ClientDaemon:
                     not isinstance(preparation_timeout, (int, float)) or
                     not math.isfinite(preparation_timeout) or preparation_timeout <= 0):
                 return _reject('TASK_ANNOUNCE 轮数或准备期限无效')
-            if any(key in msg for key in ('mnist_data_dir', 'local_config')):
+            if any(key in msg for key in ('mnist_data_dir', 'cifar10_data_dir', 'local_config')):
                 return _reject('TASK_ANNOUNCE 不得提供本机数据路径')
             try:
                 algo_config = validate_algorithm_config(raw_algo_config)
@@ -1923,6 +1926,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--bandwidth-mhz", type=int, choices=(20, 40), default=DEFAULT_BANDWIDTH_MHZ)
     parser.add_argument("--radio-control-port", type=int, default=DEFAULT_RADIO_CONTROL_PORT)
     parser.add_argument("--mnist-data-dir", help="本机预置 MNIST IDX 数据目录")
+    parser.add_argument("--cifar10-data-dir", help="本机预置 CIFAR-10 原始数据目录")
     parser.add_argument(
         "--link-id",
         type=int,
@@ -1978,6 +1982,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         fec_n=args.fec_n,
         radio_control_port=args.radio_control_port,
         mnist_data_dir=args.mnist_data_dir,
+        cifar10_data_dir=args.cifar10_data_dir,
         link_id=args.link_id,
         work_dir=args.work_dir,
         poll_interval_seconds=args.poll_interval,
