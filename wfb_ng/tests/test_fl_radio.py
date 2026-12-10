@@ -86,8 +86,14 @@ class TestDownlinkRateBounds(unittest.TestCase):
             bounds = get_downlink_rate_bounds(mcs, bandwidth_mhz=40)
             self.assertEqual(bounds.bandwidth_mhz, 40)
             self.assertEqual(bounds.as_dict()["bandwidth_mhz"], 40)
-            with self.assertRaisesRegex(ValueError, "20.*calibrat"):
-                get_downlink_rate_bounds(mcs, bandwidth_mhz=20)
+            if mcs == 4:
+                measured = get_downlink_rate_bounds(mcs, bandwidth_mhz=20)
+                self.assertEqual(measured.bandwidth_mhz, 20)
+                self.assertEqual((measured.min_rate_kbps, measured.default_rate_kbps,
+                                  measured.max_rate_kbps), (8000, 8000, 8000))
+            else:
+                with self.assertRaisesRegex(ValueError, "20.*calibrat"):
+                    get_downlink_rate_bounds(mcs, bandwidth_mhz=20)
         for invalid in [True, 40.0, "40", 80]:
             with self.subTest(value=invalid), self.assertRaises(ValueError):
                 get_downlink_rate_bounds(3, bandwidth_mhz=invalid)
@@ -292,7 +298,8 @@ class TestRadioCalibrationValidator(unittest.TestCase):
             self.assertEqual(candidate.fec_n, DEFAULT_FEC_N)
             self.assertEqual(candidate.guard_interval, FIXED_GUARD_INTERVAL)
             self.assertNotIn("calibration", candidate.to_dict())
-            with self.assertRaisesRegex(ValueError, "calibration table unavailable"):
+            error = "rate" if mcs == 4 else "calibration table unavailable"
+            with self.assertRaisesRegex(ValueError, error):
                 validate_radio_config(candidate.to_dict())
             with self.assertRaises(ValueError):
                 validate_radio_patch({}, candidate)

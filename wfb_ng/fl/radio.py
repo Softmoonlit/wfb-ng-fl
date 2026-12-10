@@ -95,8 +95,10 @@ class RateBounds:
         }
 
 
-# 只保留已有 40 MHz 数值；20 MHz 待票09交付实测表，禁止折算。
+# 20 MHz 只开放五端等量闭环两次验证过的 DL MCS4 / 8000 kbps 单点。
 _DOWNLINK_RATE_BOUNDS: Dict[Tuple[int, int], RateBounds] = {
+    (20, 4): RateBounds(downlink_mcs=4, min_rate_kbps=8000, max_rate_kbps=8000,
+                       default_rate_kbps=8000, bandwidth_mhz=20),
     (40, 3): RateBounds(downlink_mcs=3, min_rate_kbps=12000, max_rate_kbps=18000, default_rate_kbps=15000),
     (40, 4): RateBounds(downlink_mcs=4, min_rate_kbps=18000, max_rate_kbps=26000, default_rate_kbps=22000),
     (40, 5): RateBounds(downlink_mcs=5, min_rate_kbps=24000, max_rate_kbps=35000, default_rate_kbps=28000),

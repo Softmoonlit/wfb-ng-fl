@@ -109,7 +109,8 @@ def test_bandwidth_bounds_and_unmeasured_20mhz_are_explicit(tmp_path):
         current = daemon.console.radio_configuration()
         assert current['config']['bandwidth_mhz'] == 40
         assert current['rate_bounds']['40']['3']['default_rate_kbps'] == 15000
-        assert current['rate_bounds']['20'] == {str(mcs):None for mcs in (3, 4, 5, 6)}
+        assert current['rate_bounds']['20']['4']['default_rate_kbps'] == 8000
+        assert all(current['rate_bounds']['20'][str(mcs)] is None for mcs in (3, 5, 6))
         with pytest.raises(RadioPreparationError) as raised:
             daemon.console.validate_radio_configuration({'config':dict(CONFIG, bandwidth_mhz=20)})
         assert raised.value.code == 'INVALID_RADIO_CONFIG'
