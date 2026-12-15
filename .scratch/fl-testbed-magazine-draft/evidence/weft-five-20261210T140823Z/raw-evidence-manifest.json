@@ -1,0 +1,513 @@
+{
+  "schema": "weft-five-local-raw-evidence-v1",
+  "scope": "五端资格试验与六次正式作业的未入库原始观测",
+  "retention": "文件保留在采集工作区；普通 Git 克隆仅包含派生证据",
+  "file_count": 84,
+  "total_size_bytes": 432644128,
+  "files": [
+    {
+      "path": "formal/weft-five-formal-b1-high/fl00-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 18394489,
+      "sha256": "40d871efd85cddf807ad935da9a4547d14a9a8a14529d41b0dca2a5e6587858e"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/fl01-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 128174,
+      "sha256": "e6a3a43a54b44d5e8f10950c9d1b7138a6bd1d910966f90a96e660269953dd42"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/fl01-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 5222400,
+      "sha256": "6097047e7d25d839010d38f0d4e376ce3925e1cb865853e9c9d9addf8344f6f5"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/fl02-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 112601,
+      "sha256": "0b16181ca9644400ba01a94277ddb0483f39d29429455d4a087d56bf11eabe0f"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/fl02-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 14366720,
+      "sha256": "405c430b514046a0dfdbf0f0a3efec32c85020a83e842b58b8178de403b1734d"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/fl03-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 32292,
+      "sha256": "1d42b45716b942a7fd9b223e3ac11ce9850cfde828d8405a72ca9b892f5c0acd"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/fl03-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 14807040,
+      "sha256": "60ada4cdb85c00100d52a24cb2675e4e2225934b4be865fda7b41fc26625ab3b"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/fl04-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 384344,
+      "sha256": "b1dc1870842a3ea742b7ace2cebf913462ff466238cf95aaadf05fa92be0a428"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/fl04-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 12154880,
+      "sha256": "e7f4f7ef35d07285da241cbab2fbf54c9dc75b83403a68068fe057918532229d"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/fl05-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 361979,
+      "sha256": "73139d484c29738a3fe624b406b10d849e44b033f1b228bb3c65995a33901ef7"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/fl05-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 11120640,
+      "sha256": "25e03543b8852fb8dcc7c0cb58f462637c9e40bdf63ff3a4957d3e4f21182bf2"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-high/status.jsonl",
+      "kind": "status-sampling-stream",
+      "size_bytes": 576140,
+      "sha256": "d1d561251b1b468278852f6d1035c4648ac22e30e4f025710da1f98d17954bd4"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl00-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 16359100,
+      "sha256": "150e185fb9b2e7d31922aedbc29082af3519a27cec423f39a426d98d6f034a99"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl01-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 115493,
+      "sha256": "cb6fc7bb7048c4b2eb952590fab0031a9da020d366904ac3af85e732ce46e40e"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl01-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 5580800,
+      "sha256": "e69c915af174ffc42319a6f46631d8775d74ce93e24ecb63ecf9b14777bd78ca"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl02-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 17794,
+      "sha256": "6f4f2871c49c64c475f31070a2546571173c4c005029d9fa7e86d1e7a4db618d"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl02-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 15872000,
+      "sha256": "931f2057788d16a583aed7e6bfc88c012edd7380c8fb0fefb42cfd77d15b6e02"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl03-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 30034,
+      "sha256": "8950110436e1de0209a17607a66c7f36f86a65cf934e84adb9252b98c4c61068"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl03-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 15687680,
+      "sha256": "90de95c86fce9ea5a71a5d576b7afbfca283a526a725c391656cf3a4cdc07c62"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl04-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 342098,
+      "sha256": "4750c3ce041b9c3ede26204d6f188b53ce86685b9106aa9885667653fbee4af9"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl04-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 12902400,
+      "sha256": "ce0724fd7c50125b779e3f5ac178542a9adc8fe1be00b635c4b8411a4f42a11e"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl05-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 400354,
+      "sha256": "95226d962c95fe15d535bf7dcb9f0f7a5346ca9f3a1a41159b203eebfdbbea34"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/fl05-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 12247040,
+      "sha256": "ca089dd5ff2fb3d53a626636764e4200c36e1fc4630b61299d6604c542ce9010"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-low-mcs/status.jsonl",
+      "kind": "status-sampling-stream",
+      "size_bytes": 578475,
+      "sha256": "393e9bfb1fe5b0a4757433fd5e8d6978aeff1373684fab25861ad89e388e9405"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl00-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 25250162,
+      "sha256": "8e8a75643999ddfd0e364f1bd5bd55ba23753ccba407a7481df4fe7258c4a4ba"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl01-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 168531,
+      "sha256": "fa58d47f5c50326aa10f2506ca9c1c3fd32d0cbba702ba6455943a6e15ad2e57"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl01-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 7823360,
+      "sha256": "77d1740eda82988ac8014e0c5bf01bb7c394821966e477d42bd25ab68616a187"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl02-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 58526,
+      "sha256": "19d1f192d32000fac9b1331d80d370badeef826e46a3d718444a05ea80e0aafb"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl02-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 19496960,
+      "sha256": "0035766d8298958d8bea43904a91f76680baae6e3e4204de9e1061bff8855e7b"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl03-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 34476,
+      "sha256": "e2de603572465351fabf7790a78f0e608f31fcd4c3484f61703715fb5c5ddbf1"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl03-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 19578880,
+      "sha256": "66850227ff919f61c7b986849b69accffbe222a071a0ce678e4ddc7c87e3310a"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl04-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 619744,
+      "sha256": "9130f351d1e8eb735c0e94747ce454d0671bde9f93fd2d428528e0b37a39cdc2"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl04-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 17367040,
+      "sha256": "9c3eb1e0491ae39890736365d714b77aea40f3937d99b4af86ef8380e5502067"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl05-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 487211,
+      "sha256": "3174d4ac3f2d87bc24d68aa0cfaa36c3170c0976394865398205b393b30e774d"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/fl05-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 15810560,
+      "sha256": "f5b2bbc8d4a7882bd66c2bd82af5acea0d05b8cc5401342541cf65c7d80d1068"
+    },
+    {
+      "path": "formal/weft-five-formal-b1-third/status.jsonl",
+      "kind": "status-sampling-stream",
+      "size_bytes": 660786,
+      "sha256": "7129394d4bd65948fa15766755af4c1f86ccd788ebcb712ab75101d9cf20e237"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl00-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 17991289,
+      "sha256": "a3c9c053abc2433d933b189e7b79b9bfa589518fda6081dbda46555079105d84"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl01-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 90585,
+      "sha256": "91bb986703f941b39fc72c4bdf73598bcabbb5857cb0c67f2bd73d14468df550"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl01-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 5191680,
+      "sha256": "5d6196bf9061dc83506ddff7a0e5724eff3f165228a0300efcb5c8cbfdd32b6e"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl02-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 74954,
+      "sha256": "e630059f8fc8c3539dbb8842274a65b545d384139dd446e10380608a51555668"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl02-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 11816960,
+      "sha256": "0382d5ea882b6078f9b0a59728cd61cf6a544e71a476861957ffa68131cf518b"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl03-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 62542,
+      "sha256": "390062d0c06206620a4d1a75a058b37544161fbc245d7485f3a86aee8a038309"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl03-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 11438080,
+      "sha256": "963f27c50e7fa4000b59d002b2ae865a61f3430ca78dff6f28dd816494bd8716"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl04-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 79698,
+      "sha256": "52107b04a275b960720af752a28510f3d21ff803c17ec2713f33a6011452d30e"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl04-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 10045440,
+      "sha256": "6eebf02ecc064f4c0e4262611f8146e25f51a4497c42a7aa5dc6eb96daf9c577"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl05-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 88296,
+      "sha256": "6b3237dbc7e21960f5629bf1b7591d64be41821b849a2d7d7e0aae35748f83e5"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/fl05-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 10158080,
+      "sha256": "58c7c74cb9b4c8510d43df80c10f5389a770efec39484b212aebebc25419899e"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-high/status.jsonl",
+      "kind": "status-sampling-stream",
+      "size_bytes": 578325,
+      "sha256": "4fc5a78cb3f558dcc8741338dfa7cf1cd02a31ed6d3c72f755f0f1b8fd22817d"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl00-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 14557485,
+      "sha256": "a2fd6d5570a4a5f631cacf2e0259b53c3053168d6397847c0b632ab5927297c3"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl01-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 73533,
+      "sha256": "546ace5be72af93956b1c3c7f05538639f357e29cca304bf9d737893d5b3351e"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl01-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 5529600,
+      "sha256": "52f2da0aed2f5e3e677afd4bacfbec6bf11c5bc83055b74a48a12c569e292c3d"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl02-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 31869,
+      "sha256": "66117bf6d5ea2f25f9da7624a0fad99a1039cf94d423f78aac0843ef2cf530a7"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl02-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 14970880,
+      "sha256": "6566beff399cea7676e9ae5f3778d1961fdee40fb5a127ee902c4d7024963146"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl03-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 28364,
+      "sha256": "0d3ad8d71b594a70f4e8c3474530d58b309d605b2d752ddaa562d4fb42a63f2c"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl03-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 14929920,
+      "sha256": "1e44e8a8351986069946d741b1a76360fd2db60f183fcc14b7303d37f60ff61d"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl04-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 267077,
+      "sha256": "bed58a980eed1c8fca26261608fc7c78d2620bc8df641e39f0a755a748a639f8"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl04-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 12349440,
+      "sha256": "00e72fc53ff113ee1fa72768035aa750f2b70ce3b037e5fd354a23d33300a899"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl05-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 36264,
+      "sha256": "5de10f058e9c99adc9eaaa62a6ec464fbde6b0bb1dff4160199b3e8651dce6dc"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/fl05-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 12369920,
+      "sha256": "718b35c55875dfb7d6f6e911fcb08325c0c75c6fb4490be40b4dbaa09c473c4f"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-low-mcs/status.jsonl",
+      "kind": "status-sampling-stream",
+      "size_bytes": 578339,
+      "sha256": "d7e878afe910836f4078b0e5f3291fefbe21ee2709b2e4fce06d8376a06b52d3"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl00-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 4244847,
+      "sha256": "8abeb55a59c9a65af2e25554a27c9a89af9c4a99b8189bf7626e63d18869b5ca"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl01-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 18296,
+      "sha256": "5a9355da33b85eda92bccc3938b75e5d0d44cca79351a850451acc9b1b2f06b5"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl01-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 1187840,
+      "sha256": "0d4703e7952710e4aa517da3effe03fb4b3cd1f663620d7d2b029109e4009e01"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl02-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 16486,
+      "sha256": "0853ab06bf1c28ea23c5b66dd1da1d49bfab12b0db5562104f8efd1df6a033eb"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl02-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 2560000,
+      "sha256": "b6b3f0b0933071e1f7d9bfa81c13bee7e36494fa471f2f7e55ba30b04003e0ca"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl03-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 32983,
+      "sha256": "12abd1411a9dd19e224b26dabfcdda0e1af1a9966de4e8bb337b9d8b830ed608"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl03-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 2549760,
+      "sha256": "a17ef08ef989ec68a62d304e8b0a22cac67b3dc4f84d2d2507044fc65f53dfc0"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl04-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 18401,
+      "sha256": "82eddbf3d7e00ab3cb29d8942cf1ef2472f960191551588a289edb718caf7f6c"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl04-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 2170880,
+      "sha256": "766340f64384a249461ea9e52b8a9ec29496c78e9d0c81fadd958fa5de1fe87e"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl05-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 20487,
+      "sha256": "ec9f66b90fa3ff8df69791dec9114fdf2a16172f554b14c6b02d2c76a34591af"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/fl05-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 2314240,
+      "sha256": "634de341b2e576201346df22244ca26a23d58678d6e935c97de29d073dd617bc"
+    },
+    {
+      "path": "formal/weft-five-formal-b2-third/status.jsonl",
+      "kind": "status-sampling-stream",
+      "size_bytes": 57765,
+      "sha256": "981586a3290c86593656ebb4b8531b1bf532fbfc9878828b1477f68522b9a1e5"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl00-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 2060299,
+      "sha256": "b348f2cfd105f83f9f9c2369e2d8dc77104a48dbf1f90d5c5d8cfbb4c1be1af2"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl01-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 117605,
+      "sha256": "eeccf27dcd0e0eb66426d6f61a280954c2f1ada4ae8fd10ca05c865e3b1c44da"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl01-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 522240,
+      "sha256": "d702417233d6b769ed32140f53dc890171fc65779964a0b02a31b4a07a3a2325"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl02-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 104005,
+      "sha256": "e08be4f59d3d526ee2ddda4c544b7c016da73c9326d1a2c3c2c9b4f1c293ef04"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl02-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 1587200,
+      "sha256": "1c54ad10d78da13f3aa4af82177ff1bfafee6b09054eed4f1be9ffbbf36b8c2d"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl03-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 43199,
+      "sha256": "a6a6c4d33e89312e50341438174245f7a187c48cae4e374387795b05f0842d8b"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl03-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 1689600,
+      "sha256": "40d96c849c04c7bc41483a3380cab2347d047a5ca66b5646b4c56bd8b2bf746b"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl04-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 362264,
+      "sha256": "3bec9ae0eb2b8f199576fb231395b416e0adf64d0cd32caca9650f193f80aeaa"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl04-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 1054720,
+      "sha256": "204270652c595b52330477c8ed71cd7ef33f028d06dda7a448069b4d2c2f335f"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl05-native.log",
+      "kind": "native-wfb-log",
+      "size_bytes": 349317,
+      "sha256": "7b8d1b8a76725cb1c6f9a8def814f147beb6e56893e717dfda800e03c9a79a0a"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/fl05-role-evidence.tar",
+      "kind": "client-role-evidence",
+      "size_bytes": 1013760,
+      "sha256": "4275af5ae2c665a1e54d88b484b2de60536234d89dbea3411b144091ba04edda"
+    },
+    {
+      "path": "qualification/weft-five-qualification-b0-high/status.jsonl",
+      "kind": "status-sampling-stream",
+      "size_bytes": 58111,
+      "sha256": "3df5a40abd6d3bd28d036c87264c2e875fa81765af16e6fffb3546c4ab2972aa"
+    }
+  ]
+}

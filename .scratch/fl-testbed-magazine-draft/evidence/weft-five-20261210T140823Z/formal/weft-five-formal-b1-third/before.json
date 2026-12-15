@@ -1,0 +1,4781 @@
+{
+  "server_state": "IDLE",
+  "management_web": {
+    "status": "management_web_unavailable",
+    "host": "192.168.0.190",
+    "port": 8080,
+    "error": "WEB_ADDRESS_NOT_ASSIGNED"
+  },
+  "link_required": true,
+  "recent_job": {
+    "job_id": "weft-five-formal-b1-low-mcs",
+    "run_id": "weft-five-formal-b1-low-mcs",
+    "mode": "sync",
+    "target_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/initial.pt",
+    "model_size_bytes": 44770302,
+    "rounds": 8,
+    "round_timeout_seconds": 1500.0,
+    "io_timeout_seconds": 600.0,
+    "live_observation": false,
+    "model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+    "radio_config": null,
+    "started_at": 1796918725.4410808,
+    "preparation_timeout_seconds": 300.0,
+    "algorithm": {
+      "client_entry": "wfb_ng.fl.cifar10_resnet18:client_entry",
+      "aggregate_entry": "wfb_ng.fl.cifar10_resnet18:aggregate_entry",
+      "evaluate_entry": "wfb_ng.fl.cifar10_resnet18:evaluate_entry",
+      "config": {
+        "data_seed": 2026
+      },
+      "radio_policy_entry": null
+    },
+    "radio_results": [],
+    "initial_metrics": {
+      "loss": 2.3218307106018066,
+      "accuracy": 0.1
+    },
+    "server_preparation": {
+      "model_format": "cifar10-resnet18-fp32-v1",
+      "sample_count": 10000,
+      "data_sha256": {
+        "test_batch": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831"
+      },
+      "device": {
+        "type": "cuda",
+        "name": "Orin",
+        "torch_version": "2.5.0a0+872d972e41.nv24.08",
+        "cuda_version": "12.6"
+      },
+      "data_seed": 2026
+    },
+    "current_round": 8,
+    "rounds_completed": 8,
+    "server_phase": "ready",
+    "phase_started_at": 1796921332.0196424,
+    "client_preparation_reports": {
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "sample_count": 10000,
+        "data_sha256": {
+          "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+          "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+          "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+          "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+          "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+        },
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "data_seed": 2026
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "sample_count": 10000,
+        "data_sha256": {
+          "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+          "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+          "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+          "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+          "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+        },
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "data_seed": 2026
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "sample_count": 10000,
+        "data_sha256": {
+          "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+          "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+          "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+          "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+          "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+        },
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "data_seed": 2026
+      },
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "sample_count": 10000,
+        "data_sha256": {
+          "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+          "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+          "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+          "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+          "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+        },
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "data_seed": 2026
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "sample_count": 10000,
+        "data_sha256": {
+          "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+          "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+          "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+          "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+          "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+        },
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "data_seed": 2026
+      }
+    },
+    "round_started_at": 1796921001.3713167,
+    "round_results": [
+      {
+        "round_index": 1,
+        "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/initial.pt",
+        "input_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0001.bin",
+        "output_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+        "committed_nodes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "updates": {
+          "1": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/1/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "56c444baf3677d646d6fb839455c67e481cdbc0926a3506e91d5325c497573e8"
+          },
+          "2": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/2/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "5870ac72eb0763411db816c15ef42ee690ffa9fd759b73934ed26f1e0114cf46"
+          },
+          "3": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/3/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "d7abfa7de23279e4fd55effc593eda586a52a3d5727ed8698b90236f598af43a"
+          },
+          "4": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/4/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "33a3a6da7197c0c22c217afabc11821c51a68ce75926fc0c181719ba577fbef2"
+          },
+          "5": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/5/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "eabf141fbb437b0d4285690f17c7e5543361da2002f637e70585908cf2804019"
+          }
+        },
+        "dropped_out_nodes": [],
+        "client_submission_returns_received": true,
+        "metrics": {
+          "loss": 1.8350250638961791,
+          "accuracy": 0.3028
+        },
+        "verdict": null,
+        "reason": null,
+        "timeline": {
+          "t_pub": 25565.745235257,
+          "t_dl_done": 25589.453438632,
+          "t_accept": {
+            "1": 25789.601897389,
+            "2": 25871.082219208,
+            "3": 25875.117642294,
+            "4": 25790.170223825,
+            "5": 25811.551874555
+          },
+          "all_max": 25875.117642294,
+          "t_eval_done": 25896.031440793,
+          "accuracy": 0.3028,
+          "M0": 0.1
+        },
+        "completed": true,
+        "round_started_monotonic": 25565.663469015,
+        "round_deadline_monotonic": 27065.663469015,
+        "publish_io_started_monotonic": 25565.740217898,
+        "publish_io_deadline_monotonic": 26165.740217898,
+        "publish_io_completed_monotonic": 25589.453438632,
+        "duration_seconds": 330.376,
+        "training": [
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+            "node_id": 1,
+            "round_index": 1,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.9990079450607299,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796918762816,
+            "training_finished_at_ms": 1796918819902,
+            "training_duration_seconds": 57.086350374000176
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+            "node_id": 2,
+            "round_index": 1,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.9799736555099487,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796918769056,
+            "training_finished_at_ms": 1796918826258,
+            "training_duration_seconds": 57.20200762600143
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+            "node_id": 3,
+            "round_index": 1,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.9856205825805664,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796918762374,
+            "training_finished_at_ms": 1796918819336,
+            "training_duration_seconds": 56.96187246699992
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+            "node_id": 4,
+            "round_index": 1,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.9903282566070557,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796918761385,
+            "training_finished_at_ms": 1796918818515,
+            "training_duration_seconds": 57.130318212999555
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+            "node_id": 5,
+            "round_index": 1,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 2.0016108991622925,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796918761412,
+            "training_finished_at_ms": 1796918818423,
+            "training_duration_seconds": 57.01077770700067
+          }
+        ]
+      },
+      {
+        "round_index": 2,
+        "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0001.bin",
+        "input_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+        "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0002.bin",
+        "output_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+        "committed_nodes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "updates": {
+          "1": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/1/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "ca3e2fdecf98532c703ff7be1d18d84bc481d757836c53684ce952f9a2124c99"
+          },
+          "2": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/2/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "7ca83ed787ee451c6b6e8e381f2c7311cff7aee83a469449768f8d2f2dabd3ea"
+          },
+          "3": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/3/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "117e9e05fe9082208aee95578f14bb00150328302fffa0029abd244944bc40c9"
+          },
+          "4": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/4/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "4362c8bb43a00a899eba71bb362f505ffce0b4af6f0e28a43b1c3086700e76fe"
+          },
+          "5": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/5/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "3f8b62541b3b6a3ec9ecd463cd07bcc43d2b77d85894c980407ed15e8f019564"
+          }
+        },
+        "dropped_out_nodes": [],
+        "client_submission_returns_received": true,
+        "metrics": {
+          "loss": 1.7237930488586426,
+          "accuracy": 0.3638
+        },
+        "verdict": null,
+        "reason": null,
+        "timeline": {
+          "t_pub": 25896.157319047,
+          "t_dl_done": 25925.799942266,
+          "t_accept": {
+            "1": 26117.626347504,
+            "2": 26229.849117573,
+            "3": 26224.681544657,
+            "4": 26127.732658197,
+            "5": 26136.06625804
+          },
+          "all_max": 26229.849117573,
+          "t_eval_done": 26250.732190765,
+          "accuracy": 0.3638,
+          "M0": 0.1
+        },
+        "completed": true,
+        "round_started_monotonic": 25896.067076829,
+        "round_deadline_monotonic": 27396.067076829,
+        "publish_io_started_monotonic": 25896.150638183,
+        "publish_io_deadline_monotonic": 26496.150638183,
+        "publish_io_completed_monotonic": 25925.799942266,
+        "duration_seconds": 354.675,
+        "training": [
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+            "node_id": 1,
+            "round_index": 2,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.7302919731140136,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919098744,
+            "training_finished_at_ms": 1796919155773,
+            "training_duration_seconds": 57.02893095900072
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+            "node_id": 2,
+            "round_index": 2,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.719467488861084,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919097302,
+            "training_finished_at_ms": 1796919154520,
+            "training_duration_seconds": 57.218654760999925
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+            "node_id": 3,
+            "round_index": 2,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.728669646835327,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919097282,
+            "training_finished_at_ms": 1796919154264,
+            "training_duration_seconds": 56.98208316099772
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+            "node_id": 4,
+            "round_index": 2,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.728170385169983,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919097301,
+            "training_finished_at_ms": 1796919154348,
+            "training_duration_seconds": 57.04644225800075
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+            "node_id": 5,
+            "round_index": 2,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.7436146644592285,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919097389,
+            "training_finished_at_ms": 1796919154445,
+            "training_duration_seconds": 57.056410393997794
+          }
+        ]
+      },
+      {
+        "round_index": 3,
+        "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0002.bin",
+        "input_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+        "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0003.bin",
+        "output_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+        "committed_nodes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "updates": {
+          "1": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/1/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "e647a05aea32ef3792e0639100baf8fcc958a3c76ac5666fea57121c32204757"
+          },
+          "2": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/2/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "44c0408b5f993edc4eb8d511731be52c31bacd76826f40451b2ef35155c17cd3"
+          },
+          "3": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/3/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "ad065d7dbf9ca957a4c3df320c3221fd561f0fee03f74065e8b7bd314ef0f7e0"
+          },
+          "4": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/4/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "368259b6a1a2295530a54713856da5a463c64e2139026621e22c926f73ace2ac"
+          },
+          "5": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/5/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "43f32fa2ba87abbf3ca4dbaad9e80709c0b921e93fb6e08bd980f4c95bff21f3"
+          }
+        },
+        "dropped_out_nodes": [],
+        "client_submission_returns_received": true,
+        "metrics": {
+          "loss": 1.5778512189865113,
+          "accuracy": 0.418
+        },
+        "verdict": null,
+        "reason": null,
+        "timeline": {
+          "t_pub": 26250.885972756,
+          "t_dl_done": 26274.834420585,
+          "t_accept": {
+            "1": 26465.805838128,
+            "2": 26557.927315085,
+            "3": 26553.090880085,
+            "4": 26469.189350037,
+            "5": 26488.770357659
+          },
+          "all_max": 26557.927315085,
+          "t_eval_done": 26578.751943942,
+          "accuracy": 0.418,
+          "M0": 0.1
+        },
+        "completed": true,
+        "round_started_monotonic": 26250.779578345,
+        "round_deadline_monotonic": 27750.779578345,
+        "publish_io_started_monotonic": 26250.877092723,
+        "publish_io_deadline_monotonic": 26850.877092723,
+        "publish_io_completed_monotonic": 26274.834420585,
+        "duration_seconds": 327.985,
+        "training": [
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+            "node_id": 1,
+            "round_index": 3,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.6110031406402587,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919449192,
+            "training_finished_at_ms": 1796919506039,
+            "training_duration_seconds": 56.847889271000895
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+            "node_id": 2,
+            "round_index": 3,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.6014403316497803,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919446452,
+            "training_finished_at_ms": 1796919503415,
+            "training_duration_seconds": 56.962247220999416
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+            "node_id": 3,
+            "round_index": 3,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.604745224761963,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919446476,
+            "training_finished_at_ms": 1796919503176,
+            "training_duration_seconds": 56.70023268899968
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+            "node_id": 4,
+            "round_index": 3,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.6046750770568847,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919446561,
+            "training_finished_at_ms": 1796919503411,
+            "training_duration_seconds": 56.84940513300171
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+            "node_id": 5,
+            "round_index": 3,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.6201312520980835,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919446500,
+            "training_finished_at_ms": 1796919503324,
+            "training_duration_seconds": 56.824484493001364
+          }
+        ]
+      },
+      {
+        "round_index": 4,
+        "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0003.bin",
+        "input_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+        "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0004.bin",
+        "output_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+        "committed_nodes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "updates": {
+          "1": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/1/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "bc83b41507525ee00297979effe009abb8010e01b51783124d7533f6b43b8676"
+          },
+          "2": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/2/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "c11c24dd5bacfbbd442469d964c68714ae6560ba5e15e732980e51d4bff4dbc3"
+          },
+          "3": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/3/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "45f5262a286ce1ddd2a69bcd19c345ba5c1c73380140580d5501c930fd63e807"
+          },
+          "4": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/4/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "02f2f2b9ade5a8b023936eb9475f41eb4d5ae3b24d5bf35251b33b15b0d999a7"
+          },
+          "5": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/5/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "22817d10cfa7420a91c26ba16680bf743d8b7cc2999f96925d166ad949e6c213"
+          }
+        },
+        "dropped_out_nodes": [],
+        "client_submission_returns_received": true,
+        "metrics": {
+          "loss": 1.445898832130432,
+          "accuracy": 0.4657
+        },
+        "verdict": null,
+        "reason": null,
+        "timeline": {
+          "t_pub": 26578.913931973,
+          "t_dl_done": 26611.205505129,
+          "t_accept": {
+            "1": 26808.559925879,
+            "2": 26891.821935372,
+            "3": 26883.076303709,
+            "4": 26821.696220035,
+            "5": 26805.653866118
+          },
+          "all_max": 26891.821935372,
+          "t_eval_done": 26912.523040532,
+          "accuracy": 0.4657,
+          "M0": 0.1
+        },
+        "completed": true,
+        "round_started_monotonic": 26578.81189125,
+        "round_deadline_monotonic": 28078.81189125,
+        "publish_io_started_monotonic": 26578.903228142,
+        "publish_io_deadline_monotonic": 27178.903228142,
+        "publish_io_completed_monotonic": 26611.205505129,
+        "duration_seconds": 333.726,
+        "training": [
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+            "node_id": 1,
+            "round_index": 4,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.5248560022354125,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919782868,
+            "training_finished_at_ms": 1796919839687,
+            "training_duration_seconds": 56.818701468000654
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+            "node_id": 2,
+            "round_index": 4,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.5016519542694091,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919797695,
+            "training_finished_at_ms": 1796919854700,
+            "training_duration_seconds": 57.0049483469993
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+            "node_id": 3,
+            "round_index": 4,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.504853280067444,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919784490,
+            "training_finished_at_ms": 1796919841179,
+            "training_duration_seconds": 56.68956899399927
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+            "node_id": 4,
+            "round_index": 4,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.5086535766601563,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919791197,
+            "training_finished_at_ms": 1796919848095,
+            "training_duration_seconds": 56.89858211899991
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+            "node_id": 5,
+            "round_index": 4,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.5249715454101562,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796919786412,
+            "training_finished_at_ms": 1796919843246,
+            "training_duration_seconds": 56.83378783800072
+          }
+        ]
+      },
+      {
+        "round_index": 5,
+        "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0004.bin",
+        "input_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+        "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0005.bin",
+        "output_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+        "committed_nodes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "updates": {
+          "1": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/1/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "c9e66b464895564455ddb2e434cfb1ab4089d660dea5c283c92a1415f5b09f41"
+          },
+          "2": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/2/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "90a8172b3547a84e0e1f973bfcd346b85e0e964ddc33ba07666eb1b5eb0de97e"
+          },
+          "3": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/3/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "eee5718239f433676855cb8def362010b56f0731dd812b6ad183d26f152d2345"
+          },
+          "4": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/4/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "ad7268cefbbb718e06866ee6aeb9354dfccbfdf22057bfb6b3dd1cfad8746fcc"
+          },
+          "5": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/5/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "01a8b33e2097fd98cf3bd80d2923716ef7e2ef3bbb29b5980a4ccae337d39ddd"
+          }
+        },
+        "dropped_out_nodes": [],
+        "client_submission_returns_received": true,
+        "metrics": {
+          "loss": 1.3943844137191772,
+          "accuracy": 0.4822
+        },
+        "verdict": null,
+        "reason": null,
+        "timeline": {
+          "t_pub": 26912.695051864,
+          "t_dl_done": 26937.739528089,
+          "t_accept": {
+            "1": 27121.010066997,
+            "2": 27198.098797586,
+            "3": 27195.233433975,
+            "4": 27139.31539185,
+            "5": 27147.929311853
+          },
+          "all_max": 27198.098797586,
+          "t_eval_done": 27218.852253814,
+          "accuracy": 0.4822,
+          "M0": 0.1
+        },
+        "completed": true,
+        "round_started_monotonic": 26912.592756261,
+        "round_deadline_monotonic": 28412.592756261,
+        "publish_io_started_monotonic": 26912.682549851,
+        "publish_io_deadline_monotonic": 27512.682549851,
+        "publish_io_completed_monotonic": 26937.739528089,
+        "duration_seconds": 306.277,
+        "training": [
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+            "node_id": 1,
+            "round_index": 5,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.440159210395813,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920109508,
+            "training_finished_at_ms": 1796920166350,
+            "training_duration_seconds": 56.841904944001726
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+            "node_id": 2,
+            "round_index": 5,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.4265660800933837,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920109390,
+            "training_finished_at_ms": 1796920166441,
+            "training_duration_seconds": 57.050372372999846
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+            "node_id": 3,
+            "round_index": 5,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.4323057891845703,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920109471,
+            "training_finished_at_ms": 1796920166149,
+            "training_duration_seconds": 56.67852561000109
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+            "node_id": 4,
+            "round_index": 5,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.4265416809082032,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920109443,
+            "training_finished_at_ms": 1796920166295,
+            "training_duration_seconds": 56.851750850000826
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+            "node_id": 5,
+            "round_index": 5,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.4441709592819214,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920113267,
+            "training_finished_at_ms": 1796920170088,
+            "training_duration_seconds": 56.821107113002654
+          }
+        ]
+      },
+      {
+        "round_index": 6,
+        "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0005.bin",
+        "input_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+        "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0006.bin",
+        "output_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+        "committed_nodes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "updates": {
+          "1": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/1/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "129554d8d482967d6c45086a4239090aa7d9eb4410b04e289facc53d49dc7edc"
+          },
+          "2": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/2/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "2940fcdcf93dc0fc96ea1cba5246d01c4fcb210a16078cac0115dfa37fd7e099"
+          },
+          "3": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/3/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "66c529dfdcfe320d8ab30575b7f041c2fd293445f109de32fd27db220c55d2ed"
+          },
+          "4": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/4/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "5a6cc056aea7552aba46ec26ac9abfaa59ebd31c9e61091ba15f1fdec5aa305e"
+          },
+          "5": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/5/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "5ffb356f68f8cb8cbe99fe0f7c569c58fff25107e9f17697cf5ea741489e0c29"
+          }
+        },
+        "dropped_out_nodes": [],
+        "client_submission_returns_received": true,
+        "metrics": {
+          "loss": 1.3788152383804322,
+          "accuracy": 0.4932
+        },
+        "verdict": null,
+        "reason": null,
+        "timeline": {
+          "t_pub": 27219.066917797,
+          "t_dl_done": 27244.574418688,
+          "t_accept": {
+            "1": 27435.436958565,
+            "2": 27499.813948436,
+            "3": 27493.987262164,
+            "4": 27436.642092457,
+            "5": 27433.697809801
+          },
+          "all_max": 27499.813948436,
+          "t_eval_done": 27520.685981377,
+          "accuracy": 0.4932,
+          "M0": 0.1
+        },
+        "completed": true,
+        "round_started_monotonic": 27218.924605843,
+        "round_deadline_monotonic": 28718.924605843,
+        "publish_io_started_monotonic": 27219.052868991,
+        "publish_io_deadline_monotonic": 27819.052868991,
+        "publish_io_completed_monotonic": 27244.574418688,
+        "duration_seconds": 301.781,
+        "training": [
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+            "node_id": 1,
+            "round_index": 6,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.3796306324005128,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920416260,
+            "training_finished_at_ms": 1796920473088,
+            "training_duration_seconds": 56.82752117600103
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+            "node_id": 2,
+            "round_index": 6,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.3641352739334107,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920417431,
+            "training_finished_at_ms": 1796920474469,
+            "training_duration_seconds": 57.03832512699955
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+            "node_id": 3,
+            "round_index": 6,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.3567363885879518,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920416291,
+            "training_finished_at_ms": 1796920473129,
+            "training_duration_seconds": 56.838198180998006
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+            "node_id": 4,
+            "round_index": 6,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.3629035203933715,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920417016,
+            "training_finished_at_ms": 1796920473854,
+            "training_duration_seconds": 56.83715251800095
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+            "node_id": 5,
+            "round_index": 6,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.3767311828613282,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920416434,
+            "training_finished_at_ms": 1796920473259,
+            "training_duration_seconds": 56.82404539699928
+          }
+        ]
+      },
+      {
+        "round_index": 7,
+        "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0006.bin",
+        "input_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+        "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0007.bin",
+        "output_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+        "committed_nodes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "updates": {
+          "1": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/1/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "86cf39c33adf8279a91eea0b8e4da91461f936eec5acab072044931eb19085e4"
+          },
+          "2": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/2/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "20f39f056ca2975861885a5119d916c0cf82dcebc6fbc8120caeea9572ea9180"
+          },
+          "3": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/3/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "5d973efa87c33a7f18077565de907fac3131e14b782cbe52d16520b98b5f0294"
+          },
+          "4": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/4/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "724ff2feeaa24aaf1d380f1451270f33723b12bb8347ffcfda3d7b3e69ced7d0"
+          },
+          "5": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/5/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "44a4c721879d3b83fc199fb6d11bcaf6934f3f2938e556de230dc4f47b0abda7"
+          }
+        },
+        "dropped_out_nodes": [],
+        "client_submission_returns_received": true,
+        "metrics": {
+          "loss": 1.2939379068374635,
+          "accuracy": 0.5183
+        },
+        "verdict": null,
+        "reason": null,
+        "timeline": {
+          "t_pub": 27520.874040542,
+          "t_dl_done": 27547.967251843,
+          "t_accept": {
+            "1": 27729.222251416,
+            "2": 27810.360224714,
+            "3": 27811.688551891,
+            "4": 27751.565536639,
+            "5": 27755.21735786
+          },
+          "all_max": 27811.688551891,
+          "t_eval_done": 27832.652198668,
+          "accuracy": 0.5183,
+          "M0": 0.1
+        },
+        "completed": true,
+        "round_started_monotonic": 27520.767985193,
+        "round_deadline_monotonic": 29020.767985193,
+        "publish_io_started_monotonic": 27520.859374249,
+        "publish_io_deadline_monotonic": 28120.859374249,
+        "publish_io_completed_monotonic": 27547.967251843,
+        "duration_seconds": 311.906,
+        "training": [
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+            "node_id": 1,
+            "round_index": 7,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.3204895065307618,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920719645,
+            "training_finished_at_ms": 1796920776549,
+            "training_duration_seconds": 56.904069678999804
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+            "node_id": 2,
+            "round_index": 7,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.3031047853469848,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920722016,
+            "training_finished_at_ms": 1796920779053,
+            "training_duration_seconds": 57.03717649900136
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+            "node_id": 3,
+            "round_index": 7,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.3055057308197022,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920721148,
+            "training_finished_at_ms": 1796920777842,
+            "training_duration_seconds": 56.69429787300032
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+            "node_id": 4,
+            "round_index": 7,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.3070046890258789,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920720162,
+            "training_finished_at_ms": 1796920777038,
+            "training_duration_seconds": 56.87637797800198
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+            "node_id": 5,
+            "round_index": 7,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.3212980363845825,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796920719586,
+            "training_finished_at_ms": 1796920776455,
+            "training_duration_seconds": 56.86953278600049
+          }
+        ]
+      },
+      {
+        "round_index": 8,
+        "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0007.bin",
+        "input_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+        "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0008.bin",
+        "output_model_sha256": "6ec0f21c1b1c306c549e6e8ebfcfd8b028d7dd107afe10a105fe745227cf40c0",
+        "committed_nodes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "updates": {
+          "1": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/1/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "51d60c1877fb0fa8213de7fb2598aba822243f22033a4417fa263809c83e4f28"
+          },
+          "2": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/2/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "9b4dc05d08f7cb0b177c603a7d94461ec5e036cbe9e34fc9a9c5048efd5769de"
+          },
+          "3": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/3/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "7ae844d8fbff4dd94f00a18f5bad8635f632ce08d16e29c497853d42452eccea"
+          },
+          "4": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/4/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "d6b606b4397bf007ea76a7d3d45cb7a3950733ba14674f7e07497c417ec7bcc9"
+          },
+          "5": {
+            "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/5/update.bin",
+            "size_bytes": 44770686,
+            "sha256": "eeb3f016a027d66f9e16b70c65c11029c73e34f63b384dac182a9f1d44698922"
+          }
+        },
+        "dropped_out_nodes": [],
+        "client_submission_returns_received": true,
+        "metrics": {
+          "loss": 1.446836401939392,
+          "accuracy": 0.4762
+        },
+        "verdict": true,
+        "reason": "末轮准确率高于初始且损失低于初始",
+        "timeline": {
+          "t_pub": 27832.866964578,
+          "t_dl_done": 27860.114297271,
+          "t_accept": {
+            "1": 28046.097714887,
+            "2": 28142.436631817,
+            "3": 28138.893037506,
+            "4": 28071.609531063,
+            "5": 28054.015061965
+          },
+          "all_max": 28142.436631817,
+          "t_eval_done": 28163.247593228,
+          "accuracy": 0.4762,
+          "M0": 0.1
+        },
+        "completed": true,
+        "round_started_monotonic": 27832.750585197,
+        "round_deadline_monotonic": 29332.750585197,
+        "publish_io_started_monotonic": 27832.850633151,
+        "publish_io_deadline_monotonic": 28432.850633151,
+        "publish_io_completed_monotonic": 27860.114297271,
+        "duration_seconds": 330.516,
+        "training": [
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+            "node_id": 1,
+            "round_index": 8,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.2715411111831665,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796921031889,
+            "training_finished_at_ms": 1796921088821,
+            "training_duration_seconds": 56.93187555499753
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+            "node_id": 2,
+            "round_index": 8,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.258334231376648,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796921031946,
+            "training_finished_at_ms": 1796921088917,
+            "training_duration_seconds": 56.97110697300013
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+            "node_id": 3,
+            "round_index": 8,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.2534751873016357,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796921033653,
+            "training_finished_at_ms": 1796921090548,
+            "training_duration_seconds": 56.89515750699866
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+            "node_id": 4,
+            "round_index": 8,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.2500846622467041,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796921031836,
+            "training_finished_at_ms": 1796921088667,
+            "training_duration_seconds": 56.83112725400133
+          },
+          {
+            "model_format": "cifar10-resnet18-fp32-v1",
+            "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+            "node_id": 5,
+            "round_index": 8,
+            "sample_count": 10000,
+            "optimizer_steps": 157,
+            "train_loss": 1.2665040012359619,
+            "device": {
+              "type": "cuda",
+              "name": "Orin",
+              "torch_version": "2.5.0a0+872d972e41.nv24.08",
+              "cuda_version": "12.6"
+            },
+            "training_started_at_ms": 1796921031880,
+            "training_finished_at_ms": 1796921088708,
+            "training_duration_seconds": 56.82750189199942
+          }
+        ]
+      }
+    ],
+    "effect_result": {
+      "round_index": 8,
+      "metrics": {
+        "loss": 1.446836401939392,
+        "accuracy": 0.4762
+      },
+      "verdict": true,
+      "reason": "末轮准确率高于初始且损失低于初始"
+    },
+    "radio_boundary_round": 8,
+    "summary": {
+      "schema_version": 1,
+      "job_id": "weft-five-formal-b1-low-mcs",
+      "run_id": "weft-five-formal-b1-low-mcs",
+      "mode": "sync",
+      "status": "succeeded",
+      "execution_result": "succeeded",
+      "rounds_total": 8,
+      "rounds_completed": 8,
+      "target_nodes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "initial_metrics": {
+        "loss": 2.3218307106018066,
+        "accuracy": 0.1
+      },
+      "effect_result": {
+        "round_index": 8,
+        "metrics": {
+          "loss": 1.446836401939392,
+          "accuracy": 0.4762
+        },
+        "verdict": true,
+        "reason": "末轮准确率高于初始且损失低于初始"
+      },
+      "rounds": [
+        {
+          "round_index": 1,
+          "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/initial.pt",
+          "input_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+          "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0001.bin",
+          "output_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+          "committed_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "updates": {
+            "1": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/1/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "56c444baf3677d646d6fb839455c67e481cdbc0926a3506e91d5325c497573e8"
+            },
+            "2": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/2/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "5870ac72eb0763411db816c15ef42ee690ffa9fd759b73934ed26f1e0114cf46"
+            },
+            "3": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/3/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "d7abfa7de23279e4fd55effc593eda586a52a3d5727ed8698b90236f598af43a"
+            },
+            "4": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/4/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "33a3a6da7197c0c22c217afabc11821c51a68ce75926fc0c181719ba577fbef2"
+            },
+            "5": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/5/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "eabf141fbb437b0d4285690f17c7e5543361da2002f637e70585908cf2804019"
+            }
+          },
+          "dropped_out_nodes": [],
+          "client_submission_returns_received": true,
+          "metrics": {
+            "loss": 1.8350250638961791,
+            "accuracy": 0.3028
+          },
+          "verdict": null,
+          "reason": null,
+          "timeline": {
+            "t_pub": 25565.745235257,
+            "t_dl_done": 25589.453438632,
+            "t_accept": {
+              "1": 25789.601897389,
+              "2": 25871.082219208,
+              "3": 25875.117642294,
+              "4": 25790.170223825,
+              "5": 25811.551874555
+            },
+            "all_max": 25875.117642294,
+            "t_eval_done": 25896.031440793,
+            "accuracy": 0.3028,
+            "M0": 0.1
+          },
+          "completed": true,
+          "round_started_monotonic": 25565.663469015,
+          "round_deadline_monotonic": 27065.663469015,
+          "publish_io_started_monotonic": 25565.740217898,
+          "publish_io_deadline_monotonic": 26165.740217898,
+          "publish_io_completed_monotonic": 25589.453438632,
+          "duration_seconds": 330.376,
+          "training": [
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+              "node_id": 1,
+              "round_index": 1,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.9990079450607299,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796918762816,
+              "training_finished_at_ms": 1796918819902,
+              "training_duration_seconds": 57.086350374000176
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+              "node_id": 2,
+              "round_index": 1,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.9799736555099487,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796918769056,
+              "training_finished_at_ms": 1796918826258,
+              "training_duration_seconds": 57.20200762600143
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+              "node_id": 3,
+              "round_index": 1,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.9856205825805664,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796918762374,
+              "training_finished_at_ms": 1796918819336,
+              "training_duration_seconds": 56.96187246699992
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+              "node_id": 4,
+              "round_index": 1,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.9903282566070557,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796918761385,
+              "training_finished_at_ms": 1796918818515,
+              "training_duration_seconds": 57.130318212999555
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+              "node_id": 5,
+              "round_index": 1,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 2.0016108991622925,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796918761412,
+              "training_finished_at_ms": 1796918818423,
+              "training_duration_seconds": 57.01077770700067
+            }
+          ]
+        },
+        {
+          "round_index": 2,
+          "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0001.bin",
+          "input_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+          "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0002.bin",
+          "output_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+          "committed_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "updates": {
+            "1": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/1/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "ca3e2fdecf98532c703ff7be1d18d84bc481d757836c53684ce952f9a2124c99"
+            },
+            "2": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/2/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "7ca83ed787ee451c6b6e8e381f2c7311cff7aee83a469449768f8d2f2dabd3ea"
+            },
+            "3": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/3/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "117e9e05fe9082208aee95578f14bb00150328302fffa0029abd244944bc40c9"
+            },
+            "4": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/4/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "4362c8bb43a00a899eba71bb362f505ffce0b4af6f0e28a43b1c3086700e76fe"
+            },
+            "5": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/5/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "3f8b62541b3b6a3ec9ecd463cd07bcc43d2b77d85894c980407ed15e8f019564"
+            }
+          },
+          "dropped_out_nodes": [],
+          "client_submission_returns_received": true,
+          "metrics": {
+            "loss": 1.7237930488586426,
+            "accuracy": 0.3638
+          },
+          "verdict": null,
+          "reason": null,
+          "timeline": {
+            "t_pub": 25896.157319047,
+            "t_dl_done": 25925.799942266,
+            "t_accept": {
+              "1": 26117.626347504,
+              "2": 26229.849117573,
+              "3": 26224.681544657,
+              "4": 26127.732658197,
+              "5": 26136.06625804
+            },
+            "all_max": 26229.849117573,
+            "t_eval_done": 26250.732190765,
+            "accuracy": 0.3638,
+            "M0": 0.1
+          },
+          "completed": true,
+          "round_started_monotonic": 25896.067076829,
+          "round_deadline_monotonic": 27396.067076829,
+          "publish_io_started_monotonic": 25896.150638183,
+          "publish_io_deadline_monotonic": 26496.150638183,
+          "publish_io_completed_monotonic": 25925.799942266,
+          "duration_seconds": 354.675,
+          "training": [
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+              "node_id": 1,
+              "round_index": 2,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.7302919731140136,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919098744,
+              "training_finished_at_ms": 1796919155773,
+              "training_duration_seconds": 57.02893095900072
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+              "node_id": 2,
+              "round_index": 2,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.719467488861084,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919097302,
+              "training_finished_at_ms": 1796919154520,
+              "training_duration_seconds": 57.218654760999925
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+              "node_id": 3,
+              "round_index": 2,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.728669646835327,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919097282,
+              "training_finished_at_ms": 1796919154264,
+              "training_duration_seconds": 56.98208316099772
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+              "node_id": 4,
+              "round_index": 2,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.728170385169983,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919097301,
+              "training_finished_at_ms": 1796919154348,
+              "training_duration_seconds": 57.04644225800075
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+              "node_id": 5,
+              "round_index": 2,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.7436146644592285,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919097389,
+              "training_finished_at_ms": 1796919154445,
+              "training_duration_seconds": 57.056410393997794
+            }
+          ]
+        },
+        {
+          "round_index": 3,
+          "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0002.bin",
+          "input_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+          "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0003.bin",
+          "output_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+          "committed_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "updates": {
+            "1": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/1/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "e647a05aea32ef3792e0639100baf8fcc958a3c76ac5666fea57121c32204757"
+            },
+            "2": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/2/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "44c0408b5f993edc4eb8d511731be52c31bacd76826f40451b2ef35155c17cd3"
+            },
+            "3": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/3/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "ad065d7dbf9ca957a4c3df320c3221fd561f0fee03f74065e8b7bd314ef0f7e0"
+            },
+            "4": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/4/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "368259b6a1a2295530a54713856da5a463c64e2139026621e22c926f73ace2ac"
+            },
+            "5": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/5/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "43f32fa2ba87abbf3ca4dbaad9e80709c0b921e93fb6e08bd980f4c95bff21f3"
+            }
+          },
+          "dropped_out_nodes": [],
+          "client_submission_returns_received": true,
+          "metrics": {
+            "loss": 1.5778512189865113,
+            "accuracy": 0.418
+          },
+          "verdict": null,
+          "reason": null,
+          "timeline": {
+            "t_pub": 26250.885972756,
+            "t_dl_done": 26274.834420585,
+            "t_accept": {
+              "1": 26465.805838128,
+              "2": 26557.927315085,
+              "3": 26553.090880085,
+              "4": 26469.189350037,
+              "5": 26488.770357659
+            },
+            "all_max": 26557.927315085,
+            "t_eval_done": 26578.751943942,
+            "accuracy": 0.418,
+            "M0": 0.1
+          },
+          "completed": true,
+          "round_started_monotonic": 26250.779578345,
+          "round_deadline_monotonic": 27750.779578345,
+          "publish_io_started_monotonic": 26250.877092723,
+          "publish_io_deadline_monotonic": 26850.877092723,
+          "publish_io_completed_monotonic": 26274.834420585,
+          "duration_seconds": 327.985,
+          "training": [
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+              "node_id": 1,
+              "round_index": 3,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.6110031406402587,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919449192,
+              "training_finished_at_ms": 1796919506039,
+              "training_duration_seconds": 56.847889271000895
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+              "node_id": 2,
+              "round_index": 3,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.6014403316497803,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919446452,
+              "training_finished_at_ms": 1796919503415,
+              "training_duration_seconds": 56.962247220999416
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+              "node_id": 3,
+              "round_index": 3,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.604745224761963,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919446476,
+              "training_finished_at_ms": 1796919503176,
+              "training_duration_seconds": 56.70023268899968
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+              "node_id": 4,
+              "round_index": 3,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.6046750770568847,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919446561,
+              "training_finished_at_ms": 1796919503411,
+              "training_duration_seconds": 56.84940513300171
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+              "node_id": 5,
+              "round_index": 3,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.6201312520980835,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919446500,
+              "training_finished_at_ms": 1796919503324,
+              "training_duration_seconds": 56.824484493001364
+            }
+          ]
+        },
+        {
+          "round_index": 4,
+          "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0003.bin",
+          "input_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+          "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0004.bin",
+          "output_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+          "committed_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "updates": {
+            "1": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/1/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "bc83b41507525ee00297979effe009abb8010e01b51783124d7533f6b43b8676"
+            },
+            "2": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/2/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "c11c24dd5bacfbbd442469d964c68714ae6560ba5e15e732980e51d4bff4dbc3"
+            },
+            "3": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/3/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "45f5262a286ce1ddd2a69bcd19c345ba5c1c73380140580d5501c930fd63e807"
+            },
+            "4": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/4/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "02f2f2b9ade5a8b023936eb9475f41eb4d5ae3b24d5bf35251b33b15b0d999a7"
+            },
+            "5": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/5/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "22817d10cfa7420a91c26ba16680bf743d8b7cc2999f96925d166ad949e6c213"
+            }
+          },
+          "dropped_out_nodes": [],
+          "client_submission_returns_received": true,
+          "metrics": {
+            "loss": 1.445898832130432,
+            "accuracy": 0.4657
+          },
+          "verdict": null,
+          "reason": null,
+          "timeline": {
+            "t_pub": 26578.913931973,
+            "t_dl_done": 26611.205505129,
+            "t_accept": {
+              "1": 26808.559925879,
+              "2": 26891.821935372,
+              "3": 26883.076303709,
+              "4": 26821.696220035,
+              "5": 26805.653866118
+            },
+            "all_max": 26891.821935372,
+            "t_eval_done": 26912.523040532,
+            "accuracy": 0.4657,
+            "M0": 0.1
+          },
+          "completed": true,
+          "round_started_monotonic": 26578.81189125,
+          "round_deadline_monotonic": 28078.81189125,
+          "publish_io_started_monotonic": 26578.903228142,
+          "publish_io_deadline_monotonic": 27178.903228142,
+          "publish_io_completed_monotonic": 26611.205505129,
+          "duration_seconds": 333.726,
+          "training": [
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+              "node_id": 1,
+              "round_index": 4,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.5248560022354125,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919782868,
+              "training_finished_at_ms": 1796919839687,
+              "training_duration_seconds": 56.818701468000654
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+              "node_id": 2,
+              "round_index": 4,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.5016519542694091,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919797695,
+              "training_finished_at_ms": 1796919854700,
+              "training_duration_seconds": 57.0049483469993
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+              "node_id": 3,
+              "round_index": 4,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.504853280067444,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919784490,
+              "training_finished_at_ms": 1796919841179,
+              "training_duration_seconds": 56.68956899399927
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+              "node_id": 4,
+              "round_index": 4,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.5086535766601563,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919791197,
+              "training_finished_at_ms": 1796919848095,
+              "training_duration_seconds": 56.89858211899991
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+              "node_id": 5,
+              "round_index": 4,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.5249715454101562,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796919786412,
+              "training_finished_at_ms": 1796919843246,
+              "training_duration_seconds": 56.83378783800072
+            }
+          ]
+        },
+        {
+          "round_index": 5,
+          "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0004.bin",
+          "input_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+          "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0005.bin",
+          "output_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+          "committed_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "updates": {
+            "1": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/1/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "c9e66b464895564455ddb2e434cfb1ab4089d660dea5c283c92a1415f5b09f41"
+            },
+            "2": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/2/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "90a8172b3547a84e0e1f973bfcd346b85e0e964ddc33ba07666eb1b5eb0de97e"
+            },
+            "3": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/3/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "eee5718239f433676855cb8def362010b56f0731dd812b6ad183d26f152d2345"
+            },
+            "4": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/4/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "ad7268cefbbb718e06866ee6aeb9354dfccbfdf22057bfb6b3dd1cfad8746fcc"
+            },
+            "5": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/5/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "01a8b33e2097fd98cf3bd80d2923716ef7e2ef3bbb29b5980a4ccae337d39ddd"
+            }
+          },
+          "dropped_out_nodes": [],
+          "client_submission_returns_received": true,
+          "metrics": {
+            "loss": 1.3943844137191772,
+            "accuracy": 0.4822
+          },
+          "verdict": null,
+          "reason": null,
+          "timeline": {
+            "t_pub": 26912.695051864,
+            "t_dl_done": 26937.739528089,
+            "t_accept": {
+              "1": 27121.010066997,
+              "2": 27198.098797586,
+              "3": 27195.233433975,
+              "4": 27139.31539185,
+              "5": 27147.929311853
+            },
+            "all_max": 27198.098797586,
+            "t_eval_done": 27218.852253814,
+            "accuracy": 0.4822,
+            "M0": 0.1
+          },
+          "completed": true,
+          "round_started_monotonic": 26912.592756261,
+          "round_deadline_monotonic": 28412.592756261,
+          "publish_io_started_monotonic": 26912.682549851,
+          "publish_io_deadline_monotonic": 27512.682549851,
+          "publish_io_completed_monotonic": 26937.739528089,
+          "duration_seconds": 306.277,
+          "training": [
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+              "node_id": 1,
+              "round_index": 5,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.440159210395813,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920109508,
+              "training_finished_at_ms": 1796920166350,
+              "training_duration_seconds": 56.841904944001726
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+              "node_id": 2,
+              "round_index": 5,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.4265660800933837,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920109390,
+              "training_finished_at_ms": 1796920166441,
+              "training_duration_seconds": 57.050372372999846
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+              "node_id": 3,
+              "round_index": 5,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.4323057891845703,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920109471,
+              "training_finished_at_ms": 1796920166149,
+              "training_duration_seconds": 56.67852561000109
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+              "node_id": 4,
+              "round_index": 5,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.4265416809082032,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920109443,
+              "training_finished_at_ms": 1796920166295,
+              "training_duration_seconds": 56.851750850000826
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+              "node_id": 5,
+              "round_index": 5,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.4441709592819214,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920113267,
+              "training_finished_at_ms": 1796920170088,
+              "training_duration_seconds": 56.821107113002654
+            }
+          ]
+        },
+        {
+          "round_index": 6,
+          "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0005.bin",
+          "input_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+          "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0006.bin",
+          "output_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+          "committed_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "updates": {
+            "1": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/1/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "129554d8d482967d6c45086a4239090aa7d9eb4410b04e289facc53d49dc7edc"
+            },
+            "2": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/2/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "2940fcdcf93dc0fc96ea1cba5246d01c4fcb210a16078cac0115dfa37fd7e099"
+            },
+            "3": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/3/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "66c529dfdcfe320d8ab30575b7f041c2fd293445f109de32fd27db220c55d2ed"
+            },
+            "4": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/4/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "5a6cc056aea7552aba46ec26ac9abfaa59ebd31c9e61091ba15f1fdec5aa305e"
+            },
+            "5": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/5/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "5ffb356f68f8cb8cbe99fe0f7c569c58fff25107e9f17697cf5ea741489e0c29"
+            }
+          },
+          "dropped_out_nodes": [],
+          "client_submission_returns_received": true,
+          "metrics": {
+            "loss": 1.3788152383804322,
+            "accuracy": 0.4932
+          },
+          "verdict": null,
+          "reason": null,
+          "timeline": {
+            "t_pub": 27219.066917797,
+            "t_dl_done": 27244.574418688,
+            "t_accept": {
+              "1": 27435.436958565,
+              "2": 27499.813948436,
+              "3": 27493.987262164,
+              "4": 27436.642092457,
+              "5": 27433.697809801
+            },
+            "all_max": 27499.813948436,
+            "t_eval_done": 27520.685981377,
+            "accuracy": 0.4932,
+            "M0": 0.1
+          },
+          "completed": true,
+          "round_started_monotonic": 27218.924605843,
+          "round_deadline_monotonic": 28718.924605843,
+          "publish_io_started_monotonic": 27219.052868991,
+          "publish_io_deadline_monotonic": 27819.052868991,
+          "publish_io_completed_monotonic": 27244.574418688,
+          "duration_seconds": 301.781,
+          "training": [
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+              "node_id": 1,
+              "round_index": 6,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.3796306324005128,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920416260,
+              "training_finished_at_ms": 1796920473088,
+              "training_duration_seconds": 56.82752117600103
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+              "node_id": 2,
+              "round_index": 6,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.3641352739334107,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920417431,
+              "training_finished_at_ms": 1796920474469,
+              "training_duration_seconds": 57.03832512699955
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+              "node_id": 3,
+              "round_index": 6,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.3567363885879518,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920416291,
+              "training_finished_at_ms": 1796920473129,
+              "training_duration_seconds": 56.838198180998006
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+              "node_id": 4,
+              "round_index": 6,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.3629035203933715,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920417016,
+              "training_finished_at_ms": 1796920473854,
+              "training_duration_seconds": 56.83715251800095
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+              "node_id": 5,
+              "round_index": 6,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.3767311828613282,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920416434,
+              "training_finished_at_ms": 1796920473259,
+              "training_duration_seconds": 56.82404539699928
+            }
+          ]
+        },
+        {
+          "round_index": 7,
+          "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0006.bin",
+          "input_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+          "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0007.bin",
+          "output_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+          "committed_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "updates": {
+            "1": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/1/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "86cf39c33adf8279a91eea0b8e4da91461f936eec5acab072044931eb19085e4"
+            },
+            "2": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/2/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "20f39f056ca2975861885a5119d916c0cf82dcebc6fbc8120caeea9572ea9180"
+            },
+            "3": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/3/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "5d973efa87c33a7f18077565de907fac3131e14b782cbe52d16520b98b5f0294"
+            },
+            "4": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/4/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "724ff2feeaa24aaf1d380f1451270f33723b12bb8347ffcfda3d7b3e69ced7d0"
+            },
+            "5": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/5/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "44a4c721879d3b83fc199fb6d11bcaf6934f3f2938e556de230dc4f47b0abda7"
+            }
+          },
+          "dropped_out_nodes": [],
+          "client_submission_returns_received": true,
+          "metrics": {
+            "loss": 1.2939379068374635,
+            "accuracy": 0.5183
+          },
+          "verdict": null,
+          "reason": null,
+          "timeline": {
+            "t_pub": 27520.874040542,
+            "t_dl_done": 27547.967251843,
+            "t_accept": {
+              "1": 27729.222251416,
+              "2": 27810.360224714,
+              "3": 27811.688551891,
+              "4": 27751.565536639,
+              "5": 27755.21735786
+            },
+            "all_max": 27811.688551891,
+            "t_eval_done": 27832.652198668,
+            "accuracy": 0.5183,
+            "M0": 0.1
+          },
+          "completed": true,
+          "round_started_monotonic": 27520.767985193,
+          "round_deadline_monotonic": 29020.767985193,
+          "publish_io_started_monotonic": 27520.859374249,
+          "publish_io_deadline_monotonic": 28120.859374249,
+          "publish_io_completed_monotonic": 27547.967251843,
+          "duration_seconds": 311.906,
+          "training": [
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+              "node_id": 1,
+              "round_index": 7,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.3204895065307618,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920719645,
+              "training_finished_at_ms": 1796920776549,
+              "training_duration_seconds": 56.904069678999804
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+              "node_id": 2,
+              "round_index": 7,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.3031047853469848,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920722016,
+              "training_finished_at_ms": 1796920779053,
+              "training_duration_seconds": 57.03717649900136
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+              "node_id": 3,
+              "round_index": 7,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.3055057308197022,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920721148,
+              "training_finished_at_ms": 1796920777842,
+              "training_duration_seconds": 56.69429787300032
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+              "node_id": 4,
+              "round_index": 7,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.3070046890258789,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920720162,
+              "training_finished_at_ms": 1796920777038,
+              "training_duration_seconds": 56.87637797800198
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+              "node_id": 5,
+              "round_index": 7,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.3212980363845825,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796920719586,
+              "training_finished_at_ms": 1796920776455,
+              "training_duration_seconds": 56.86953278600049
+            }
+          ]
+        },
+        {
+          "round_index": 8,
+          "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0007.bin",
+          "input_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+          "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0008.bin",
+          "output_model_sha256": "6ec0f21c1b1c306c549e6e8ebfcfd8b028d7dd107afe10a105fe745227cf40c0",
+          "committed_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "updates": {
+            "1": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/1/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "51d60c1877fb0fa8213de7fb2598aba822243f22033a4417fa263809c83e4f28"
+            },
+            "2": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/2/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "9b4dc05d08f7cb0b177c603a7d94461ec5e036cbe9e34fc9a9c5048efd5769de"
+            },
+            "3": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/3/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "7ae844d8fbff4dd94f00a18f5bad8635f632ce08d16e29c497853d42452eccea"
+            },
+            "4": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/4/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "d6b606b4397bf007ea76a7d3d45cb7a3950733ba14674f7e07497c417ec7bcc9"
+            },
+            "5": {
+              "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/5/update.bin",
+              "size_bytes": 44770686,
+              "sha256": "eeb3f016a027d66f9e16b70c65c11029c73e34f63b384dac182a9f1d44698922"
+            }
+          },
+          "dropped_out_nodes": [],
+          "client_submission_returns_received": true,
+          "metrics": {
+            "loss": 1.446836401939392,
+            "accuracy": 0.4762
+          },
+          "verdict": true,
+          "reason": "末轮准确率高于初始且损失低于初始",
+          "timeline": {
+            "t_pub": 27832.866964578,
+            "t_dl_done": 27860.114297271,
+            "t_accept": {
+              "1": 28046.097714887,
+              "2": 28142.436631817,
+              "3": 28138.893037506,
+              "4": 28071.609531063,
+              "5": 28054.015061965
+            },
+            "all_max": 28142.436631817,
+            "t_eval_done": 28163.247593228,
+            "accuracy": 0.4762,
+            "M0": 0.1
+          },
+          "completed": true,
+          "round_started_monotonic": 27832.750585197,
+          "round_deadline_monotonic": 29332.750585197,
+          "publish_io_started_monotonic": 27832.850633151,
+          "publish_io_deadline_monotonic": 28432.850633151,
+          "publish_io_completed_monotonic": 27860.114297271,
+          "duration_seconds": 330.516,
+          "training": [
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+              "node_id": 1,
+              "round_index": 8,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.2715411111831665,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796921031889,
+              "training_finished_at_ms": 1796921088821,
+              "training_duration_seconds": 56.93187555499753
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+              "node_id": 2,
+              "round_index": 8,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.258334231376648,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796921031946,
+              "training_finished_at_ms": 1796921088917,
+              "training_duration_seconds": 56.97110697300013
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+              "node_id": 3,
+              "round_index": 8,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.2534751873016357,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796921033653,
+              "training_finished_at_ms": 1796921090548,
+              "training_duration_seconds": 56.89515750699866
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+              "node_id": 4,
+              "round_index": 8,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.2500846622467041,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796921031836,
+              "training_finished_at_ms": 1796921088667,
+              "training_duration_seconds": 56.83112725400133
+            },
+            {
+              "model_format": "cifar10-resnet18-fp32-v1",
+              "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+              "node_id": 5,
+              "round_index": 8,
+              "sample_count": 10000,
+              "optimizer_steps": 157,
+              "train_loss": 1.2665040012359619,
+              "device": {
+                "type": "cuda",
+                "name": "Orin",
+                "torch_version": "2.5.0a0+872d972e41.nv24.08",
+                "cuda_version": "12.6"
+              },
+              "training_started_at_ms": 1796921031880,
+              "training_finished_at_ms": 1796921088708,
+              "training_duration_seconds": 56.82750189199942
+            }
+          ]
+        }
+      ],
+      "final_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0008.bin",
+      "final_model_sha256": "6ec0f21c1b1c306c549e6e8ebfcfd8b028d7dd107afe10a105fe745227cf40c0",
+      "final_model_size_bytes": 44770302,
+      "events": [
+        {
+          "type": "JOB_STARTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796918734.1920059,
+          "monotonic": 25565.653751489,
+          "target_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rounds": 8,
+          "initial_metrics": {
+            "loss": 2.3218307106018066,
+            "accuracy": 0.1
+          }
+        },
+        {
+          "type": "ROUND_STARTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796918734.272431,
+          "monotonic": 25565.734177661,
+          "round_index": 1,
+          "input_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+          "round_started_monotonic": 25565.663469015,
+          "round_deadline_monotonic": 27065.663469015
+        },
+        {
+          "type": "MODEL_PUBLISH_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796918734.2785094,
+          "monotonic": 25565.740253899,
+          "round_index": 1,
+          "io_started_monotonic": 25565.740217898,
+          "io_deadline_monotonic": 26165.740217898,
+          "round_deadline_monotonic": 27065.663469015
+        },
+        {
+          "type": "MODEL_PUBLISHED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796918757.9917583,
+          "monotonic": 25589.453503018,
+          "round_index": 1,
+          "model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+          "io_completed_monotonic": 25589.453438632,
+          "round_deadline_monotonic": 27065.663469015
+        },
+        {
+          "type": "WAIT_FOR_UPDATES_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796918758.0007844,
+          "monotonic": 25589.462528972,
+          "round_index": 1,
+          "round_deadline_monotonic": 27065.663469015
+        },
+        {
+          "type": "UPDATES_COLLECTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919044.4000335,
+          "monotonic": 25875.861779139,
+          "round_index": 1,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dropped_out_nodes": [],
+          "round_deadline_monotonic": 27065.663469015
+        },
+        {
+          "type": "AGGREGATE_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919044.4053738,
+          "monotonic": 25875.867118461,
+          "round_index": 1,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "round_deadline_monotonic": 27065.663469015
+        },
+        {
+          "type": "AGGREGATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919050.7933342,
+          "monotonic": 25882.255082026,
+          "round_index": 1,
+          "output_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+          "round_deadline_monotonic": 27065.663469015
+        },
+        {
+          "type": "EVALUATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919064.5697634,
+          "monotonic": 25896.031508027,
+          "round_index": 1,
+          "metrics": {
+            "loss": 1.8350250638961791,
+            "accuracy": 0.3028
+          },
+          "verdict": null,
+          "reason": null,
+          "round_deadline_monotonic": 27065.663469015
+        },
+        {
+          "type": "ROUND_REPORT_WAIT_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919064.5776007,
+          "monotonic": 25896.039345565,
+          "round_index": 1,
+          "round_deadline_monotonic": 27065.663469015
+        },
+        {
+          "type": "ROUND_REPORT_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919064.5847342,
+          "monotonic": 25896.046478763,
+          "round_index": 1,
+          "round_deadline_monotonic": 27065.663469015
+        },
+        {
+          "type": "ROUND_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919064.5933006,
+          "monotonic": 25896.055045218,
+          "round_index": 1,
+          "summary": {
+            "round_index": 1,
+            "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/initial.pt",
+            "input_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+            "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0001.bin",
+            "output_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+            "committed_nodes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "updates": {
+              "1": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/1/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "56c444baf3677d646d6fb839455c67e481cdbc0926a3506e91d5325c497573e8"
+              },
+              "2": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/2/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "5870ac72eb0763411db816c15ef42ee690ffa9fd759b73934ed26f1e0114cf46"
+              },
+              "3": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/3/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "d7abfa7de23279e4fd55effc593eda586a52a3d5727ed8698b90236f598af43a"
+              },
+              "4": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/4/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "33a3a6da7197c0c22c217afabc11821c51a68ce75926fc0c181719ba577fbef2"
+              },
+              "5": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/1897aefe-ba5e-4a2b-b5f8-f60a86410025/updates/5/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "eabf141fbb437b0d4285690f17c7e5543361da2002f637e70585908cf2804019"
+              }
+            },
+            "dropped_out_nodes": [],
+            "client_submission_returns_received": true,
+            "metrics": {
+              "loss": 1.8350250638961791,
+              "accuracy": 0.3028
+            },
+            "verdict": null,
+            "reason": null,
+            "timeline": {
+              "t_pub": 25565.745235257,
+              "t_dl_done": 25589.453438632,
+              "t_accept": {
+                "1": 25789.601897389,
+                "2": 25871.082219208,
+                "3": 25875.117642294,
+                "4": 25790.170223825,
+                "5": 25811.551874555
+              },
+              "all_max": 25875.117642294,
+              "t_eval_done": 25896.031440793,
+              "accuracy": 0.3028,
+              "M0": 0.1
+            },
+            "completed": true,
+            "round_started_monotonic": 25565.663469015,
+            "round_deadline_monotonic": 27065.663469015,
+            "publish_io_started_monotonic": 25565.740217898,
+            "publish_io_deadline_monotonic": 26165.740217898,
+            "publish_io_completed_monotonic": 25589.453438632,
+            "duration_seconds": 330.376
+          }
+        },
+        {
+          "type": "ROUND_STARTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919064.681309,
+          "monotonic": 25896.14305534,
+          "round_index": 2,
+          "input_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+          "round_started_monotonic": 25896.067076829,
+          "round_deadline_monotonic": 27396.067076829
+        },
+        {
+          "type": "MODEL_PUBLISH_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919064.688924,
+          "monotonic": 25896.150668872,
+          "round_index": 2,
+          "io_started_monotonic": 25896.150638183,
+          "io_deadline_monotonic": 26496.150638183,
+          "round_deadline_monotonic": 27396.067076829
+        },
+        {
+          "type": "MODEL_PUBLISHED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919094.338253,
+          "monotonic": 25925.79999766,
+          "round_index": 2,
+          "model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+          "io_completed_monotonic": 25925.799942266,
+          "round_deadline_monotonic": 27396.067076829
+        },
+        {
+          "type": "WAIT_FOR_UPDATES_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919094.347851,
+          "monotonic": 25925.809596017,
+          "round_index": 2,
+          "round_deadline_monotonic": 27396.067076829
+        },
+        {
+          "type": "UPDATES_COLLECTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919399.1381724,
+          "monotonic": 26230.599917177,
+          "round_index": 2,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dropped_out_nodes": [],
+          "round_deadline_monotonic": 27396.067076829
+        },
+        {
+          "type": "AGGREGATE_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919399.1431713,
+          "monotonic": 26230.604916169,
+          "round_index": 2,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "round_deadline_monotonic": 27396.067076829
+        },
+        {
+          "type": "AGGREGATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919405.3245049,
+          "monotonic": 26236.7862519,
+          "round_index": 2,
+          "output_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+          "round_deadline_monotonic": 27396.067076829
+        },
+        {
+          "type": "EVALUATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919419.2705321,
+          "monotonic": 26250.732277007,
+          "round_index": 2,
+          "metrics": {
+            "loss": 1.7237930488586426,
+            "accuracy": 0.3638
+          },
+          "verdict": null,
+          "reason": null,
+          "round_deadline_monotonic": 27396.067076829
+        },
+        {
+          "type": "ROUND_REPORT_WAIT_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919419.2806702,
+          "monotonic": 26250.742414997,
+          "round_index": 2,
+          "round_deadline_monotonic": 27396.067076829
+        },
+        {
+          "type": "ROUND_REPORT_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919419.2900145,
+          "monotonic": 26250.751759171,
+          "round_index": 2,
+          "round_deadline_monotonic": 27396.067076829
+        },
+        {
+          "type": "ROUND_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919419.2994611,
+          "monotonic": 26250.761205973,
+          "round_index": 2,
+          "summary": {
+            "round_index": 2,
+            "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0001.bin",
+            "input_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+            "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0002.bin",
+            "output_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+            "committed_nodes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "updates": {
+              "1": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/1/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "ca3e2fdecf98532c703ff7be1d18d84bc481d757836c53684ce952f9a2124c99"
+              },
+              "2": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/2/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "7ca83ed787ee451c6b6e8e381f2c7311cff7aee83a469449768f8d2f2dabd3ea"
+              },
+              "3": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/3/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "117e9e05fe9082208aee95578f14bb00150328302fffa0029abd244944bc40c9"
+              },
+              "4": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/4/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "4362c8bb43a00a899eba71bb362f505ffce0b4af6f0e28a43b1c3086700e76fe"
+              },
+              "5": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/0f14b170-f144-42e7-a542-1daf80af2553/updates/5/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "3f8b62541b3b6a3ec9ecd463cd07bcc43d2b77d85894c980407ed15e8f019564"
+              }
+            },
+            "dropped_out_nodes": [],
+            "client_submission_returns_received": true,
+            "metrics": {
+              "loss": 1.7237930488586426,
+              "accuracy": 0.3638
+            },
+            "verdict": null,
+            "reason": null,
+            "timeline": {
+              "t_pub": 25896.157319047,
+              "t_dl_done": 25925.799942266,
+              "t_accept": {
+                "1": 26117.626347504,
+                "2": 26229.849117573,
+                "3": 26224.681544657,
+                "4": 26127.732658197,
+                "5": 26136.06625804
+              },
+              "all_max": 26229.849117573,
+              "t_eval_done": 26250.732190765,
+              "accuracy": 0.3638,
+              "M0": 0.1
+            },
+            "completed": true,
+            "round_started_monotonic": 25896.067076829,
+            "round_deadline_monotonic": 27396.067076829,
+            "publish_io_started_monotonic": 25896.150638183,
+            "publish_io_deadline_monotonic": 26496.150638183,
+            "publish_io_completed_monotonic": 25925.799942266,
+            "duration_seconds": 354.675
+          }
+        },
+        {
+          "type": "ROUND_STARTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919419.4051404,
+          "monotonic": 26250.866887211,
+          "round_index": 3,
+          "input_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+          "round_started_monotonic": 26250.779578345,
+          "round_deadline_monotonic": 27750.779578345
+        },
+        {
+          "type": "MODEL_PUBLISH_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919419.415383,
+          "monotonic": 26250.87712754,
+          "round_index": 3,
+          "io_started_monotonic": 26250.877092723,
+          "io_deadline_monotonic": 26850.877092723,
+          "round_deadline_monotonic": 27750.779578345
+        },
+        {
+          "type": "MODEL_PUBLISHED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919443.3727295,
+          "monotonic": 26274.834474154,
+          "round_index": 3,
+          "model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+          "io_completed_monotonic": 26274.834420585,
+          "round_deadline_monotonic": 27750.779578345
+        },
+        {
+          "type": "WAIT_FOR_UPDATES_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919443.384948,
+          "monotonic": 26274.846693772,
+          "round_index": 3,
+          "round_deadline_monotonic": 27750.779578345
+        },
+        {
+          "type": "UPDATES_COLLECTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919727.2188725,
+          "monotonic": 26558.680618938,
+          "round_index": 3,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dropped_out_nodes": [],
+          "round_deadline_monotonic": 27750.779578345
+        },
+        {
+          "type": "AGGREGATE_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919727.2255738,
+          "monotonic": 26558.687318461,
+          "round_index": 3,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "round_deadline_monotonic": 27750.779578345
+        },
+        {
+          "type": "AGGREGATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919733.4621403,
+          "monotonic": 26564.923887105,
+          "round_index": 3,
+          "output_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+          "round_deadline_monotonic": 27750.779578345
+        },
+        {
+          "type": "EVALUATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919747.290324,
+          "monotonic": 26578.752068841,
+          "round_index": 3,
+          "metrics": {
+            "loss": 1.5778512189865113,
+            "accuracy": 0.418
+          },
+          "verdict": null,
+          "reason": null,
+          "round_deadline_monotonic": 27750.779578345
+        },
+        {
+          "type": "ROUND_REPORT_WAIT_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919747.3030472,
+          "monotonic": 26578.764792315,
+          "round_index": 3,
+          "round_deadline_monotonic": 27750.779578345
+        },
+        {
+          "type": "ROUND_REPORT_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919747.3153055,
+          "monotonic": 26578.777050494,
+          "round_index": 3,
+          "round_deadline_monotonic": 27750.779578345
+        },
+        {
+          "type": "ROUND_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919747.3278124,
+          "monotonic": 26578.789557258,
+          "round_index": 3,
+          "summary": {
+            "round_index": 3,
+            "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0002.bin",
+            "input_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+            "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0003.bin",
+            "output_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+            "committed_nodes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "updates": {
+              "1": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/1/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "e647a05aea32ef3792e0639100baf8fcc958a3c76ac5666fea57121c32204757"
+              },
+              "2": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/2/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "44c0408b5f993edc4eb8d511731be52c31bacd76826f40451b2ef35155c17cd3"
+              },
+              "3": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/3/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "ad065d7dbf9ca957a4c3df320c3221fd561f0fee03f74065e8b7bd314ef0f7e0"
+              },
+              "4": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/4/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "368259b6a1a2295530a54713856da5a463c64e2139026621e22c926f73ace2ac"
+              },
+              "5": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/af078580-ad9d-4af4-81a8-5f09a9a72a8b/updates/5/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "43f32fa2ba87abbf3ca4dbaad9e80709c0b921e93fb6e08bd980f4c95bff21f3"
+              }
+            },
+            "dropped_out_nodes": [],
+            "client_submission_returns_received": true,
+            "metrics": {
+              "loss": 1.5778512189865113,
+              "accuracy": 0.418
+            },
+            "verdict": null,
+            "reason": null,
+            "timeline": {
+              "t_pub": 26250.885972756,
+              "t_dl_done": 26274.834420585,
+              "t_accept": {
+                "1": 26465.805838128,
+                "2": 26557.927315085,
+                "3": 26553.090880085,
+                "4": 26469.189350037,
+                "5": 26488.770357659
+              },
+              "all_max": 26557.927315085,
+              "t_eval_done": 26578.751943942,
+              "accuracy": 0.418,
+              "M0": 0.1
+            },
+            "completed": true,
+            "round_started_monotonic": 26250.779578345,
+            "round_deadline_monotonic": 27750.779578345,
+            "publish_io_started_monotonic": 26250.877092723,
+            "publish_io_deadline_monotonic": 26850.877092723,
+            "publish_io_completed_monotonic": 26274.834420585,
+            "duration_seconds": 327.985
+          }
+        },
+        {
+          "type": "ROUND_STARTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919747.4302518,
+          "monotonic": 26578.891998344,
+          "round_index": 4,
+          "input_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+          "round_started_monotonic": 26578.81189125,
+          "round_deadline_monotonic": 28078.81189125
+        },
+        {
+          "type": "MODEL_PUBLISH_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919747.4415195,
+          "monotonic": 26578.903264335,
+          "round_index": 4,
+          "io_started_monotonic": 26578.903228142,
+          "io_deadline_monotonic": 27178.903228142,
+          "round_deadline_monotonic": 28078.81189125
+        },
+        {
+          "type": "MODEL_PUBLISHED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919779.7438269,
+          "monotonic": 26611.205571563,
+          "round_index": 4,
+          "model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+          "io_completed_monotonic": 26611.205505129,
+          "round_deadline_monotonic": 28078.81189125
+        },
+        {
+          "type": "WAIT_FOR_UPDATES_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796919779.7591155,
+          "monotonic": 26611.220860487,
+          "round_index": 4,
+          "round_deadline_monotonic": 28078.81189125
+        },
+        {
+          "type": "UPDATES_COLLECTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920061.1067884,
+          "monotonic": 26892.568535901,
+          "round_index": 4,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dropped_out_nodes": [],
+          "round_deadline_monotonic": 28078.81189125
+        },
+        {
+          "type": "AGGREGATE_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920061.1150153,
+          "monotonic": 26892.576759993,
+          "round_index": 4,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "round_deadline_monotonic": 28078.81189125
+        },
+        {
+          "type": "AGGREGATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920067.2446556,
+          "monotonic": 26898.706403667,
+          "round_index": 4,
+          "output_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+          "round_deadline_monotonic": 28078.81189125
+        },
+        {
+          "type": "EVALUATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920081.0613854,
+          "monotonic": 26912.52313023,
+          "round_index": 4,
+          "metrics": {
+            "loss": 1.445898832130432,
+            "accuracy": 0.4657
+          },
+          "verdict": null,
+          "reason": null,
+          "round_deadline_monotonic": 28078.81189125
+        },
+        {
+          "type": "ROUND_REPORT_WAIT_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920081.076383,
+          "monotonic": 26912.538128096,
+          "round_index": 4,
+          "round_deadline_monotonic": 28078.81189125
+        },
+        {
+          "type": "ROUND_REPORT_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920081.0906866,
+          "monotonic": 26912.552431381,
+          "round_index": 4,
+          "round_deadline_monotonic": 28078.81189125
+        },
+        {
+          "type": "ROUND_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920081.1049294,
+          "monotonic": 26912.566674376,
+          "round_index": 4,
+          "summary": {
+            "round_index": 4,
+            "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0003.bin",
+            "input_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+            "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0004.bin",
+            "output_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+            "committed_nodes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "updates": {
+              "1": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/1/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "bc83b41507525ee00297979effe009abb8010e01b51783124d7533f6b43b8676"
+              },
+              "2": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/2/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "c11c24dd5bacfbbd442469d964c68714ae6560ba5e15e732980e51d4bff4dbc3"
+              },
+              "3": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/3/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "45f5262a286ce1ddd2a69bcd19c345ba5c1c73380140580d5501c930fd63e807"
+              },
+              "4": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/4/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "02f2f2b9ade5a8b023936eb9475f41eb4d5ae3b24d5bf35251b33b15b0d999a7"
+              },
+              "5": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/94e09046-9fd0-4a4d-a0d4-b2f1f2d95832/updates/5/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "22817d10cfa7420a91c26ba16680bf743d8b7cc2999f96925d166ad949e6c213"
+              }
+            },
+            "dropped_out_nodes": [],
+            "client_submission_returns_received": true,
+            "metrics": {
+              "loss": 1.445898832130432,
+              "accuracy": 0.4657
+            },
+            "verdict": null,
+            "reason": null,
+            "timeline": {
+              "t_pub": 26578.913931973,
+              "t_dl_done": 26611.205505129,
+              "t_accept": {
+                "1": 26808.559925879,
+                "2": 26891.821935372,
+                "3": 26883.076303709,
+                "4": 26821.696220035,
+                "5": 26805.653866118
+              },
+              "all_max": 26891.821935372,
+              "t_eval_done": 26912.523040532,
+              "accuracy": 0.4657,
+              "M0": 0.1
+            },
+            "completed": true,
+            "round_started_monotonic": 26578.81189125,
+            "round_deadline_monotonic": 28078.81189125,
+            "publish_io_started_monotonic": 26578.903228142,
+            "publish_io_deadline_monotonic": 27178.903228142,
+            "publish_io_completed_monotonic": 26611.205505129,
+            "duration_seconds": 333.726
+          }
+        },
+        {
+          "type": "ROUND_STARTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920081.2080648,
+          "monotonic": 26912.669810998,
+          "round_index": 5,
+          "input_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+          "round_started_monotonic": 26912.592756261,
+          "round_deadline_monotonic": 28412.592756261
+        },
+        {
+          "type": "MODEL_PUBLISH_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920081.220845,
+          "monotonic": 26912.682589628,
+          "round_index": 5,
+          "io_started_monotonic": 26912.682549851,
+          "io_deadline_monotonic": 27512.682549851,
+          "round_deadline_monotonic": 28412.592756261
+        },
+        {
+          "type": "MODEL_PUBLISHED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920106.2778468,
+          "monotonic": 26937.739591515,
+          "round_index": 5,
+          "model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+          "io_completed_monotonic": 26937.739528089,
+          "round_deadline_monotonic": 28412.592756261
+        },
+        {
+          "type": "WAIT_FOR_UPDATES_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920106.295326,
+          "monotonic": 26937.757070992,
+          "round_index": 5,
+          "round_deadline_monotonic": 28412.592756261
+        },
+        {
+          "type": "UPDATES_COLLECTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920367.369258,
+          "monotonic": 27198.83100462,
+          "round_index": 5,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dropped_out_nodes": [],
+          "round_deadline_monotonic": 28412.592756261
+        },
+        {
+          "type": "AGGREGATE_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920367.378454,
+          "monotonic": 27198.840199296,
+          "round_index": 5,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "round_deadline_monotonic": 28412.592756261
+        },
+        {
+          "type": "AGGREGATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920373.596543,
+          "monotonic": 27205.058289319,
+          "round_index": 5,
+          "output_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+          "round_deadline_monotonic": 28412.592756261
+        },
+        {
+          "type": "EVALUATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920387.3905885,
+          "monotonic": 27218.852333336,
+          "round_index": 5,
+          "metrics": {
+            "loss": 1.3943844137191772,
+            "accuracy": 0.4822
+          },
+          "verdict": null,
+          "reason": null,
+          "round_deadline_monotonic": 28412.592756261
+        },
+        {
+          "type": "ROUND_REPORT_WAIT_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920387.4079905,
+          "monotonic": 27218.869735555,
+          "round_index": 5,
+          "round_deadline_monotonic": 28412.592756261
+        },
+        {
+          "type": "ROUND_REPORT_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920387.424386,
+          "monotonic": 27218.886131151,
+          "round_index": 5,
+          "round_deadline_monotonic": 28412.592756261
+        },
+        {
+          "type": "ROUND_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920387.4388325,
+          "monotonic": 27218.900577537,
+          "round_index": 5,
+          "summary": {
+            "round_index": 5,
+            "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0004.bin",
+            "input_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+            "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0005.bin",
+            "output_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+            "committed_nodes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "updates": {
+              "1": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/1/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "c9e66b464895564455ddb2e434cfb1ab4089d660dea5c283c92a1415f5b09f41"
+              },
+              "2": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/2/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "90a8172b3547a84e0e1f973bfcd346b85e0e964ddc33ba07666eb1b5eb0de97e"
+              },
+              "3": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/3/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "eee5718239f433676855cb8def362010b56f0731dd812b6ad183d26f152d2345"
+              },
+              "4": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/4/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "ad7268cefbbb718e06866ee6aeb9354dfccbfdf22057bfb6b3dd1cfad8746fcc"
+              },
+              "5": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/89e48815-1d00-429f-9775-3a488b8bf523/updates/5/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "01a8b33e2097fd98cf3bd80d2923716ef7e2ef3bbb29b5980a4ccae337d39ddd"
+              }
+            },
+            "dropped_out_nodes": [],
+            "client_submission_returns_received": true,
+            "metrics": {
+              "loss": 1.3943844137191772,
+              "accuracy": 0.4822
+            },
+            "verdict": null,
+            "reason": null,
+            "timeline": {
+              "t_pub": 26912.695051864,
+              "t_dl_done": 26937.739528089,
+              "t_accept": {
+                "1": 27121.010066997,
+                "2": 27198.098797586,
+                "3": 27195.233433975,
+                "4": 27139.31539185,
+                "5": 27147.929311853
+              },
+              "all_max": 27198.098797586,
+              "t_eval_done": 27218.852253814,
+              "accuracy": 0.4822,
+              "M0": 0.1
+            },
+            "completed": true,
+            "round_started_monotonic": 26912.592756261,
+            "round_deadline_monotonic": 28412.592756261,
+            "publish_io_started_monotonic": 26912.682549851,
+            "publish_io_deadline_monotonic": 27512.682549851,
+            "publish_io_completed_monotonic": 26937.739528089,
+            "duration_seconds": 306.277
+          }
+        },
+        {
+          "type": "ROUND_STARTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920387.5753286,
+          "monotonic": 27219.037074949,
+          "round_index": 6,
+          "input_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+          "round_started_monotonic": 27218.924605843,
+          "round_deadline_monotonic": 28718.924605843
+        },
+        {
+          "type": "MODEL_PUBLISH_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920387.5911613,
+          "monotonic": 27219.052905952,
+          "round_index": 6,
+          "io_started_monotonic": 27219.052868991,
+          "io_deadline_monotonic": 27819.052868991,
+          "round_deadline_monotonic": 28718.924605843
+        },
+        {
+          "type": "MODEL_PUBLISHED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920413.1127357,
+          "monotonic": 27244.574480482,
+          "round_index": 6,
+          "model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+          "io_completed_monotonic": 27244.574418688,
+          "round_deadline_monotonic": 28718.924605843
+        },
+        {
+          "type": "WAIT_FOR_UPDATES_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920413.1322455,
+          "monotonic": 27244.593990572,
+          "round_index": 6,
+          "round_deadline_monotonic": 28718.924605843
+        },
+        {
+          "type": "UPDATES_COLLECTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920669.1161537,
+          "monotonic": 27500.577899375,
+          "round_index": 6,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dropped_out_nodes": [],
+          "round_deadline_monotonic": 28718.924605843
+        },
+        {
+          "type": "AGGREGATE_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920669.1259832,
+          "monotonic": 27500.587727987,
+          "round_index": 6,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "round_deadline_monotonic": 28718.924605843
+        },
+        {
+          "type": "AGGREGATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920675.46252,
+          "monotonic": 27506.924266563,
+          "round_index": 6,
+          "output_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+          "round_deadline_monotonic": 28718.924605843
+        },
+        {
+          "type": "EVALUATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920689.2243233,
+          "monotonic": 27520.686068227,
+          "round_index": 6,
+          "metrics": {
+            "loss": 1.3788152383804322,
+            "accuracy": 0.4932
+          },
+          "verdict": null,
+          "reason": null,
+          "round_deadline_monotonic": 28718.924605843
+        },
+        {
+          "type": "ROUND_REPORT_WAIT_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920689.2442462,
+          "monotonic": 27520.705991348,
+          "round_index": 6,
+          "round_deadline_monotonic": 28718.924605843
+        },
+        {
+          "type": "ROUND_REPORT_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920689.2627652,
+          "monotonic": 27520.724509979,
+          "round_index": 6,
+          "round_deadline_monotonic": 28718.924605843
+        },
+        {
+          "type": "ROUND_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920689.2801256,
+          "monotonic": 27520.74187056,
+          "round_index": 6,
+          "summary": {
+            "round_index": 6,
+            "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0005.bin",
+            "input_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+            "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0006.bin",
+            "output_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+            "committed_nodes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "updates": {
+              "1": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/1/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "129554d8d482967d6c45086a4239090aa7d9eb4410b04e289facc53d49dc7edc"
+              },
+              "2": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/2/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "2940fcdcf93dc0fc96ea1cba5246d01c4fcb210a16078cac0115dfa37fd7e099"
+              },
+              "3": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/3/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "66c529dfdcfe320d8ab30575b7f041c2fd293445f109de32fd27db220c55d2ed"
+              },
+              "4": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/4/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "5a6cc056aea7552aba46ec26ac9abfaa59ebd31c9e61091ba15f1fdec5aa305e"
+              },
+              "5": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/294b08c8-e993-4f69-9d5f-6dab7ba8a9f5/updates/5/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "5ffb356f68f8cb8cbe99fe0f7c569c58fff25107e9f17697cf5ea741489e0c29"
+              }
+            },
+            "dropped_out_nodes": [],
+            "client_submission_returns_received": true,
+            "metrics": {
+              "loss": 1.3788152383804322,
+              "accuracy": 0.4932
+            },
+            "verdict": null,
+            "reason": null,
+            "timeline": {
+              "t_pub": 27219.066917797,
+              "t_dl_done": 27244.574418688,
+              "t_accept": {
+                "1": 27435.436958565,
+                "2": 27499.813948436,
+                "3": 27493.987262164,
+                "4": 27436.642092457,
+                "5": 27433.697809801
+              },
+              "all_max": 27499.813948436,
+              "t_eval_done": 27520.685981377,
+              "accuracy": 0.4932,
+              "M0": 0.1
+            },
+            "completed": true,
+            "round_started_monotonic": 27218.924605843,
+            "round_deadline_monotonic": 28718.924605843,
+            "publish_io_started_monotonic": 27219.052868991,
+            "publish_io_deadline_monotonic": 27819.052868991,
+            "publish_io_completed_monotonic": 27244.574418688,
+            "duration_seconds": 301.781
+          }
+        },
+        {
+          "type": "ROUND_STARTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920689.3815353,
+          "monotonic": 27520.843282218,
+          "round_index": 7,
+          "input_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+          "round_started_monotonic": 27520.767985193,
+          "round_deadline_monotonic": 29020.767985193
+        },
+        {
+          "type": "MODEL_PUBLISH_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920689.397673,
+          "monotonic": 27520.859417546,
+          "round_index": 7,
+          "io_started_monotonic": 27520.859374249,
+          "io_deadline_monotonic": 28120.859374249,
+          "round_deadline_monotonic": 29020.767985193
+        },
+        {
+          "type": "MODEL_PUBLISHED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920716.505569,
+          "monotonic": 27547.967313733,
+          "round_index": 7,
+          "model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+          "io_completed_monotonic": 27547.967251843,
+          "round_deadline_monotonic": 29020.767985193
+        },
+        {
+          "type": "WAIT_FOR_UPDATES_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920716.5275915,
+          "monotonic": 27547.989338004,
+          "round_index": 7,
+          "round_deadline_monotonic": 29020.767985193
+        },
+        {
+          "type": "UPDATES_COLLECTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920980.9636068,
+          "monotonic": 27812.425353166,
+          "round_index": 7,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dropped_out_nodes": [],
+          "round_deadline_monotonic": 29020.767985193
+        },
+        {
+          "type": "AGGREGATE_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920980.975536,
+          "monotonic": 27812.437282319,
+          "round_index": 7,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "round_deadline_monotonic": 29020.767985193
+        },
+        {
+          "type": "AGGREGATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796920987.2521589,
+          "monotonic": 27818.713906072,
+          "round_index": 7,
+          "output_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+          "round_deadline_monotonic": 29020.767985193
+        },
+        {
+          "type": "EVALUATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921001.1905267,
+          "monotonic": 27832.652271566,
+          "round_index": 7,
+          "metrics": {
+            "loss": 1.2939379068374635,
+            "accuracy": 0.5183
+          },
+          "verdict": null,
+          "reason": null,
+          "round_deadline_monotonic": 29020.767985193
+        },
+        {
+          "type": "ROUND_REPORT_WAIT_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921001.2120154,
+          "monotonic": 27832.673760074,
+          "round_index": 7,
+          "round_deadline_monotonic": 29020.767985193
+        },
+        {
+          "type": "ROUND_REPORT_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921001.2344654,
+          "monotonic": 27832.696210179,
+          "round_index": 7,
+          "round_deadline_monotonic": 29020.767985193
+        },
+        {
+          "type": "ROUND_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921001.256783,
+          "monotonic": 27832.71852796,
+          "round_index": 7,
+          "summary": {
+            "round_index": 7,
+            "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0006.bin",
+            "input_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+            "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0007.bin",
+            "output_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+            "committed_nodes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "updates": {
+              "1": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/1/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "86cf39c33adf8279a91eea0b8e4da91461f936eec5acab072044931eb19085e4"
+              },
+              "2": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/2/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "20f39f056ca2975861885a5119d916c0cf82dcebc6fbc8120caeea9572ea9180"
+              },
+              "3": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/3/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "5d973efa87c33a7f18077565de907fac3131e14b782cbe52d16520b98b5f0294"
+              },
+              "4": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/4/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "724ff2feeaa24aaf1d380f1451270f33723b12bb8347ffcfda3d7b3e69ced7d0"
+              },
+              "5": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/9247a845-99f4-4aa9-89df-51012646de05/updates/5/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "44a4c721879d3b83fc199fb6d11bcaf6934f3f2938e556de230dc4f47b0abda7"
+              }
+            },
+            "dropped_out_nodes": [],
+            "client_submission_returns_received": true,
+            "metrics": {
+              "loss": 1.2939379068374635,
+              "accuracy": 0.5183
+            },
+            "verdict": null,
+            "reason": null,
+            "timeline": {
+              "t_pub": 27520.874040542,
+              "t_dl_done": 27547.967251843,
+              "t_accept": {
+                "1": 27729.222251416,
+                "2": 27810.360224714,
+                "3": 27811.688551891,
+                "4": 27751.565536639,
+                "5": 27755.21735786
+              },
+              "all_max": 27811.688551891,
+              "t_eval_done": 27832.652198668,
+              "accuracy": 0.5183,
+              "M0": 0.1
+            },
+            "completed": true,
+            "round_started_monotonic": 27520.767985193,
+            "round_deadline_monotonic": 29020.767985193,
+            "publish_io_started_monotonic": 27520.859374249,
+            "publish_io_deadline_monotonic": 28120.859374249,
+            "publish_io_completed_monotonic": 27547.967251843,
+            "duration_seconds": 311.906
+          }
+        },
+        {
+          "type": "ROUND_STARTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921001.3712146,
+          "monotonic": 27832.832961012,
+          "round_index": 8,
+          "input_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+          "round_started_monotonic": 27832.750585197,
+          "round_deadline_monotonic": 29332.750585197
+        },
+        {
+          "type": "MODEL_PUBLISH_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921001.3889313,
+          "monotonic": 27832.85067584,
+          "round_index": 8,
+          "io_started_monotonic": 27832.850633151,
+          "io_deadline_monotonic": 28432.850633151,
+          "round_deadline_monotonic": 29332.750585197
+        },
+        {
+          "type": "MODEL_PUBLISHED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921028.652615,
+          "monotonic": 27860.114359801,
+          "round_index": 8,
+          "model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+          "io_completed_monotonic": 27860.114297271,
+          "round_deadline_monotonic": 29332.750585197
+        },
+        {
+          "type": "WAIT_FOR_UPDATES_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921028.6749563,
+          "monotonic": 27860.136701839,
+          "round_index": 8,
+          "round_deadline_monotonic": 29332.750585197
+        },
+        {
+          "type": "UPDATES_COLLECTED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921311.7074022,
+          "monotonic": 28143.16914893,
+          "round_index": 8,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dropped_out_nodes": [],
+          "round_deadline_monotonic": 29332.750585197
+        },
+        {
+          "type": "AGGREGATE_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921311.7202306,
+          "monotonic": 28143.181975837,
+          "round_index": 8,
+          "submitted_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "round_deadline_monotonic": 29332.750585197
+        },
+        {
+          "type": "AGGREGATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921317.9417284,
+          "monotonic": 28149.403473775,
+          "round_index": 8,
+          "output_model_sha256": "6ec0f21c1b1c306c549e6e8ebfcfd8b028d7dd107afe10a105fe745227cf40c0",
+          "round_deadline_monotonic": 29332.750585197
+        },
+        {
+          "type": "EVALUATION_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921331.7859197,
+          "monotonic": 28163.247664366,
+          "round_index": 8,
+          "metrics": {
+            "loss": 1.446836401939392,
+            "accuracy": 0.4762
+          },
+          "verdict": true,
+          "reason": "末轮准确率高于初始且损失低于初始",
+          "round_deadline_monotonic": 29332.750585197
+        },
+        {
+          "type": "ROUND_REPORT_WAIT_START",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921331.804543,
+          "monotonic": 28163.266287411,
+          "round_index": 8,
+          "round_deadline_monotonic": 29332.750585197
+        },
+        {
+          "type": "ROUND_REPORT_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921331.8173006,
+          "monotonic": 28163.279044972,
+          "round_index": 8,
+          "round_deadline_monotonic": 29332.750585197
+        },
+        {
+          "type": "ROUND_COMPLETED",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "mode": "sync",
+          "timestamp": 1796921331.830073,
+          "monotonic": 28163.291817733,
+          "round_index": 8,
+          "summary": {
+            "round_index": 8,
+            "input_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0007.bin",
+            "input_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+            "output_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs/artifacts/global-model-round-0008.bin",
+            "output_model_sha256": "6ec0f21c1b1c306c549e6e8ebfcfd8b028d7dd107afe10a105fe745227cf40c0",
+            "committed_nodes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "updates": {
+              "1": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/1/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "51d60c1877fb0fa8213de7fb2598aba822243f22033a4417fa263809c83e4f28"
+              },
+              "2": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/2/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "9b4dc05d08f7cb0b177c603a7d94461ec5e036cbe9e34fc9a9c5048efd5769de"
+              },
+              "3": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/3/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "7ae844d8fbff4dd94f00a18f5bad8635f632ce08d16e29c497853d42452eccea"
+              },
+              "4": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/4/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "d6b606b4397bf007ea76a7d3d45cb7a3950733ba14674f7e07497c417ec7bcc9"
+              },
+              "5": {
+                "path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b1-low-mcs_role/rounds/de50f266-0fa7-4aa2-abfa-7770bcf3f0a9/updates/5/update.bin",
+                "size_bytes": 44770686,
+                "sha256": "eeb3f016a027d66f9e16b70c65c11029c73e34f63b384dac182a9f1d44698922"
+              }
+            },
+            "dropped_out_nodes": [],
+            "client_submission_returns_received": true,
+            "metrics": {
+              "loss": 1.446836401939392,
+              "accuracy": 0.4762
+            },
+            "verdict": true,
+            "reason": "末轮准确率高于初始且损失低于初始",
+            "timeline": {
+              "t_pub": 27832.866964578,
+              "t_dl_done": 27860.114297271,
+              "t_accept": {
+                "1": 28046.097714887,
+                "2": 28142.436631817,
+                "3": 28138.893037506,
+                "4": 28071.609531063,
+                "5": 28054.015061965
+              },
+              "all_max": 28142.436631817,
+              "t_eval_done": 28163.247593228,
+              "accuracy": 0.4762,
+              "M0": 0.1
+            },
+            "completed": true,
+            "round_started_monotonic": 27832.750585197,
+            "round_deadline_monotonic": 29332.750585197,
+            "publish_io_started_monotonic": 27832.850633151,
+            "publish_io_deadline_monotonic": 28432.850633151,
+            "publish_io_completed_monotonic": 27860.114297271,
+            "duration_seconds": 330.516
+          }
+        }
+      ],
+      "error_code": null,
+      "error_message": null,
+      "completed_at": 1796921331.9314597
+    },
+    "execution_result": "succeeded",
+    "recovery_state": "ready",
+    "reason": "completed",
+    "error": "",
+    "terminal_result": {
+      "status": "completed",
+      "job_id": "weft-five-formal-b1-low-mcs",
+      "reason": "completed"
+    },
+    "recovery_wait_finished": true,
+    "server_recovery_complete": true,
+    "recovery_missing_nodes": [],
+    "recovery_reports": {
+      "2": {
+        "report_id": "7d81682b9a2b46928c9a3e0f30734dd7",
+        "job_id": "weft-five-formal-b1-low-mcs",
+        "node_id": 2,
+        "report": {
+          "recovery_epoch": 1,
+          "recovery_state": "ready"
+        },
+        "source": [
+          "10.80.0.12",
+          48462
+        ]
+      },
+      "4": {
+        "report_id": "f23e19f42ee44669958de5f3c9ccc9f7",
+        "job_id": "weft-five-formal-b1-low-mcs",
+        "node_id": 4,
+        "report": {
+          "recovery_epoch": 1,
+          "recovery_state": "ready"
+        },
+        "source": [
+          "10.80.0.14",
+          46166
+        ]
+      },
+      "5": {
+        "report_id": "4fcb4328fb134d1fac7c7d61eb1c2532",
+        "job_id": "weft-five-formal-b1-low-mcs",
+        "node_id": 5,
+        "report": {
+          "recovery_epoch": 1,
+          "recovery_state": "ready"
+        },
+        "source": [
+          "10.80.0.15",
+          52470
+        ]
+      },
+      "1": {
+        "report_id": "8543ee5d118c4dd989d11176085c2c35",
+        "job_id": "weft-five-formal-b1-low-mcs",
+        "node_id": 1,
+        "report": {
+          "recovery_epoch": 1,
+          "recovery_state": "ready"
+        },
+        "source": [
+          "10.80.0.11",
+          55491
+        ]
+      },
+      "3": {
+        "report_id": "b03c7499023b49159869c1432f9b9197",
+        "job_id": "weft-five-formal-b1-low-mcs",
+        "node_id": 3,
+        "report": {
+          "recovery_epoch": 1,
+          "recovery_state": "ready"
+        },
+        "source": [
+          "10.80.0.13",
+          57560
+        ]
+      }
+    },
+    "terminal_delivery_succeeded": true,
+    "recovery_report_history": {
+      "2": [
+        {
+          "report_id": "7d81682b9a2b46928c9a3e0f30734dd7",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "node_id": 2,
+          "report": {
+            "recovery_epoch": 1,
+            "recovery_state": "ready"
+          },
+          "source": [
+            "10.80.0.12",
+            48462
+          ]
+        }
+      ],
+      "4": [
+        {
+          "report_id": "f23e19f42ee44669958de5f3c9ccc9f7",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "node_id": 4,
+          "report": {
+            "recovery_epoch": 1,
+            "recovery_state": "ready"
+          },
+          "source": [
+            "10.80.0.14",
+            46166
+          ]
+        }
+      ],
+      "5": [
+        {
+          "report_id": "4fcb4328fb134d1fac7c7d61eb1c2532",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "node_id": 5,
+          "report": {
+            "recovery_epoch": 1,
+            "recovery_state": "ready"
+          },
+          "source": [
+            "10.80.0.15",
+            52470
+          ]
+        }
+      ],
+      "1": [
+        {
+          "report_id": "8543ee5d118c4dd989d11176085c2c35",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "node_id": 1,
+          "report": {
+            "recovery_epoch": 1,
+            "recovery_state": "ready"
+          },
+          "source": [
+            "10.80.0.11",
+            55491
+          ]
+        }
+      ],
+      "3": [
+        {
+          "report_id": "b03c7499023b49159869c1432f9b9197",
+          "job_id": "weft-five-formal-b1-low-mcs",
+          "node_id": 3,
+          "report": {
+            "recovery_epoch": 1,
+            "recovery_state": "ready"
+          },
+          "source": [
+            "10.80.0.13",
+            57560
+          ]
+        }
+      ]
+    }
+  },
+  "active_job": null,
+  "radio": {
+    "channel": 149,
+    "bandwidth_mhz": 20,
+    "radio_txpower_dbm": 18,
+    "downlink_mcs": 4,
+    "uplink_mcs": 5,
+    "uftp_rate_kbps": 8000,
+    "fec_k": 8,
+    "fec_n": 12,
+    "channel_width": "HT20",
+    "guard_interval": "long"
+  },
+  "tun": {
+    "name": "fl-s",
+    "ip": "10.80.0.1",
+    "cidr": "10.80.0.1/24",
+    "txqueuelen": 5000,
+    "is_active": true
+  },
+  "air_interface": "wlx88e62852aae4",
+  "link_process": {
+    "running": true,
+    "pid": 33125
+  },
+  "nodes": {
+    "1": {
+      "node_id": 1,
+      "tun_ip": "10.80.0.11",
+      "reported_state": "IDLE",
+      "readiness": "READY",
+      "elapsed_ms": 0,
+      "current_channel": 149,
+      "txpower_dbm": 18,
+      "uplink_mcs": 5,
+      "last_heartbeat_time": 28174.686085832,
+      "last_heartbeat_timestamp_ms": 1796921343224,
+      "last_heartbeat_ago_seconds": 0.32,
+      "error_code": null,
+      "can_select": true,
+      "selection_blockers": []
+    },
+    "2": {
+      "node_id": 2,
+      "tun_ip": "10.80.0.12",
+      "reported_state": "IDLE",
+      "readiness": "READY",
+      "elapsed_ms": 0,
+      "current_channel": 149,
+      "txpower_dbm": 18,
+      "uplink_mcs": 5,
+      "last_heartbeat_time": 28174.640659371,
+      "last_heartbeat_timestamp_ms": 1796921343178,
+      "last_heartbeat_ago_seconds": 0.36,
+      "error_code": null,
+      "can_select": true,
+      "selection_blockers": []
+    },
+    "3": {
+      "node_id": 3,
+      "tun_ip": "10.80.0.13",
+      "reported_state": "IDLE",
+      "readiness": "READY",
+      "elapsed_ms": 0,
+      "current_channel": 149,
+      "txpower_dbm": 18,
+      "uplink_mcs": 5,
+      "last_heartbeat_time": 28174.727432845,
+      "last_heartbeat_timestamp_ms": 1796921343265,
+      "last_heartbeat_ago_seconds": 0.28,
+      "error_code": null,
+      "can_select": true,
+      "selection_blockers": []
+    },
+    "4": {
+      "node_id": 4,
+      "tun_ip": "10.80.0.14",
+      "reported_state": "IDLE",
+      "readiness": "READY",
+      "elapsed_ms": 0,
+      "current_channel": 149,
+      "txpower_dbm": 18,
+      "uplink_mcs": 5,
+      "last_heartbeat_time": 28174.760410842,
+      "last_heartbeat_timestamp_ms": 1796921343298,
+      "last_heartbeat_ago_seconds": 0.24,
+      "error_code": null,
+      "can_select": true,
+      "selection_blockers": []
+    },
+    "5": {
+      "node_id": 5,
+      "tun_ip": "10.80.0.15",
+      "reported_state": "IDLE",
+      "readiness": "READY",
+      "elapsed_ms": 0,
+      "current_channel": 149,
+      "txpower_dbm": 18,
+      "uplink_mcs": 5,
+      "last_heartbeat_time": 28174.789199596,
+      "last_heartbeat_timestamp_ms": 1796921343327,
+      "last_heartbeat_ago_seconds": 0.21,
+      "error_code": null,
+      "can_select": true,
+      "selection_blockers": []
+    },
+    "6": {
+      "node_id": 6,
+      "tun_ip": "10.80.0.16",
+      "reported_state": null,
+      "readiness": "OFFLINE",
+      "elapsed_ms": 0,
+      "current_channel": null,
+      "txpower_dbm": null,
+      "uplink_mcs": null,
+      "last_heartbeat_time": null,
+      "last_heartbeat_timestamp_ms": null,
+      "last_heartbeat_ago_seconds": null,
+      "error_code": null,
+      "can_select": false,
+      "selection_blockers": [
+        {
+          "code": "NODE_OFFLINE",
+          "message": "节点未上线或心跳已超时"
+        }
+      ]
+    },
+    "7": {
+      "node_id": 7,
+      "tun_ip": "10.80.0.17",
+      "reported_state": null,
+      "readiness": "OFFLINE",
+      "elapsed_ms": 0,
+      "current_channel": null,
+      "txpower_dbm": null,
+      "uplink_mcs": null,
+      "last_heartbeat_time": null,
+      "last_heartbeat_timestamp_ms": null,
+      "last_heartbeat_ago_seconds": null,
+      "error_code": null,
+      "can_select": false,
+      "selection_blockers": [
+        {
+          "code": "NODE_OFFLINE",
+          "message": "节点未上线或心跳已超时"
+        }
+      ]
+    },
+    "8": {
+      "node_id": 8,
+      "tun_ip": "10.80.0.18",
+      "reported_state": null,
+      "readiness": "OFFLINE",
+      "elapsed_ms": 0,
+      "current_channel": null,
+      "txpower_dbm": null,
+      "uplink_mcs": null,
+      "last_heartbeat_time": null,
+      "last_heartbeat_timestamp_ms": null,
+      "last_heartbeat_ago_seconds": null,
+      "error_code": null,
+      "can_select": false,
+      "selection_blockers": [
+        {
+          "code": "NODE_OFFLINE",
+          "message": "节点未上线或心跳已超时"
+        }
+      ]
+    },
+    "9": {
+      "node_id": 9,
+      "tun_ip": "10.80.0.19",
+      "reported_state": null,
+      "readiness": "OFFLINE",
+      "elapsed_ms": 0,
+      "current_channel": null,
+      "txpower_dbm": null,
+      "uplink_mcs": null,
+      "last_heartbeat_time": null,
+      "last_heartbeat_timestamp_ms": null,
+      "last_heartbeat_ago_seconds": null,
+      "error_code": null,
+      "can_select": false,
+      "selection_blockers": [
+        {
+          "code": "NODE_OFFLINE",
+          "message": "节点未上线或心跳已超时"
+        }
+      ]
+    },
+    "10": {
+      "node_id": 10,
+      "tun_ip": "10.80.0.20",
+      "reported_state": null,
+      "readiness": "OFFLINE",
+      "elapsed_ms": 0,
+      "current_channel": null,
+      "txpower_dbm": null,
+      "uplink_mcs": null,
+      "last_heartbeat_time": null,
+      "last_heartbeat_timestamp_ms": null,
+      "last_heartbeat_ago_seconds": null,
+      "error_code": null,
+      "can_select": false,
+      "selection_blockers": [
+        {
+          "code": "NODE_OFFLINE",
+          "message": "节点未上线或心跳已超时"
+        }
+      ]
+    }
+  }
+}

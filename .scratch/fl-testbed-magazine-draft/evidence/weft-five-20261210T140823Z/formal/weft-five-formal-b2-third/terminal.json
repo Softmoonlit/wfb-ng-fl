@@ -1,0 +1,676 @@
+{
+  "server_state": "IDLE",
+  "management_web": {
+    "status": "management_web_unavailable",
+    "host": "192.168.0.190",
+    "port": 8080,
+    "error": "WEB_ADDRESS_NOT_ASSIGNED"
+  },
+  "link_required": true,
+  "recent_job": {
+    "job_id": "weft-five-formal-b2-third",
+    "run_id": "weft-five-formal-b2-third",
+    "mode": "sync",
+    "target_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b2-third/artifacts/initial.pt",
+    "model_size_bytes": 44770302,
+    "rounds": 8,
+    "round_timeout_seconds": 1500.0,
+    "io_timeout_seconds": 600.0,
+    "live_observation": false,
+    "model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+    "radio_config": null,
+    "started_at": 1796959380.8327289,
+    "preparation_timeout_seconds": 300.0,
+    "algorithm": {
+      "client_entry": "wfb_ng.fl.cifar10_resnet18:client_entry",
+      "aggregate_entry": "wfb_ng.fl.cifar10_resnet18:aggregate_entry",
+      "evaluate_entry": "wfb_ng.fl.cifar10_resnet18:evaluate_entry",
+      "config": {
+        "data_seed": 2026
+      },
+      "radio_policy_entry": null
+    },
+    "radio_results": [],
+    "initial_metrics": {
+      "loss": 2.3218307106018066,
+      "accuracy": 0.1
+    },
+    "server_preparation": {
+      "model_format": "cifar10-resnet18-fp32-v1",
+      "sample_count": 10000,
+      "data_sha256": {
+        "test_batch": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831"
+      },
+      "device": {
+        "type": "cuda",
+        "name": "Orin",
+        "torch_version": "2.5.0a0+872d972e41.nv24.08",
+        "cuda_version": "12.6"
+      },
+      "data_seed": 2026
+    },
+    "current_round": 1,
+    "rounds_completed": 0,
+    "server_phase": "ready",
+    "phase_started_at": 1796960111.2051642,
+    "client_preparation_reports": {
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "sample_count": 10000,
+        "data_sha256": {
+          "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+          "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+          "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+          "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+          "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+        },
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "data_seed": 2026
+      },
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "sample_count": 10000,
+        "data_sha256": {
+          "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+          "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+          "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+          "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+          "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+        },
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "data_seed": 2026
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "sample_count": 10000,
+        "data_sha256": {
+          "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+          "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+          "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+          "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+          "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+        },
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "data_seed": 2026
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "sample_count": 10000,
+        "data_sha256": {
+          "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+          "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+          "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+          "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+          "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+        },
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "data_seed": 2026
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "sample_count": 10000,
+        "data_sha256": {
+          "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+          "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+          "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+          "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+          "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+        },
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "data_seed": 2026
+      }
+    },
+    "round_started_at": 1796959392.0452783,
+    "client_error": {
+      "report_id": "52b524d5397241c1930a5b68a6dc64b1",
+      "job_id": "weft-five-formal-b2-third",
+      "node_id": 5,
+      "phase": "round",
+      "round_index": 1,
+      "error_code": "update_submit_failed",
+      "reason": "update HTTP body 阶段失败",
+      "source": [
+        "10.80.0.15",
+        39105
+      ]
+    },
+    "execution_result": "failed",
+    "recovery_state": "ready",
+    "reason": "update_submit_failed",
+    "error": "update HTTP body 阶段失败",
+    "terminal_result": {
+      "status": "failed",
+      "job_id": "weft-five-formal-b2-third",
+      "reason": "update_submit_failed"
+    },
+    "recovery_wait_finished": true,
+    "server_recovery_complete": true,
+    "recovery_missing_nodes": [],
+    "recovery_reports": {
+      "4": {
+        "report_id": "e16b2412ecd54a15a7ae16371edac260",
+        "job_id": "weft-five-formal-b2-third",
+        "node_id": 4,
+        "report": {
+          "recovery_epoch": 1,
+          "recovery_state": "ready"
+        },
+        "source": [
+          "10.80.0.14",
+          51638
+        ]
+      },
+      "3": {
+        "report_id": "aeb5c845cd264a899942400563100b39",
+        "job_id": "weft-five-formal-b2-third",
+        "node_id": 3,
+        "report": {
+          "recovery_epoch": 1,
+          "recovery_state": "ready"
+        },
+        "source": [
+          "10.80.0.13",
+          59646
+        ]
+      },
+      "2": {
+        "report_id": "158a108e59da4c32ac32afca034fd312",
+        "job_id": "weft-five-formal-b2-third",
+        "node_id": 2,
+        "report": {
+          "recovery_epoch": 1,
+          "recovery_state": "ready"
+        },
+        "source": [
+          "10.80.0.12",
+          39605
+        ]
+      },
+      "1": {
+        "report_id": "1c276875effd43a6a6835c17d27de149",
+        "job_id": "weft-five-formal-b2-third",
+        "node_id": 1,
+        "report": {
+          "recovery_epoch": 1,
+          "recovery_state": "ready"
+        },
+        "source": [
+          "10.80.0.11",
+          54168
+        ]
+      },
+      "5": {
+        "report_id": "b4b6c5e4e7ad4909b1fa5cf0bc8cb0e2",
+        "job_id": "weft-five-formal-b2-third",
+        "node_id": 5,
+        "report": {
+          "recovery_epoch": 1,
+          "recovery_state": "ready"
+        },
+        "source": [
+          "10.80.0.15",
+          47500
+        ]
+      }
+    },
+    "terminal_delivery_succeeded": true,
+    "additional_errors": [
+      {
+        "reason": "aborted",
+        "error": "update_submit_failed"
+      }
+    ],
+    "summary": {
+      "schema_version": 1,
+      "job_id": "weft-five-formal-b2-third",
+      "run_id": "weft-five-formal-b2-third",
+      "mode": "sync",
+      "status": "aborted",
+      "execution_result": "aborted",
+      "rounds_total": 8,
+      "rounds_completed": 0,
+      "target_nodes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "initial_metrics": {
+        "loss": 2.3218307106018066,
+        "accuracy": 0.1
+      },
+      "effect_result": null,
+      "rounds": [
+        {
+          "round_index": 1,
+          "completed": false,
+          "status": "failed",
+          "committed_nodes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "missing_nodes": [
+            5
+          ],
+          "updates": {},
+          "client_submission_returns_received": false,
+          "metrics": null,
+          "verdict": null,
+          "reason": null,
+          "timeline": {
+            "t_pub": 66223.520732488,
+            "t_dl_done": 66275.530483845,
+            "t_accept": {
+              "1": 66526.681637701,
+              "2": 66822.88667095,
+              "3": 66806.592400522,
+              "4": 66507.782767776
+            },
+            "all_max": null,
+            "t_eval_done": null,
+            "accuracy": null,
+            "M0": 0.1
+          },
+          "round_started_monotonic": 66223.439087189,
+          "round_deadline_monotonic": 67723.439087189,
+          "failure_code": "aborted",
+          "failure_message": "update_submit_failed",
+          "duration_seconds": 719.253
+        }
+      ],
+      "final_model_path": "/srv/wfb-ng-fl/server/job_weft-five-formal-b2-third/artifacts/initial.pt",
+      "final_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+      "final_model_size_bytes": 44770302,
+      "events": [
+        {
+          "type": "JOB_STARTED",
+          "job_id": "weft-five-formal-b2-third",
+          "mode": "sync",
+          "timestamp": 1796959391.9686825,
+          "monotonic": 66223.430427444,
+          "target_nodes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rounds": 8,
+          "initial_metrics": {
+            "loss": 2.3218307106018066,
+            "accuracy": 0.1
+          }
+        },
+        {
+          "type": "ROUND_STARTED",
+          "job_id": "weft-five-formal-b2-third",
+          "mode": "sync",
+          "timestamp": 1796959392.045168,
+          "monotonic": 66223.506914766,
+          "round_index": 1,
+          "input_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+          "round_started_monotonic": 66223.439087189,
+          "round_deadline_monotonic": 67723.439087189
+        },
+        {
+          "type": "MODEL_PUBLISH_START",
+          "job_id": "weft-five-formal-b2-third",
+          "mode": "sync",
+          "timestamp": 1796959392.052767,
+          "monotonic": 66223.514511919,
+          "round_index": 1,
+          "io_started_monotonic": 66223.514483439,
+          "io_deadline_monotonic": 66823.514483439,
+          "round_deadline_monotonic": 67723.439087189
+        },
+        {
+          "type": "MODEL_PUBLISHED",
+          "job_id": "weft-five-formal-b2-third",
+          "mode": "sync",
+          "timestamp": 1796959444.0687957,
+          "monotonic": 66275.530540455,
+          "round_index": 1,
+          "model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+          "io_completed_monotonic": 66275.530483845,
+          "round_deadline_monotonic": 67723.439087189
+        },
+        {
+          "type": "WAIT_FOR_UPDATES_START",
+          "job_id": "weft-five-formal-b2-third",
+          "mode": "sync",
+          "timestamp": 1796959444.0823338,
+          "monotonic": 66275.544078807,
+          "round_index": 1,
+          "round_deadline_monotonic": 67723.439087189
+        }
+      ],
+      "error_code": "aborted",
+      "error_message": "update_submit_failed",
+      "completed_at": 1796960111.318624
+    },
+    "recovery_report_history": {
+      "4": [
+        {
+          "report_id": "e16b2412ecd54a15a7ae16371edac260",
+          "job_id": "weft-five-formal-b2-third",
+          "node_id": 4,
+          "report": {
+            "recovery_epoch": 1,
+            "recovery_state": "ready"
+          },
+          "source": [
+            "10.80.0.14",
+            51638
+          ]
+        }
+      ],
+      "3": [
+        {
+          "report_id": "aeb5c845cd264a899942400563100b39",
+          "job_id": "weft-five-formal-b2-third",
+          "node_id": 3,
+          "report": {
+            "recovery_epoch": 1,
+            "recovery_state": "ready"
+          },
+          "source": [
+            "10.80.0.13",
+            59646
+          ]
+        }
+      ],
+      "2": [
+        {
+          "report_id": "158a108e59da4c32ac32afca034fd312",
+          "job_id": "weft-five-formal-b2-third",
+          "node_id": 2,
+          "report": {
+            "recovery_epoch": 1,
+            "recovery_state": "ready"
+          },
+          "source": [
+            "10.80.0.12",
+            39605
+          ]
+        }
+      ],
+      "1": [
+        {
+          "report_id": "1c276875effd43a6a6835c17d27de149",
+          "job_id": "weft-five-formal-b2-third",
+          "node_id": 1,
+          "report": {
+            "recovery_epoch": 1,
+            "recovery_state": "ready"
+          },
+          "source": [
+            "10.80.0.11",
+            54168
+          ]
+        }
+      ],
+      "5": [
+        {
+          "report_id": "b4b6c5e4e7ad4909b1fa5cf0bc8cb0e2",
+          "job_id": "weft-five-formal-b2-third",
+          "node_id": 5,
+          "report": {
+            "recovery_epoch": 1,
+            "recovery_state": "ready"
+          },
+          "source": [
+            "10.80.0.15",
+            47500
+          ]
+        }
+      ]
+    }
+  },
+  "active_job": null,
+  "radio": {
+    "channel": 149,
+    "bandwidth_mhz": 20,
+    "radio_txpower_dbm": 18,
+    "downlink_mcs": 4,
+    "uplink_mcs": 5,
+    "uftp_rate_kbps": 8000,
+    "fec_k": 8,
+    "fec_n": 12,
+    "channel_width": "HT20",
+    "guard_interval": "long"
+  },
+  "tun": {
+    "name": "fl-s",
+    "ip": "10.80.0.1",
+    "cidr": "10.80.0.1/24",
+    "txqueuelen": 5000,
+    "is_active": true
+  },
+  "air_interface": "wlx88e62852aae4",
+  "link_process": {
+    "running": true,
+    "pid": 33125
+  },
+  "nodes": {
+    "1": {
+      "node_id": 1,
+      "tun_ip": "10.80.0.11",
+      "reported_state": "IDLE",
+      "readiness": "READY",
+      "elapsed_ms": 2153,
+      "current_channel": 149,
+      "txpower_dbm": 18,
+      "uplink_mcs": 5,
+      "last_heartbeat_time": 66948.227858079,
+      "last_heartbeat_timestamp_ms": 1796960116766,
+      "last_heartbeat_ago_seconds": 1.48,
+      "error_code": null,
+      "can_select": true,
+      "selection_blockers": []
+    },
+    "2": {
+      "node_id": 2,
+      "tun_ip": "10.80.0.12",
+      "reported_state": "IDLE",
+      "readiness": "READY",
+      "elapsed_ms": 2056,
+      "current_channel": 149,
+      "txpower_dbm": 18,
+      "uplink_mcs": 5,
+      "last_heartbeat_time": 66948.087336044,
+      "last_heartbeat_timestamp_ms": 1796960116625,
+      "last_heartbeat_ago_seconds": 1.62,
+      "error_code": null,
+      "can_select": true,
+      "selection_blockers": []
+    },
+    "3": {
+      "node_id": 3,
+      "tun_ip": "10.80.0.13",
+      "reported_state": "IDLE",
+      "readiness": "READY",
+      "elapsed_ms": 4227,
+      "current_channel": 149,
+      "txpower_dbm": 18,
+      "uplink_mcs": 5,
+      "last_heartbeat_time": 66949.528143468,
+      "last_heartbeat_timestamp_ms": 1796960118066,
+      "last_heartbeat_ago_seconds": 0.18,
+      "error_code": null,
+      "can_select": true,
+      "selection_blockers": []
+    },
+    "4": {
+      "node_id": 4,
+      "tun_ip": "10.80.0.14",
+      "reported_state": "IDLE",
+      "readiness": "READY",
+      "elapsed_ms": 4311,
+      "current_channel": 149,
+      "txpower_dbm": 18,
+      "uplink_mcs": 5,
+      "last_heartbeat_time": 66949.141930926,
+      "last_heartbeat_timestamp_ms": 1796960117680,
+      "last_heartbeat_ago_seconds": 0.57,
+      "error_code": null,
+      "can_select": true,
+      "selection_blockers": []
+    },
+    "5": {
+      "node_id": 5,
+      "tun_ip": "10.80.0.15",
+      "reported_state": "IDLE",
+      "readiness": "READY",
+      "elapsed_ms": 2042,
+      "current_channel": 149,
+      "txpower_dbm": 18,
+      "uplink_mcs": 5,
+      "last_heartbeat_time": 66948.578644192,
+      "last_heartbeat_timestamp_ms": 1796960117116,
+      "last_heartbeat_ago_seconds": 1.13,
+      "error_code": null,
+      "can_select": true,
+      "selection_blockers": []
+    },
+    "6": {
+      "node_id": 6,
+      "tun_ip": "10.80.0.16",
+      "reported_state": null,
+      "readiness": "OFFLINE",
+      "elapsed_ms": 0,
+      "current_channel": null,
+      "txpower_dbm": null,
+      "uplink_mcs": null,
+      "last_heartbeat_time": null,
+      "last_heartbeat_timestamp_ms": null,
+      "last_heartbeat_ago_seconds": null,
+      "error_code": null,
+      "can_select": false,
+      "selection_blockers": [
+        {
+          "code": "NODE_OFFLINE",
+          "message": "节点未上线或心跳已超时"
+        }
+      ]
+    },
+    "7": {
+      "node_id": 7,
+      "tun_ip": "10.80.0.17",
+      "reported_state": null,
+      "readiness": "OFFLINE",
+      "elapsed_ms": 0,
+      "current_channel": null,
+      "txpower_dbm": null,
+      "uplink_mcs": null,
+      "last_heartbeat_time": null,
+      "last_heartbeat_timestamp_ms": null,
+      "last_heartbeat_ago_seconds": null,
+      "error_code": null,
+      "can_select": false,
+      "selection_blockers": [
+        {
+          "code": "NODE_OFFLINE",
+          "message": "节点未上线或心跳已超时"
+        }
+      ]
+    },
+    "8": {
+      "node_id": 8,
+      "tun_ip": "10.80.0.18",
+      "reported_state": null,
+      "readiness": "OFFLINE",
+      "elapsed_ms": 0,
+      "current_channel": null,
+      "txpower_dbm": null,
+      "uplink_mcs": null,
+      "last_heartbeat_time": null,
+      "last_heartbeat_timestamp_ms": null,
+      "last_heartbeat_ago_seconds": null,
+      "error_code": null,
+      "can_select": false,
+      "selection_blockers": [
+        {
+          "code": "NODE_OFFLINE",
+          "message": "节点未上线或心跳已超时"
+        }
+      ]
+    },
+    "9": {
+      "node_id": 9,
+      "tun_ip": "10.80.0.19",
+      "reported_state": null,
+      "readiness": "OFFLINE",
+      "elapsed_ms": 0,
+      "current_channel": null,
+      "txpower_dbm": null,
+      "uplink_mcs": null,
+      "last_heartbeat_time": null,
+      "last_heartbeat_timestamp_ms": null,
+      "last_heartbeat_ago_seconds": null,
+      "error_code": null,
+      "can_select": false,
+      "selection_blockers": [
+        {
+          "code": "NODE_OFFLINE",
+          "message": "节点未上线或心跳已超时"
+        }
+      ]
+    },
+    "10": {
+      "node_id": 10,
+      "tun_ip": "10.80.0.20",
+      "reported_state": null,
+      "readiness": "OFFLINE",
+      "elapsed_ms": 0,
+      "current_channel": null,
+      "txpower_dbm": null,
+      "uplink_mcs": null,
+      "last_heartbeat_time": null,
+      "last_heartbeat_timestamp_ms": null,
+      "last_heartbeat_ago_seconds": null,
+      "error_code": null,
+      "can_select": false,
+      "selection_blockers": [
+        {
+          "code": "NODE_OFFLINE",
+          "message": "节点未上线或心跳已超时"
+        }
+      ]
+    }
+  }
+}

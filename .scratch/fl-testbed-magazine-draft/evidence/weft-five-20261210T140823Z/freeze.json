@@ -1,0 +1,71 @@
+{
+  "model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+  "profiles": {
+    "high": {
+      "bandwidth_mhz": 40,
+      "downlink_mcs": 4,
+      "uplink_mcs": 5,
+      "uftp_rate_kbps": 18000
+    },
+    "low-mcs": {
+      "bandwidth_mhz": 40,
+      "downlink_mcs": 3,
+      "uplink_mcs": 4,
+      "uftp_rate_kbps": 18000
+    },
+    "third": {
+      "bandwidth_mhz": 20,
+      "downlink_mcs": 4,
+      "uplink_mcs": 5,
+      "uftp_rate_kbps": 8000
+    }
+  },
+  "pretests": {
+    "high": [
+      {
+        "run": "weft05-20261210T140823Z-high-r1",
+        "evidence": "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/runs/weft05-20261210T140823Z-high-r1/progress.jsonl",
+        "downlink_seconds": 36.4307945340006,
+        "uplink_seconds": 245.23665465100203
+      },
+      {
+        "run": "weft05-20261210T140823Z-high-r2",
+        "evidence": "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/runs/weft05-20261210T140823Z-high-r2/progress.jsonl",
+        "downlink_seconds": 31.03084604399919,
+        "uplink_seconds": 202.1600722990006
+      }
+    ],
+    "low-mcs": [
+      {
+        "run": "weft05-20261210T140823Z-low-mcs-r1",
+        "evidence": "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/runs/weft05-20261210T140823Z-low-mcs-r1/progress.jsonl",
+        "downlink_seconds": 34.48582327300028,
+        "uplink_seconds": 408.1071309459985
+      },
+      {
+        "run": "weft05-20261210T140823Z-low-mcs-r2",
+        "evidence": "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/runs/weft05-20261210T140823Z-low-mcs-r2/progress.jsonl",
+        "downlink_seconds": 37.05162356599976,
+        "uplink_seconds": 205.67367638600263
+      }
+    ],
+    "ht20": [
+      {
+        "run": "weft05-20261210T140823Z-ht20-r1",
+        "evidence": "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/runs/weft05-20261210T140823Z-ht20-r1/progress.jsonl",
+        "downlink_seconds": 55.18930570100201,
+        "uplink_seconds": 418.0396279150009
+      },
+      {
+        "run": "weft05-20261210T140823Z-ht20-r2",
+        "evidence": "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/runs/weft05-20261210T140823Z-ht20-r2/progress.jsonl",
+        "downlink_seconds": 54.64316114599933,
+        "uplink_seconds": 565.12444091
+      }
+    ]
+  },
+  "stage": "one-round-qualification",
+  "io_timeout_seconds": 600,
+  "round_timeout_seconds": 1500,
+  "preparation_timeout_seconds": 300
+}

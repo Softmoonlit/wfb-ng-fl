@@ -1,0 +1,78 @@
+[
+  {
+    "job_id": "weft-five-formal-b2-high",
+    "block": 2,
+    "profile": "high",
+    "round_index": 7,
+    "completed": false,
+    "status": "failed",
+    "committed_nodes": [],
+    "missing_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "updates": {},
+    "client_submission_returns_received": false,
+    "metrics": null,
+    "verdict": null,
+    "reason": null,
+    "timeline": {
+      "t_pub": 72280.119812263,
+      "t_dl_done": 72307.450009196,
+      "t_accept": {},
+      "all_max": null,
+      "t_eval_done": null,
+      "accuracy": null,
+      "M0": 0.1
+    },
+    "round_started_monotonic": 72280.008210195,
+    "round_deadline_monotonic": 73780.008210195,
+    "failure_code": "aborted",
+    "failure_message": "participant_offline",
+    "duration_seconds": 156.509
+  },
+  {
+    "job_id": "weft-five-formal-b2-third",
+    "block": 2,
+    "profile": "third",
+    "round_index": 1,
+    "completed": false,
+    "status": "failed",
+    "committed_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missing_nodes": [
+      5
+    ],
+    "updates": {},
+    "client_submission_returns_received": false,
+    "metrics": null,
+    "verdict": null,
+    "reason": null,
+    "timeline": {
+      "t_pub": 66223.520732488,
+      "t_dl_done": 66275.530483845,
+      "t_accept": {
+        "1": 66526.681637701,
+        "2": 66822.88667095,
+        "3": 66806.592400522,
+        "4": 66507.782767776
+      },
+      "all_max": null,
+      "t_eval_done": null,
+      "accuracy": null,
+      "M0": 0.1
+    },
+    "round_started_monotonic": 66223.439087189,
+    "round_deadline_monotonic": 67723.439087189,
+    "failure_code": "aborted",
+    "failure_message": "update_submit_failed",
+    "duration_seconds": 719.253
+  }
+]

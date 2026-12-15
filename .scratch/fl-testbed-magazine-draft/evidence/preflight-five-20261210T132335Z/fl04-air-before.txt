@@ -1,0 +1,16 @@
+fl04 2026-12-10T13:25:11.709088+00:00
+daemon_pid 5486 native_pid 5539 native_sha 5315ce267446a02c2f124cd4676e686290dcf0352377bd346354f5fc210f9d5f iface wlx5cffffaf6d8c tun fl-c4 k/n 8 12
+Interface wlx5cffffaf6d8c
+	ifindex 5
+	wdev 0x100000001
+	addr 5c:ff:ff:af:6d:8c
+	type monitor
+	wiphy 1
+	channel 149 (5745 MHz), width: 40 MHz, center1: 5755 MHz
+	txpower -18.00 dBm
+
+GET_FEC (1129270605, 0, 8, 12)
+GET_RADIO (1129270605, 0, 0, 0, 0, 40, 4, 0, 1)
+10.80.0.1 dev fl-c4 src 10.80.0.14 uid 0 
+    cache 
+

@@ -1,0 +1,30 @@
+fl03
+aarch64
+ldd (Ubuntu GLIBC 2.35-0ubuntu3.8) 2.35
+	linux-vdso.so.1 (0x0000ffff8095d000)
+	libsodium.so.23 => /lib/aarch64-linux-gnu/libsodium.so.23 (0x0000ffff80850000)
+	libpcap.so.0.8 => /lib/aarch64-linux-gnu/libpcap.so.0.8 (0x0000ffff807f0000)
+	libstdc++.so.6 => /lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000ffff805c0000)
+	libgcc_s.so.1 => /lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000ffff80590000)
+	libc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0x0000ffff803e0000)
+	/lib/ld-linux-aarch64.so.1 (0x0000ffff80924000)
+	libdbus-1.so.3 => /lib/aarch64-linux-gnu/libdbus-1.so.3 (0x0000ffff80380000)
+	libm.so.6 => /lib/aarch64-linux-gnu/libm.so.6 (0x0000ffff802e0000)
+	libsystemd.so.0 => /lib/aarch64-linux-gnu/libsystemd.so.0 (0x0000ffff80200000)
+	liblzma.so.5 => /lib/aarch64-linux-gnu/liblzma.so.5 (0x0000ffff801c0000)
+	libzstd.so.1 => /lib/aarch64-linux-gnu/libzstd.so.1 (0x0000ffff800f0000)
+	liblz4.so.1 => /lib/aarch64-linux-gnu/liblz4.so.1 (0x0000ffff800c0000)
+	libcap.so.2 => /lib/aarch64-linux-gnu/libcap.so.2 (0x0000ffff800a0000)
+	libgcrypt.so.20 => /lib/aarch64-linux-gnu/libgcrypt.so.20 (0x0000ffff7ffb0000)
+	libgpg-error.so.0 => /lib/aarch64-linux-gnu/libgpg-error.so.0 (0x0000ffff7ff70000)
+d853305dbeb899118beedf04788ca19ddeddeecce97f62c3095307f5c177d210  /usr/local/lib/python3.10/dist-packages/wfb_ng/fl/radio.py
+6adb090abcb9a839338d7bf98c276676e6892f1d874a536f3883b3121387f1a3  /usr/local/lib/python3.10/dist-packages/wfb_ng/fl/client_daemon.py
+1185c067adb0aab345dfac7216f5c65f45ee8bb949c09262d4b25af3438a4d7b  /usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py
+/srv/wfb-ng-fl/releases/heartbeat-cccac233291c-20261109T183910Z/backup/wfb_v6_uplink
+/srv/wfb-ng-fl/releases/heartbeat-cccac233291c-20261109T183910Z/source/wfb_v6_uplink
+/srv/wfb-ng-fl/releases/heartbeat-e81c4f69eaa2-20261112T061928Z/backup/wfb_v6_uplink
+/srv/wfb-ng-fl/releases/heartbeat-e81c4f69eaa2-20261112T061928Z/source/wfb_v6_uplink
+/srv/wfb-ng-fl/releases/heartbeat-1cd6264d5d6b-20261109T080119Z/backup/wfb_v6_uplink
+/srv/wfb-ng-fl/releases/heartbeat-1cd6264d5d6b-20261109T080119Z/source/wfb_v6_uplink
+/srv/wfb-ng-fl/releases/heartbeat-66f15358d309-20261110T114225Z/backup/wfb_v6_uplink
+/srv/wfb-ng-fl/releases/heartbeat-66f15358d309-20261110T114225Z/source/wfb_v6_uplink

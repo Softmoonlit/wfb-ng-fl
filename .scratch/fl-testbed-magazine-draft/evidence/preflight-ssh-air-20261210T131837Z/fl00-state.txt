@@ -1,0 +1,118 @@
+2026年 12月 10日 星期四 13:19:09 UTC
+lo               UNKNOWN        127.0.0.1/8 
+enP8p1s0         UP             192.168.31.200/24 
+default via 192.168.31.1 dev enP8p1s0 proto dhcp metric 100 
+169.254.0.0/16 dev enP8p1s0 scope link metric 1000 
+192.168.31.0/24 dev enP8p1s0 proto kernel scope link src 192.168.31.200 metric 100 
+192.168.0.196 via 192.168.31.1 dev enP8p1s0 src 192.168.31.200 uid 1000 
+    cache 
+192.168.31.205 dev enP8p1s0 lladdr dc:4a:9e:31:89:dc REACHABLE
+192.168.31.203 dev enP8p1s0 lladdr dc:4a:9e:31:89:ac REACHABLE
+192.168.31.83 dev enP8p1s0 lladdr 64:d6:9a:b3:bf:d2 REACHABLE
+192.168.31.1 dev enP8p1s0 lladdr 50:92:6a:dc:5d:68 REACHABLE
+192.168.31.201 dev enP8p1s0 lladdr dc:4a:9e:31:89:a6 REACHABLE
+192.168.31.204 dev enP8p1s0 lladdr dc:4a:9e:31:8a:9c REACHABLE
+192.168.31.202 dev enP8p1s0 lladdr dc:4a:9e:31:89:86 REACHABLE
+MainPID=0
+Result=exit-code
+NRestarts=4150
+ExecMainStatus=1
+ActiveState=activating
+SubState=auto-restart
+FragmentPath=/lib/systemd/system/wfb-fl-server-daemon.service
+DropInPaths=/etc/systemd/system/wfb-fl-server-daemon.service.d/08-mnist.conf /etc/systemd/system/wfb-fl-server-daemon.service.d/zzzz-release-149.conf /etc/systemd/system/wfb-fl-server-daemon.service.d/zzzzz-heartbeat-release.conf
+phy#1
+	Interface wlx88e62852aae4
+		ifindex 5
+		wdev 0x100000001
+		addr 88:e6:28:52:aa:e4
+		type managed
+		txpower 18.00 dBm
+phy#0
+	Interface wlP1p1s0
+		ifindex 2
+		wdev 0x1
+		addr dc:4a:9e:e2:3c:48
+		type managed
+		txpower -100.00 dBm
+/:  Bus 02.Port 1: Dev 1, Class=root_hub, Driver=tegra-xusb/4p, 10000M
+    |__ Port 1: Dev 2, If 0, Class=Hub, Driver=hub/4p, 10000M
+        |__ Port 1: Dev 3, If 0, Class=Vendor Specific Class, Driver=rtl88xxau_wfb, 5000M
+/:  Bus 01.Port 1: Dev 1, Class=root_hub, Driver=tegra-xusb/4p, 480M
+    |__ Port 2: Dev 2, If 0, Class=Hub, Driver=hub/4p, 480M
+    |__ Port 3: Dev 3, If 0, Class=Wireless, Driver=btusb, 12M
+    |__ Port 3: Dev 3, If 1, Class=Wireless, Driver=btusb, 12M
+总计 0
+lrwxrwxrwx 1 root root 0 11月 22  2023 can0 -> ../../devices/platform/bus@0/c310000.mttcan/net/can0
+lrwxrwxrwx 1 root root 0 12月 10 16:59 enP8p1s0 -> ../../devices/platform/bus@0/140a0000.pcie/pci0008:00/0008:00:00.0/0008:01:00.0/net/enP8p1s0
+lrwxrwxrwx 1 root root 0 12月 10 16:59 l4tbr0 -> ../../devices/virtual/net/l4tbr0
+lrwxrwxrwx 1 root root 0 11月 22  2023 lo -> ../../devices/virtual/net/lo
+lrwxrwxrwx 1 root root 0 12月 10 16:59 usb0 -> ../../devices/platform/bus@0/3550000.usb/gadget/net/usb0
+lrwxrwxrwx 1 root root 0 12月 10 16:59 usb1 -> ../../devices/platform/bus@0/3550000.usb/gadget/net/usb1
+lrwxrwxrwx 1 root root 0 12月 10 16:59 wlP1p1s0 -> ../../devices/platform/bus@0/14100000.pcie/pci0001:00/0001:00:00.0/0001:01:00.0/net/wlP1p1s0
+lrwxrwxrwx 1 root root 0 12月 10 16:59 wlx88e62852aae4 -> ../../devices/platform/bus@0/3610000.usb/usb2/2-1/2-1.1/2-1.1:1.0/net/wlx88e62852aae4
+2026-12-10T21:18:57+0800 fl00 python3[21849]:     daemon.run()
+2026-12-10T21:18:57+0800 fl00 python3[21849]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2382, in run
+2026-12-10T21:18:57+0800 fl00 python3[21849]:     self.start()
+2026-12-10T21:18:57+0800 fl00 python3[21849]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2225, in start
+2026-12-10T21:18:57+0800 fl00 python3[21849]:     raise FLRuntimeError(
+2026-12-10T21:18:57+0800 fl00 python3[21849]: wfb_ng.fl.errors.FLRuntimeError: 配置的接口 wlxfc221c100119 不是可用的专用 WFB 无线网卡
+2026-12-10T21:18:57+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-10T21:18:57+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Failed with result 'exit-code'.
+2026-12-10T21:19:01+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Scheduled restart job, restart counter is at 4148.
+2026-12-10T21:19:01+0800 fl00 systemd[1]: Stopped WFB-ng FL server persistent daemon.
+2026-12-10T21:19:01+0800 fl00 systemd[1]: Started WFB-ng FL server persistent daemon.
+2026-12-10T21:19:01+0800 fl00 python3[21852]: Traceback (most recent call last):
+2026-12-10T21:19:01+0800 fl00 python3[21852]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+2026-12-10T21:19:01+0800 fl00 python3[21852]:     return _run_code(code, main_globals, None,
+2026-12-10T21:19:01+0800 fl00 python3[21852]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+2026-12-10T21:19:01+0800 fl00 python3[21852]:     exec(code, run_globals)
+2026-12-10T21:19:01+0800 fl00 python3[21852]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2460, in <module>
+2026-12-10T21:19:01+0800 fl00 python3[21852]:     main()
+2026-12-10T21:19:01+0800 fl00 python3[21852]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2456, in main
+2026-12-10T21:19:01+0800 fl00 python3[21852]:     daemon.run()
+2026-12-10T21:19:01+0800 fl00 python3[21852]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2382, in run
+2026-12-10T21:19:01+0800 fl00 python3[21852]:     self.start()
+2026-12-10T21:19:01+0800 fl00 python3[21852]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2225, in start
+2026-12-10T21:19:01+0800 fl00 python3[21852]:     raise FLRuntimeError(
+2026-12-10T21:19:01+0800 fl00 python3[21852]: wfb_ng.fl.errors.FLRuntimeError: 配置的接口 wlxfc221c100119 不是可用的专用 WFB 无线网卡
+2026-12-10T21:19:01+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-10T21:19:01+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Failed with result 'exit-code'.
+2026-12-10T21:19:04+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Scheduled restart job, restart counter is at 4149.
+2026-12-10T21:19:04+0800 fl00 systemd[1]: Stopped WFB-ng FL server persistent daemon.
+2026-12-10T21:19:04+0800 fl00 systemd[1]: Started WFB-ng FL server persistent daemon.
+2026-12-10T21:19:05+0800 fl00 python3[21856]: Traceback (most recent call last):
+2026-12-10T21:19:05+0800 fl00 python3[21856]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+2026-12-10T21:19:05+0800 fl00 python3[21856]:     return _run_code(code, main_globals, None,
+2026-12-10T21:19:05+0800 fl00 python3[21856]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+2026-12-10T21:19:05+0800 fl00 python3[21856]:     exec(code, run_globals)
+2026-12-10T21:19:05+0800 fl00 python3[21856]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2460, in <module>
+2026-12-10T21:19:05+0800 fl00 python3[21856]:     main()
+2026-12-10T21:19:05+0800 fl00 python3[21856]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2456, in main
+2026-12-10T21:19:05+0800 fl00 python3[21856]:     daemon.run()
+2026-12-10T21:19:05+0800 fl00 python3[21856]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2382, in run
+2026-12-10T21:19:05+0800 fl00 python3[21856]:     self.start()
+2026-12-10T21:19:05+0800 fl00 python3[21856]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2225, in start
+2026-12-10T21:19:05+0800 fl00 python3[21856]:     raise FLRuntimeError(
+2026-12-10T21:19:05+0800 fl00 python3[21856]: wfb_ng.fl.errors.FLRuntimeError: 配置的接口 wlxfc221c100119 不是可用的专用 WFB 无线网卡
+2026-12-10T21:19:05+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-10T21:19:05+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Failed with result 'exit-code'.
+2026-12-10T21:19:08+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Scheduled restart job, restart counter is at 4150.
+2026-12-10T21:19:08+0800 fl00 systemd[1]: Stopped WFB-ng FL server persistent daemon.
+2026-12-10T21:19:08+0800 fl00 systemd[1]: Started WFB-ng FL server persistent daemon.
+2026-12-10T21:19:09+0800 fl00 python3[21871]: Traceback (most recent call last):
+2026-12-10T21:19:09+0800 fl00 python3[21871]:   File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+2026-12-10T21:19:09+0800 fl00 python3[21871]:     return _run_code(code, main_globals, None,
+2026-12-10T21:19:09+0800 fl00 python3[21871]:   File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+2026-12-10T21:19:09+0800 fl00 python3[21871]:     exec(code, run_globals)
+2026-12-10T21:19:09+0800 fl00 python3[21871]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2460, in <module>
+2026-12-10T21:19:09+0800 fl00 python3[21871]:     main()
+2026-12-10T21:19:09+0800 fl00 python3[21871]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2456, in main
+2026-12-10T21:19:09+0800 fl00 python3[21871]:     daemon.run()
+2026-12-10T21:19:09+0800 fl00 python3[21871]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2382, in run
+2026-12-10T21:19:09+0800 fl00 python3[21871]:     self.start()
+2026-12-10T21:19:09+0800 fl00 python3[21871]:   File "/usr/local/lib/python3.10/dist-packages/wfb_ng/fl/server_daemon.py", line 2225, in start
+2026-12-10T21:19:09+0800 fl00 python3[21871]:     raise FLRuntimeError(
+2026-12-10T21:19:09+0800 fl00 python3[21871]: wfb_ng.fl.errors.FLRuntimeError: 配置的接口 wlxfc221c100119 不是可用的专用 WFB 无线网卡
+2026-12-10T21:19:09+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-10T21:19:09+0800 fl00 systemd[1]: wfb-fl-server-daemon.service: Failed with result 'exit-code'.

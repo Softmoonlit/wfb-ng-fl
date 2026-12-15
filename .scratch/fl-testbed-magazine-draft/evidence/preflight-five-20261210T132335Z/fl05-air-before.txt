@@ -1,0 +1,16 @@
+fl05 2026-12-10T13:25:11.941602+00:00
+daemon_pid 4918 native_pid 4942 native_sha 5315ce267446a02c2f124cd4676e686290dcf0352377bd346354f5fc210f9d5f iface wlxfc221c500bfe tun fl-c5 k/n 8 12
+Interface wlxfc221c500bfe
+	ifindex 5
+	wdev 0x100000001
+	addr fc:22:1c:50:0b:fe
+	type monitor
+	wiphy 1
+	channel 149 (5745 MHz), width: 40 MHz, center1: 5755 MHz
+	txpower -18.00 dBm
+
+GET_FEC (1129270605, 0, 8, 12)
+GET_RADIO (1129270605, 0, 0, 0, 0, 40, 4, 0, 1)
+10.80.0.1 dev fl-c5 src 10.80.0.15 uid 0 
+    cache 
+

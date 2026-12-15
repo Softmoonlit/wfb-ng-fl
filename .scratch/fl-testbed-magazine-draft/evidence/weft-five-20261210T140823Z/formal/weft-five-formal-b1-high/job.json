@@ -1,0 +1,18 @@
+{
+  "job_id": "weft-five-formal-b1-high",
+  "run_id": "weft-five-formal-b1-high",
+  "target_nodes": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "model_path": "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/models/cifar10-resnet18-seed7.pt",
+  "model_size_bytes": 44770302,
+  "model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+  "rounds": 8,
+  "live_observation": false,
+  "server_http_port": 18080,
+  "uftp_port": 1144
+}

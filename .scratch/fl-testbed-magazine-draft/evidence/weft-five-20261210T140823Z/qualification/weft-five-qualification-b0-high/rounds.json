@@ -1,0 +1,119 @@
+[
+  {
+    "round": 1,
+    "timeline": {
+      "t_pub": 22117.062784592,
+      "t_dl_done": 22140.293794137,
+      "t_accept": {
+        "1": 22317.122267064,
+        "2": 22387.158401878,
+        "3": 22414.381994107,
+        "4": 22318.030298695,
+        "5": 22320.158141914
+      },
+      "all_max": 22414.381994107,
+      "t_eval_done": 22435.15017343,
+      "accuracy": 0.3028,
+      "M0": 0.1
+    },
+    "training": {
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "node_id": 1,
+        "round_index": 1,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.9990079450607299,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796915314984,
+        "training_finished_at_ms": 1796915372491,
+        "training_duration_seconds": 57.506253617000766
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "node_id": 2,
+        "round_index": 1,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.9799736555099487,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796915312236,
+        "training_finished_at_ms": 1796915369856,
+        "training_duration_seconds": 57.62023222300195
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "node_id": 3,
+        "round_index": 1,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.9856205825805664,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796915312290,
+        "training_finished_at_ms": 1796915369549,
+        "training_duration_seconds": 57.25922837200051
+      },
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "node_id": 4,
+        "round_index": 1,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.9903282566070557,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796915312319,
+        "training_finished_at_ms": 1796915369692,
+        "training_duration_seconds": 57.37264513699847
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "node_id": 5,
+        "round_index": 1,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 2.0016108991622925,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796915313811,
+        "training_finished_at_ms": 1796915371220,
+        "training_duration_seconds": 57.40907150400017
+      }
+    },
+    "model_downlink_seconds": 23.231009545001143,
+    "local_training_seconds": 57.40907150400017,
+    "uplink_all_seconds": 216.67912846599938,
+    "aggregation_evaluation_seconds": 20.768179323000368,
+    "total_seconds": 318.08738883800106,
+    "elapsed_minutes": 5.301456480633351,
+    "test_accuracy": 0.3028
+  }
+]

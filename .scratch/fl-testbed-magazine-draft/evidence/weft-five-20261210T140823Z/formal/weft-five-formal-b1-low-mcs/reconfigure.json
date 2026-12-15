@@ -1,0 +1,30 @@
+{
+  "calibration": false,
+  "session_id": "switch_3f560aa36fc04337afb5a3c4cd186a88",
+  "status": "finalized",
+  "target_channel": 149,
+  "applied_patch": {
+    "channel": 149,
+    "radio_txpower_dbm": 18,
+    "bandwidth_mhz": 40,
+    "downlink_mcs": 3,
+    "uplink_mcs": 4,
+    "uftp_rate_kbps": 18000
+  },
+  "failed_phase": null,
+  "unresponsive_nodes": [],
+  "error_message": null,
+  "effective_config": {
+    "channel": 149,
+    "bandwidth_mhz": 40,
+    "radio_txpower_dbm": 18,
+    "downlink_mcs": 3,
+    "uplink_mcs": 4,
+    "uftp_rate_kbps": 18000,
+    "fec_k": 8,
+    "fec_n": 12,
+    "channel_width": "HT40+",
+    "guard_interval": "long"
+  },
+  "local_committed_config": null
+}

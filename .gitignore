@@ -54,3 +54,30 @@ skills-lock.json
 opencode.jsonc
 .venv*/
 /wfb_v6_uplink
+
+# Magazine 实验本地缓存与运行期产物
+.scratch/fl-testbed-magazine-draft/cache-archive/
+.scratch/fl-testbed-magazine-draft/evidence/**/*.pid
+.scratch/fl-testbed-magazine-draft/evidence/**/smoke-*.bin
+
+# 五端 WEFT 实验的可重建输入、安装包与大体积原始证据
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/cifar-data-stage/
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/packages/
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/**/training-release.tar
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/formal/**/fl??-native.log
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/formal/**/fl??-role-evidence.tar*
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/formal/**/status.jsonl
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/qualification/**/fl??-native.log
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/qualification/**/fl??-role-evidence.tar*
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/qualification/**/status.jsonl
+
+# 五端 WEFT 实验的过程日志、中间快照与已迁出论文仓库的补丁
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/*.log
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/runs/
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/deploy-manifest-check-failed/
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/reports-before-evidence-resume/
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/formal/**/receivers.json
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/qualification/**/receivers.json
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/p1-plan.json
+.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/issue-08-paper.patch
+.scratch/fl-testbed-magazine-draft/handoff.md

@@ -1,0 +1,7 @@
+job_id,block,profile,status,reason,recovery,planned_rounds,completed_rounds,initial_accuracy
+weft-five-formal-b1-high,1,high,succeeded,completed,ready,8,8,0.1
+weft-five-formal-b1-low-mcs,1,low-mcs,succeeded,completed,ready,8,8,0.1
+weft-five-formal-b1-third,1,third,succeeded,completed,ready,8,8,0.1
+weft-five-formal-b2-high,2,high,failed,participant_offline,ready,8,6,0.1
+weft-five-formal-b2-low-mcs,2,low-mcs,succeeded,completed,ready,8,8,0.1
+weft-five-formal-b2-third,2,third,failed,update_submit_failed,ready,8,0,0.1

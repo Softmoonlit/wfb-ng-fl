@@ -1,0 +1,1 @@
+["/usr/bin/python3", "-I", "-B", "-m", "wfb_ng.fl.client_daemon", "--config", "/etc/wfb-ng-fl/node.json", "--work-dir", "/srv/wfb-ng-fl/client", "--channel", "149", "--bandwidth-mhz", "40", "--radio-txpower-dbm", "18", "--uplink-mcs", "4", "--interface", "wlxfc221c500bfe", "--fec-n", "12"]

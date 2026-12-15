@@ -1,0 +1,19 @@
+{
+  "status": "accepted",
+  "run_id": "weft-five-formal-b1-high",
+  "job_id": "weft-five-formal-b1-high",
+  "mode": "sync",
+  "rounds": 8,
+  "target_nodes": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "model_size_bytes": 44770302,
+  "model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+  "preparation_timeout_seconds": 300.0,
+  "round_timeout_seconds": 1500.0,
+  "io_timeout_seconds": 600.0
+}

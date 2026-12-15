@@ -1,0 +1,938 @@
+[
+  {
+    "round": 1,
+    "timeline": {
+      "t_pub": 25565.745235257,
+      "t_dl_done": 25589.453438632,
+      "t_accept": {
+        "1": 25789.601897389,
+        "2": 25871.082219208,
+        "3": 25875.117642294,
+        "4": 25790.170223825,
+        "5": 25811.551874555
+      },
+      "all_max": 25875.117642294,
+      "t_eval_done": 25896.031440793,
+      "accuracy": 0.3028,
+      "M0": 0.1
+    },
+    "training": {
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "node_id": 1,
+        "round_index": 1,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.9990079450607299,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796918762816,
+        "training_finished_at_ms": 1796918819902,
+        "training_duration_seconds": 57.086350374000176
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "node_id": 2,
+        "round_index": 1,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.9799736555099487,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796918769056,
+        "training_finished_at_ms": 1796918826258,
+        "training_duration_seconds": 57.20200762600143
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "node_id": 3,
+        "round_index": 1,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.9856205825805664,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796918762374,
+        "training_finished_at_ms": 1796918819336,
+        "training_duration_seconds": 56.96187246699992
+      },
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "node_id": 4,
+        "round_index": 1,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.9903282566070557,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796918761385,
+        "training_finished_at_ms": 1796918818515,
+        "training_duration_seconds": 57.130318212999555
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+        "node_id": 5,
+        "round_index": 1,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 2.0016108991622925,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796918761412,
+        "training_finished_at_ms": 1796918818423,
+        "training_duration_seconds": 57.01077770700067
+      }
+    },
+    "model_downlink_seconds": 23.708203375001176,
+    "local_training_seconds": 57.086350374000176,
+    "uplink_all_seconds": 228.57785328799946,
+    "aggregation_evaluation_seconds": 20.913798498997494,
+    "total_seconds": 330.2862055359983,
+    "elapsed_minutes": 5.5047700922666385,
+    "test_accuracy": 0.3028
+  },
+  {
+    "round": 2,
+    "timeline": {
+      "t_pub": 25896.157319047,
+      "t_dl_done": 25925.799942266,
+      "t_accept": {
+        "1": 26117.626347504,
+        "2": 26229.849117573,
+        "3": 26224.681544657,
+        "4": 26127.732658197,
+        "5": 26136.06625804
+      },
+      "all_max": 26229.849117573,
+      "t_eval_done": 26250.732190765,
+      "accuracy": 0.3638,
+      "M0": 0.1
+    },
+    "training": {
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+        "node_id": 1,
+        "round_index": 2,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.7302919731140136,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919098744,
+        "training_finished_at_ms": 1796919155773,
+        "training_duration_seconds": 57.02893095900072
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+        "node_id": 2,
+        "round_index": 2,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.719467488861084,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919097302,
+        "training_finished_at_ms": 1796919154520,
+        "training_duration_seconds": 57.218654760999925
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+        "node_id": 3,
+        "round_index": 2,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.728669646835327,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919097282,
+        "training_finished_at_ms": 1796919154264,
+        "training_duration_seconds": 56.98208316099772
+      },
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+        "node_id": 4,
+        "round_index": 2,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.728170385169983,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919097301,
+        "training_finished_at_ms": 1796919154348,
+        "training_duration_seconds": 57.04644225800075
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "c49208867a1c6d3b75e5dc4784f8d95adaa320125d220e48fd43df80789a0ff6",
+        "node_id": 5,
+        "round_index": 2,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.7436146644592285,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919097389,
+        "training_finished_at_ms": 1796919154445,
+        "training_duration_seconds": 57.056410393997794
+      }
+    },
+    "model_downlink_seconds": 29.64262321899878,
+    "local_training_seconds": 57.04644225800075,
+    "uplink_all_seconds": 247.0027330490011,
+    "aggregation_evaluation_seconds": 20.883073191998847,
+    "total_seconds": 354.5748717179995,
+    "elapsed_minutes": 11.416449258466674,
+    "test_accuracy": 0.3638
+  },
+  {
+    "round": 3,
+    "timeline": {
+      "t_pub": 26250.885972756,
+      "t_dl_done": 26274.834420585,
+      "t_accept": {
+        "1": 26465.805838128,
+        "2": 26557.927315085,
+        "3": 26553.090880085,
+        "4": 26469.189350037,
+        "5": 26488.770357659
+      },
+      "all_max": 26557.927315085,
+      "t_eval_done": 26578.751943942,
+      "accuracy": 0.418,
+      "M0": 0.1
+    },
+    "training": {
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+        "node_id": 1,
+        "round_index": 3,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.6110031406402587,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919449192,
+        "training_finished_at_ms": 1796919506039,
+        "training_duration_seconds": 56.847889271000895
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+        "node_id": 2,
+        "round_index": 3,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.6014403316497803,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919446452,
+        "training_finished_at_ms": 1796919503415,
+        "training_duration_seconds": 56.962247220999416
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+        "node_id": 3,
+        "round_index": 3,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.604745224761963,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919446476,
+        "training_finished_at_ms": 1796919503176,
+        "training_duration_seconds": 56.70023268899968
+      },
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+        "node_id": 4,
+        "round_index": 3,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.6046750770568847,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919446561,
+        "training_finished_at_ms": 1796919503411,
+        "training_duration_seconds": 56.84940513300171
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "791fc7cce1f57863dd7db5fde56a99fbccaf1157fec0498d6d8efb3c9399aafd",
+        "node_id": 5,
+        "round_index": 3,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.6201312520980835,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919446500,
+        "training_finished_at_ms": 1796919503324,
+        "training_duration_seconds": 56.824484493001364
+      }
+    },
+    "model_downlink_seconds": 23.948447828999633,
+    "local_training_seconds": 56.847889271000895,
+    "uplink_all_seconds": 226.2450052289969,
+    "aggregation_evaluation_seconds": 20.82462885700079,
+    "total_seconds": 327.8659711859982,
+    "elapsed_minutes": 16.88344514474999,
+    "test_accuracy": 0.418
+  },
+  {
+    "round": 4,
+    "timeline": {
+      "t_pub": 26578.913931973,
+      "t_dl_done": 26611.205505129,
+      "t_accept": {
+        "1": 26808.559925879,
+        "2": 26891.821935372,
+        "3": 26883.076303709,
+        "4": 26821.696220035,
+        "5": 26805.653866118
+      },
+      "all_max": 26891.821935372,
+      "t_eval_done": 26912.523040532,
+      "accuracy": 0.4657,
+      "M0": 0.1
+    },
+    "training": {
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+        "node_id": 1,
+        "round_index": 4,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.5248560022354125,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919782868,
+        "training_finished_at_ms": 1796919839687,
+        "training_duration_seconds": 56.818701468000654
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+        "node_id": 2,
+        "round_index": 4,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.5016519542694091,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919797695,
+        "training_finished_at_ms": 1796919854700,
+        "training_duration_seconds": 57.0049483469993
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+        "node_id": 3,
+        "round_index": 4,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.504853280067444,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919784490,
+        "training_finished_at_ms": 1796919841179,
+        "training_duration_seconds": 56.68956899399927
+      },
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+        "node_id": 4,
+        "round_index": 4,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.5086535766601563,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919791197,
+        "training_finished_at_ms": 1796919848095,
+        "training_duration_seconds": 56.89858211899991
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "7d7f865f2301d6ac6c86fbf589bc95a02dcd467965a69dd0be07bcf5eac80388",
+        "node_id": 5,
+        "round_index": 4,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.5249715454101562,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796919786412,
+        "training_finished_at_ms": 1796919843246,
+        "training_duration_seconds": 56.83378783800072
+      }
+    },
+    "model_downlink_seconds": 32.291573156002414,
+    "local_training_seconds": 56.83378783800072,
+    "uplink_all_seconds": 223.78264240499993,
+    "aggregation_evaluation_seconds": 20.701105159998406,
+    "total_seconds": 333.60910855900147,
+    "elapsed_minutes": 22.446296754583333,
+    "test_accuracy": 0.4657
+  },
+  {
+    "round": 5,
+    "timeline": {
+      "t_pub": 26912.695051864,
+      "t_dl_done": 26937.739528089,
+      "t_accept": {
+        "1": 27121.010066997,
+        "2": 27198.098797586,
+        "3": 27195.233433975,
+        "4": 27139.31539185,
+        "5": 27147.929311853
+      },
+      "all_max": 27198.098797586,
+      "t_eval_done": 27218.852253814,
+      "accuracy": 0.4822,
+      "M0": 0.1
+    },
+    "training": {
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+        "node_id": 1,
+        "round_index": 5,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.440159210395813,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920109508,
+        "training_finished_at_ms": 1796920166350,
+        "training_duration_seconds": 56.841904944001726
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+        "node_id": 2,
+        "round_index": 5,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.4265660800933837,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920109390,
+        "training_finished_at_ms": 1796920166441,
+        "training_duration_seconds": 57.050372372999846
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+        "node_id": 3,
+        "round_index": 5,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.4323057891845703,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920109471,
+        "training_finished_at_ms": 1796920166149,
+        "training_duration_seconds": 56.67852561000109
+      },
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+        "node_id": 4,
+        "round_index": 5,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.4265416809082032,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920109443,
+        "training_finished_at_ms": 1796920166295,
+        "training_duration_seconds": 56.851750850000826
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "7d6b244cae65d0d6a660d66c7d702bbd6d164aa9369e9d63082581db47639d87",
+        "node_id": 5,
+        "round_index": 5,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.4441709592819214,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920113267,
+        "training_finished_at_ms": 1796920170088,
+        "training_duration_seconds": 56.821107113002654
+      }
+    },
+    "model_downlink_seconds": 25.044476225000835,
+    "local_training_seconds": 56.841904944001726,
+    "uplink_all_seconds": 203.5173645529976,
+    "aggregation_evaluation_seconds": 20.753456227997958,
+    "total_seconds": 306.1572019499981,
+    "elapsed_minutes": 27.55178364261665,
+    "test_accuracy": 0.4822
+  },
+  {
+    "round": 6,
+    "timeline": {
+      "t_pub": 27219.066917797,
+      "t_dl_done": 27244.574418688,
+      "t_accept": {
+        "1": 27435.436958565,
+        "2": 27499.813948436,
+        "3": 27493.987262164,
+        "4": 27436.642092457,
+        "5": 27433.697809801
+      },
+      "all_max": 27499.813948436,
+      "t_eval_done": 27520.685981377,
+      "accuracy": 0.4932,
+      "M0": 0.1
+    },
+    "training": {
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+        "node_id": 1,
+        "round_index": 6,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.3796306324005128,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920416260,
+        "training_finished_at_ms": 1796920473088,
+        "training_duration_seconds": 56.82752117600103
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+        "node_id": 2,
+        "round_index": 6,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.3641352739334107,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920417431,
+        "training_finished_at_ms": 1796920474469,
+        "training_duration_seconds": 57.03832512699955
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+        "node_id": 3,
+        "round_index": 6,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.3567363885879518,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920416291,
+        "training_finished_at_ms": 1796920473129,
+        "training_duration_seconds": 56.838198180998006
+      },
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+        "node_id": 4,
+        "round_index": 6,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.3629035203933715,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920417016,
+        "training_finished_at_ms": 1796920473854,
+        "training_duration_seconds": 56.83715251800095
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "29e84ca97c270f0a3cfb9af648063808b1ee1183cc9f0d9498b32d17773e838a",
+        "node_id": 5,
+        "round_index": 6,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.3767311828613282,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920416434,
+        "training_finished_at_ms": 1796920473259,
+        "training_duration_seconds": 56.82404539699928
+      }
+    },
+    "model_downlink_seconds": 25.507500890998926,
+    "local_training_seconds": 56.83715251800095,
+    "uplink_all_seconds": 198.40237722999882,
+    "aggregation_evaluation_seconds": 20.872032940998906,
+    "total_seconds": 301.6190635799976,
+    "elapsed_minutes": 32.58234576866665,
+    "test_accuracy": 0.4932
+  },
+  {
+    "round": 7,
+    "timeline": {
+      "t_pub": 27520.874040542,
+      "t_dl_done": 27547.967251843,
+      "t_accept": {
+        "1": 27729.222251416,
+        "2": 27810.360224714,
+        "3": 27811.688551891,
+        "4": 27751.565536639,
+        "5": 27755.21735786
+      },
+      "all_max": 27811.688551891,
+      "t_eval_done": 27832.652198668,
+      "accuracy": 0.5183,
+      "M0": 0.1
+    },
+    "training": {
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+        "node_id": 1,
+        "round_index": 7,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.3204895065307618,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920719645,
+        "training_finished_at_ms": 1796920776549,
+        "training_duration_seconds": 56.904069678999804
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+        "node_id": 2,
+        "round_index": 7,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.3031047853469848,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920722016,
+        "training_finished_at_ms": 1796920779053,
+        "training_duration_seconds": 57.03717649900136
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+        "node_id": 3,
+        "round_index": 7,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.3055057308197022,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920721148,
+        "training_finished_at_ms": 1796920777842,
+        "training_duration_seconds": 56.69429787300032
+      },
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+        "node_id": 4,
+        "round_index": 7,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.3070046890258789,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920720162,
+        "training_finished_at_ms": 1796920777038,
+        "training_duration_seconds": 56.87637797800198
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4e493f0ad0384bf5e0f99da48678227008eb7d9ea8ebe79421bbd9f0c4187343",
+        "node_id": 5,
+        "round_index": 7,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.3212980363845825,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796920719586,
+        "training_finished_at_ms": 1796920776455,
+        "training_duration_seconds": 56.86953278600049
+      }
+    },
+    "model_downlink_seconds": 27.093211301002157,
+    "local_training_seconds": 56.87637797800198,
+    "uplink_all_seconds": 206.84492206999494,
+    "aggregation_evaluation_seconds": 20.963646777003305,
+    "total_seconds": 311.7781581260024,
+    "elapsed_minutes": 37.7817827235167,
+    "test_accuracy": 0.5183
+  },
+  {
+    "round": 8,
+    "timeline": {
+      "t_pub": 27832.866964578,
+      "t_dl_done": 27860.114297271,
+      "t_accept": {
+        "1": 28046.097714887,
+        "2": 28142.436631817,
+        "3": 28138.893037506,
+        "4": 28071.609531063,
+        "5": 28054.015061965
+      },
+      "all_max": 28142.436631817,
+      "t_eval_done": 28163.247593228,
+      "accuracy": 0.4762,
+      "M0": 0.1
+    },
+    "training": {
+      "1": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+        "node_id": 1,
+        "round_index": 8,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.2715411111831665,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796921031889,
+        "training_finished_at_ms": 1796921088821,
+        "training_duration_seconds": 56.93187555499753
+      },
+      "2": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+        "node_id": 2,
+        "round_index": 8,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.258334231376648,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796921031946,
+        "training_finished_at_ms": 1796921088917,
+        "training_duration_seconds": 56.97110697300013
+      },
+      "3": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+        "node_id": 3,
+        "round_index": 8,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.2534751873016357,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796921033653,
+        "training_finished_at_ms": 1796921090548,
+        "training_duration_seconds": 56.89515750699866
+      },
+      "4": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+        "node_id": 4,
+        "round_index": 8,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.2500846622467041,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796921031836,
+        "training_finished_at_ms": 1796921088667,
+        "training_duration_seconds": 56.83112725400133
+      },
+      "5": {
+        "model_format": "cifar10-resnet18-fp32-v1",
+        "base_model_sha256": "4e6a13bb419223f469b482a5789f5dba47649fc931fe020d6c2fd6974a1f66dc",
+        "node_id": 5,
+        "round_index": 8,
+        "sample_count": 10000,
+        "optimizer_steps": 157,
+        "train_loss": 1.2665040012359619,
+        "device": {
+          "type": "cuda",
+          "name": "Orin",
+          "torch_version": "2.5.0a0+872d972e41.nv24.08",
+          "cuda_version": "12.6"
+        },
+        "training_started_at_ms": 1796921031880,
+        "training_finished_at_ms": 1796921088708,
+        "training_duration_seconds": 56.82750189199942
+      }
+    },
+    "model_downlink_seconds": 27.247332693001226,
+    "local_training_seconds": 56.89515750699866,
+    "uplink_all_seconds": 225.42717703900053,
+    "aggregation_evaluation_seconds": 20.81096141099988,
+    "total_seconds": 330.3806286500003,
+    "elapsed_minutes": 43.29170596618333,
+    "test_accuracy": 0.4762
+  }
+]

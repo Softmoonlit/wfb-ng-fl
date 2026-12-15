@@ -1,0 +1,193 @@
+{
+  "sample_unit": "RX_ANT 天线接收样本，同一帧可能被双天线分别计数",
+  "rssi": "原生日志区间 RSSI 整数均值按样本数加权",
+  "interval": "服务端常驻链路日志与客户端作业进程的日志，包含控制帧和空档",
+  "guard_interval": "启动档位和 GET_RADIO 读回单列",
+  "receivers": {
+    "fl00": {
+      "source": "fl00-native.log",
+      "antenna_samples": 4116418,
+      "expected_phy_antenna_samples": 4116418,
+      "expected_phy_share": 1.0,
+      "approximate_average_rssi_dbm": -52.804754279084385,
+      "raw_packets": 2086864,
+      "recognized_data_packets": 2058209,
+      "fec_recovered": 206809,
+      "unrecovered_gaps": 93780,
+      "delivered_bytes": 1820302489,
+      "intervals": 2331,
+      "wfb_source_counts": {
+        "1": {
+          "raw_packets": 418050,
+          "fec_recovered": 42885,
+          "unrecovered_gaps": 15304,
+          "delivered_packets": 92370
+        },
+        "2": {
+          "raw_packets": 404710,
+          "fec_recovered": 39999,
+          "unrecovered_gaps": 21758,
+          "delivered_packets": 92535
+        },
+        "3": {
+          "raw_packets": 401578,
+          "fec_recovered": 39958,
+          "unrecovered_gaps": 21890,
+          "delivered_packets": 92510
+        },
+        "4": {
+          "raw_packets": 421179,
+          "fec_recovered": 42746,
+          "unrecovered_gaps": 15041,
+          "delivered_packets": 92381
+        },
+        "5": {
+          "raw_packets": 412692,
+          "fec_recovered": 41221,
+          "unrecovered_gaps": 19787,
+          "delivered_packets": 92534
+        },
+        "6": {
+          "raw_packets": 0,
+          "fec_recovered": 0,
+          "unrecovered_gaps": 0,
+          "delivered_packets": 0
+        },
+        "7": {
+          "raw_packets": 0,
+          "fec_recovered": 0,
+          "unrecovered_gaps": 0,
+          "delivered_packets": 0
+        },
+        "8": {
+          "raw_packets": 0,
+          "fec_recovered": 0,
+          "unrecovered_gaps": 0,
+          "delivered_packets": 0
+        },
+        "9": {
+          "raw_packets": 0,
+          "fec_recovered": 0,
+          "unrecovered_gaps": 0,
+          "delivered_packets": 0
+        },
+        "10": {
+          "raw_packets": 0,
+          "fec_recovered": 0,
+          "unrecovered_gaps": 0,
+          "delivered_packets": 0
+        }
+      }
+    },
+    "fl01": {
+      "source": "fl01-role-evidence.tar/role_service.log",
+      "source_sha256": "1ad46b93052a386a711c8a862fc2c2fe2bed8663335994be2d109ef788614fe3",
+      "antenna_samples": 4430648,
+      "expected_phy_antenna_samples": 4430648,
+      "expected_phy_share": 1.0,
+      "approximate_average_rssi_dbm": -28.560051712526022,
+      "raw_packets": 2276735,
+      "recognized_data_packets": 2215324,
+      "fec_recovered": 44313,
+      "unrecovered_gaps": 125998,
+      "delivered_bytes": 394143205,
+      "intervals": 2250,
+      "wfb_source_counts": {
+        "255": {
+          "raw_packets": 2215324,
+          "fec_recovered": 44313,
+          "unrecovered_gaps": 125998,
+          "delivered_packets": 541369
+        }
+      }
+    },
+    "fl02": {
+      "source": "fl02-role-evidence.tar/role_service.log",
+      "source_sha256": "95276c12edd3cdeecd526f7c91494462acff2e90bd1f2716a916a017446999a1",
+      "antenna_samples": 3213452,
+      "expected_phy_antenna_samples": 3213452,
+      "expected_phy_share": 1.0,
+      "approximate_average_rssi_dbm": -57.17416099571427,
+      "raw_packets": 1668052,
+      "recognized_data_packets": 1606726,
+      "fec_recovered": 68675,
+      "unrecovered_gaps": 541114,
+      "delivered_bytes": 390911291,
+      "intervals": 2281,
+      "wfb_source_counts": {
+        "255": {
+          "raw_packets": 1606726,
+          "fec_recovered": 68675,
+          "unrecovered_gaps": 541114,
+          "delivered_packets": 487619
+        }
+      }
+    },
+    "fl03": {
+      "source": "fl03-role-evidence.tar/role_service.log",
+      "source_sha256": "5e38739f9324262e62e447c1df9a0fb73d2368931eed2846d49c45103603e6cd",
+      "antenna_samples": 3239586,
+      "expected_phy_antenna_samples": 3239586,
+      "expected_phy_share": 1.0,
+      "approximate_average_rssi_dbm": -58.37250438790635,
+      "raw_packets": 1681854,
+      "recognized_data_packets": 1619793,
+      "fec_recovered": 67748,
+      "unrecovered_gaps": 536950,
+      "delivered_bytes": 391276693,
+      "intervals": 2291,
+      "wfb_source_counts": {
+        "255": {
+          "raw_packets": 1619793,
+          "fec_recovered": 67748,
+          "unrecovered_gaps": 536950,
+          "delivered_packets": 489690
+        }
+      }
+    },
+    "fl04": {
+      "source": "fl04-role-evidence.tar/role_service.log",
+      "source_sha256": "6f186a0c31a7653d6ed9160d9a246fcf17e788ad43be72cdf24c64d0729a7985",
+      "antenna_samples": 3554334,
+      "expected_phy_antenna_samples": 3554334,
+      "expected_phy_share": 1.0,
+      "approximate_average_rssi_dbm": -49.51902860001339,
+      "raw_packets": 1838467,
+      "recognized_data_packets": 1777167,
+      "fec_recovered": 84491,
+      "unrecovered_gaps": 387983,
+      "delivered_bytes": 391122503,
+      "intervals": 2260,
+      "wfb_source_counts": {
+        "255": {
+          "raw_packets": 1777167,
+          "fec_recovered": 84491,
+          "unrecovered_gaps": 387983,
+          "delivered_packets": 504001
+        }
+      }
+    },
+    "fl05": {
+      "source": "fl05-role-evidence.tar/role_service.log",
+      "source_sha256": "90ec6dcf8e41c85f365932ff041eff215dd1896aab52407dc7348b2137fdf835",
+      "antenna_samples": 3568686,
+      "expected_phy_antenna_samples": 3568686,
+      "expected_phy_share": 1.0,
+      "approximate_average_rssi_dbm": -53.18404953531916,
+      "raw_packets": 1844606,
+      "recognized_data_packets": 1784343,
+      "fec_recovered": 89836,
+      "unrecovered_gaps": 403489,
+      "delivered_bytes": 387411816,
+      "intervals": 2289,
+      "wfb_source_counts": {
+        "255": {
+          "raw_packets": 1784343,
+          "fec_recovered": 89836,
+          "unrecovered_gaps": 403489,
+          "delivered_packets": 502881
+        }
+      }
+    }
+  }
+}

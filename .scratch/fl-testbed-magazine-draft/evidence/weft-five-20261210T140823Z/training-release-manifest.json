@@ -1,0 +1,40 @@
+{
+  "baseline_manifest_sha256_by_host": {
+    "fl00": "92017cf3238baf1089357bb9a9fb06cd0cb2a427ad4e6a6cb6e7750f4df96725",
+    "fl01": "b5ab2af8353121335c1be96abffdd5d46e19c1d36ad3d4bacef675fee40a0483",
+    "fl02": "b5ab2af8353121335c1be96abffdd5d46e19c1d36ad3d4bacef675fee40a0483",
+    "fl03": "b5ab2af8353121335c1be96abffdd5d46e19c1d36ad3d4bacef675fee40a0483",
+    "fl04": "92017cf3238baf1089357bb9a9fb06cd0cb2a427ad4e6a6cb6e7750f4df96725",
+    "fl05": "b5ab2af8353121335c1be96abffdd5d46e19c1d36ad3d4bacef675fee40a0483"
+  },
+  "native_sha256": "5315ce267446a02c2f124cd4676e686290dcf0352377bd346354f5fc210f9d5f",
+  "modules": {
+    "client_daemon.py": "140dcd2fd82f41ddbda8edd2f9dfd8caae86734efff9dd1b171686aba789e185",
+    "server_daemon.py": "8b9605c1511fba2789cf1dd3d856af770597e4fb7f2462afc3b212119adf691d",
+    "coordinator.py": "3427dfd332a98baaa5a98f8ac853087e94c4c0783e4b8f6d115b24fd71922871",
+    "runtime.py": "561799f6daab64e2a28f1e6c77eb3f8b5c189e401144ba0ba4dbd8ad36102e71",
+    "transport.py": "ed42ae97d0cfbd8327c99d58ea6518f8292ebce45e20ec030e92565d0b147bda",
+    "cifar10.py": "fc999f8fb1e6ed8741da2205d5c82c9ad6f4b67423e2129acc6992810c284cf4",
+    "cifar10_data.py": "e2ae3356b6cdae238549040f29989658dbf61834b69f434a782be2d37833e387",
+    "cifar10_deployment.py": "13e39d3505d4b85fa5ee89426de6577a71105b960befa86452062a89cad7531c",
+    "cifar10_resnet18.py": "7db67758996584afe10a753ace7f1a8838d16848f4a1ddc5daecd7141faf4c0e",
+    "radio.py": "a79cf9dfd64e18904939d848c52ecd92ae04a1e1d95bd357ba04ffbdb5b21d6f"
+  },
+  "identity": {
+    "schema_version": 1,
+    "commit": "b04c6013777815e320d0613dc99110b2288835da",
+    "experiment_modules_sha256": "3cabc0d00dc233f80e2942e22a8304fa90f31f49b2d6997ff49a1a9cfa2dd78b"
+  },
+  "server": {
+    "cifar10_data_dir": "/srv/wfb-ng-fl/cifar-10-batches-py",
+    "algorithm_config": {
+      "data_seed": 2026
+    },
+    "io_timeout_seconds": 600,
+    "round_timeout_seconds": 1500,
+    "preparation_timeout_seconds": 300,
+    "client_entry": "wfb_ng.fl.cifar10_resnet18:client_entry",
+    "aggregate_entry": "wfb_ng.fl.cifar10_resnet18:aggregate_entry",
+    "evaluate_entry": "wfb_ng.fl.cifar10_resnet18:evaluate_entry"
+  }
+}

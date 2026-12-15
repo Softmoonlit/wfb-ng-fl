@@ -1,0 +1,24 @@
+2026年 12月 10日 星期四 13:19:38 UTC
+fl00
+MainPID=0
+Result=exit-code
+NRestarts=4157
+ActiveState=activating
+SubState=auto-restart
+--channel 149
+--bandwidth-mhz 40
+--txpower 18
+--interface wlxfc221c100119
+driver=rtl88xxau_wfb interface=wlx88e62852aae4
+Interface wlx88e62852aae4
+	ifindex 5
+	wdev 0x100000001
+	addr 88:e6:28:52:aa:e4
+	type managed
+	wiphy 1
+	txpower 18.00 dBm
+10.80.0.11 via 192.168.31.1 dev enP8p1s0 src 192.168.31.200 uid 1000 
+    cache 
+2026-12-10T21:19:27+0800 fl00 python3[21972]: wfb_ng.fl.errors.FLRuntimeError: 配置的接口 wlxfc221c100119 不是可用的专用 WFB 无线网卡
+2026-12-10T21:19:31+0800 fl00 python3[21975]: wfb_ng.fl.errors.FLRuntimeError: 配置的接口 wlxfc221c100119 不是可用的专用 WFB 无线网卡
+2026-12-10T21:19:35+0800 fl00 python3[21978]: wfb_ng.fl.errors.FLRuntimeError: 配置的接口 wlxfc221c100119 不是可用的专用 WFB 无线网卡

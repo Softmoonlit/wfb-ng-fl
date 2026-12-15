@@ -1,0 +1,35 @@
+2026年 12月 10日 星期四 13:19:10 UTC
+lo               UNKNOWN        127.0.0.1/8 
+wlP4p1s0         UP             192.168.31.201/24 
+docker0          DOWN           172.17.0.1/16 
+192.168.0.196 via 192.168.31.1 dev wlP4p1s0 src 192.168.31.201 uid 1000 
+    cache 
+10.80.0.1 via 192.168.31.1 dev wlP4p1s0 src 192.168.31.201 uid 1000 
+    cache 
+MainPID=847
+Result=success
+NRestarts=0
+ActiveState=active
+SubState=running
+phy#1
+	Interface wlxfc221c300cbb
+		ifindex 5
+		wdev 0x100000001
+		addr fc:22:1c:30:0c:bb
+		type managed
+		txpower 18.00 dBm
+phy#0
+	Interface wlP4p1s0
+		ifindex 2
+		wdev 0x1
+		addr dc:4a:9e:31:89:a6
+		ssid Uinslab-WiFi
+		type managed
+		channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+		txpower 13.00 dBm
+/sys/class/net/can0/device/driver mttcan
+/sys/class/net/enP8p1s0/device/driver r8168
+/sys/class/net/wlP4p1s0/device/driver rtl88x2ce
+/sys/class/net/wlxfc221c300cbb/device/driver rtl88xxau_wfb
+2026-12-10T17:00:43+0800 fl01 systemd[1]: Started WFB-ng FL client persistent daemon.
+2026-12-10T17:00:49+0800 fl01 python3[847]: 2026-12-10 17:00:49,489 [INFO] [client-daemon] wfb-fl-client-daemon 启动 (Node ID=1, TUN IP=10.80.0.11)
